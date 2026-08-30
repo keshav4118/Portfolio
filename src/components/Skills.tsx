@@ -57,7 +57,7 @@ export default function Skills() {
   const uid = useId().replace(/:/g, "");
 
   return (
-    <section id="skills" className="relative overflow-hidden py-28 sm:py-36">
+    <section id="skills" className="relative overflow-hidden pt-[clamp(3.5rem,9vh,7rem)] pb-[clamp(2rem,5vh,4rem)]">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           index="02"

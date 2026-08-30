@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import Lenis from "lenis";
+import { lenisRef } from "./lenisRef";
 
 export default function SmoothScroll() {
   useEffect(() => {
@@ -13,6 +14,8 @@ export default function SmoothScroll() {
       smoothWheel: true,
       touchMultiplier: 1.6,
     });
+
+    lenisRef.current = lenis;
 
     let raf = 0;
     const loop = (time: number) => {
@@ -37,6 +40,7 @@ export default function SmoothScroll() {
     return () => {
       document.removeEventListener("click", onClick);
       cancelAnimationFrame(raf);
+      lenisRef.current = null;
       lenis.destroy();
     };
   }, []);

@@ -18,7 +18,7 @@ export default function ChapterOutro({
 }) {
   return (
     <Reveal delay={0.05}>
-      <div className="mt-16 flex flex-col gap-4 border-t border-white/8 pt-8 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mt-[clamp(2.5rem,6vh,4rem)] flex flex-col gap-4 border-t border-white/8 pt-8 sm:flex-row sm:items-center sm:justify-between">
         <p className="max-w-xl text-[15px] leading-relaxed text-white/65">{line}</p>
         <a
           href={href}

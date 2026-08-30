@@ -16,7 +16,7 @@ export default function Experience() {
   const height = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
 
   return (
-    <section id="experience" className="relative overflow-hidden py-28 sm:py-36">
+    <section id="experience" className="relative overflow-hidden pt-[clamp(3.5rem,9vh,7rem)] pb-[clamp(2rem,5vh,4rem)]">
       <div className="pointer-events-none absolute right-[-8%] top-1/3 h-[420px] w-[420px] rounded-full bg-glow-cyan/6 blur-[140px]" />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">

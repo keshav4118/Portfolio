@@ -9,7 +9,7 @@ import Counter from "./ui/Counter";
 
 export default function About() {
   return (
-    <section id="about" className="relative overflow-hidden py-28 sm:py-36">
+    <section id="about" className="relative overflow-hidden pt-[clamp(3.5rem,9vh,7rem)] pb-[clamp(2rem,5vh,4rem)]">
       <div className="pointer-events-none absolute left-[-10%] top-1/4 h-[380px] w-[380px] rounded-full bg-glow-violet/8 blur-[130px]" />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">

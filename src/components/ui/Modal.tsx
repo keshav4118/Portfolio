@@ -3,6 +3,7 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion } from "framer-motion";
+import { lenisRef } from "./lenisRef";
 
 export default function Modal({
   open,
@@ -48,12 +49,17 @@ export default function Modal({
     document.addEventListener("keydown", onKey);
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
+    // Lenis drives the page from window-level wheel/touch listeners, so it has
+    // to be paused explicitly — otherwise the wheel scrolls the page behind the
+    // dialog and the dialog itself never moves.
+    lenisRef.current?.stop();
     // focus the panel so screen readers land inside the dialog
     requestAnimationFrame(() => panel.current?.focus());
 
     return () => {
       document.removeEventListener("keydown", onKey);
       document.body.style.overflow = prevOverflow;
+      lenisRef.current?.start();
       restoreTo.current?.focus?.();
     };
   }, [open, onClose]);
@@ -63,7 +69,13 @@ export default function Modal({
   return createPortal(
     <AnimatePresence>
       {open && (
-        <div className="fixed inset-0 z-[80] flex items-start justify-center overflow-y-auto p-4 sm:p-8">
+        <div
+          // Lenis checks the wheel event's composed path for this attribute and
+          // bails out before its own handling — without it, a stopped Lenis
+          // calls preventDefault() and the dialog cannot scroll natively.
+          data-lenis-prevent
+          className="fixed inset-0 z-[80] flex items-start justify-center overflow-y-auto p-4 sm:p-8"
+        >
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}

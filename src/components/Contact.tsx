@@ -65,7 +65,7 @@ export default function Contact() {
     "w-full rounded-xl border border-white/10 bg-white/4 px-4 py-3 text-sm text-white placeholder:text-white/55 outline-none transition focus:border-glow-cyan/50 focus:bg-white/6 focus:ring-2 focus:ring-glow-cyan/12";
 
   return (
-    <section id="contact" className="relative overflow-hidden py-28 sm:py-36">
+    <section id="contact" className="relative overflow-hidden pt-[clamp(3.5rem,9vh,7rem)] pb-[clamp(2rem,5vh,4rem)]">
       <div className="pointer-events-none absolute left-1/2 top-1/4 h-[460px] w-[760px] -translate-x-1/2 rounded-full bg-glow-cyan/6 blur-[150px]" />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
