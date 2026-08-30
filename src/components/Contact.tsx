@@ -49,17 +49,37 @@ const CHANNELS = [
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
-  const [sent, setSent] = useState(false);
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState<"done" | "failed" | null>(null);
 
-  function onSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    const subject = encodeURIComponent(`Portfolio enquiry from ${form.name || "someone"}`);
-    const body = encodeURIComponent(
-      `${form.message}\n\n—\n${form.name}\n${form.email}`,
-    );
-    window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
-    setSent(true);
+  /**
+   * `window.location.href = "mailto:…"` fails *silently* when the machine has
+   * no registered mail handler — no error, no navigation, nothing opens. That
+   * is the default on plenty of corporate laptops, so the button looked dead.
+   *
+   * These are plain links instead: the browser handles the protocol itself,
+   * and the Gmail compose URL is a guaranteed path that needs no mail client
+   * at all.
+   */
+  const subject = encodeURIComponent(
+    `Portfolio enquiry from ${form.name.trim() || "someone"}`,
+  );
+  const body = encodeURIComponent(
+    [form.message, "", "—", form.name, form.email].filter(Boolean).join("\n"),
+  );
+  const mailtoHref = `mailto:${profile.email}?subject=${subject}&body=${body}`;
+  const gmailHref =
+    `https://mail.google.com/mail/?view=cm&fs=1` +
+    `&to=${encodeURIComponent(profile.email)}&su=${subject}&body=${body}`;
+
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(profile.email);
+      setCopied("done");
+    } catch {
+      // clipboard can be blocked outright; say so instead of faking success
+      setCopied("failed");
+    }
+    window.setTimeout(() => setCopied(null), 2400);
   }
 
   const field =
@@ -127,10 +147,7 @@ export default function Contact() {
 
           {/* form */}
           <Reveal delay={0.12} direction="left">
-            <form
-              onSubmit={onSubmit}
-              className="glass relative overflow-hidden rounded-2xl p-7 sm:p-8"
-            >
+            <div className="glass relative overflow-hidden rounded-2xl p-7 sm:p-8">
               <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-glow-violet/50 to-transparent" />
 
               <h3 className="font-display text-xl font-semibold text-white">
@@ -144,14 +161,12 @@ export default function Contact() {
               <div className="mt-6 space-y-4">
                 <div className="grid gap-4 sm:grid-cols-2">
                   <input
-                    required
                     className={field}
                     placeholder="Your name"
                     value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
                   />
                   <input
-                    required
                     type="email"
                     className={field}
                     placeholder="you@company.com"
@@ -160,7 +175,6 @@ export default function Contact() {
                   />
                 </div>
                 <textarea
-                  required
                   rows={5}
                   className={`${field} resize-none`}
                   placeholder="What are you building?"
@@ -169,36 +183,50 @@ export default function Contact() {
                 />
               </div>
 
-              <motion.button
-                type="submit"
-                whileTap={{ scale: 0.98 }}
-                className="mt-6 w-full rounded-xl bg-gradient-to-r from-glow-cyan to-glow-violet px-6 py-3.5 text-sm font-semibold text-ink-950 transition-transform hover:scale-[1.01]"
-              >
-                {sent ? "Opening your mail client…" : "Open email draft"}
-              </motion.button>
+              <div className="mt-6 space-y-3">
+                <motion.a
+                  href={mailtoHref}
+                  whileTap={{ scale: 0.98 }}
+                  className="block w-full rounded-xl bg-gradient-to-r from-glow-cyan to-glow-violet px-6 py-3.5 text-center text-sm font-semibold text-ink-950 transition-transform hover:scale-[1.01]"
+                >
+                  Open email draft
+                </motion.a>
 
-              <button
-                type="button"
-                onClick={() => {
-                  navigator.clipboard?.writeText(profile.email);
-                  setCopied(true);
-                  window.setTimeout(() => setCopied(false), 2000);
-                }}
-                className="mt-3 w-full rounded-xl border border-white/12 px-6 py-3 text-sm font-medium text-white/80 transition hover:border-white/28 hover:text-white"
-              >
-                {copied ? "Email address copied" : "Copy email address"}
-              </button>
+                <div className="grid gap-3 sm:grid-cols-2">
+                  <a
+                    href={gmailHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-xl border border-white/12 px-4 py-3 text-center text-sm font-medium text-white/85 transition hover:border-white/28 hover:text-white"
+                  >
+                    Compose in Gmail
+                  </a>
+                  <button
+                    type="button"
+                    onClick={copyEmail}
+                    className="rounded-xl border border-white/12 px-4 py-3 text-sm font-medium text-white/85 transition hover:border-white/28 hover:text-white"
+                  >
+                    {copied === "done"
+                      ? "Address copied"
+                      : copied === "failed"
+                        ? "Copy failed — select it below"
+                        : "Copy email address"}
+                  </button>
+                </div>
+              </div>
 
-              <p className="mt-4 text-center text-[12px] text-white/55">
-                Prefer direct?{" "}
+              <p className="mt-4 text-center text-[12px] text-white/58">
+                No mail client?{" "}
                 <a
                   href={`mailto:${profile.email}`}
-                  className="text-glow-cyan/80 underline-offset-2 hover:underline"
+                  className="underline-offset-2 hover:underline"
+                  style={{ color: "var(--chapter-text)" }}
                 >
                   {profile.email}
-                </a>
+                </a>{" "}
+                — select and copy it directly.
               </p>
-            </form>
+            </div>
           </Reveal>
         </div>
       </div>
