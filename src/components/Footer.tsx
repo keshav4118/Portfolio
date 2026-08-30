@@ -38,8 +38,11 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col gap-3 border-t border-white/6 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-mono text-[11px] text-white/25">
-            © {new Date().getFullYear()} {profile.name}. Built with Next.js,
-            React Three Fiber & Tailwind.
+            {/* The page is statically prerendered, so this year is baked at build
+                time and recomputed on the client — they diverge on 1 January.
+                suppressHydrationWarning is the documented fix for exactly this. */}
+            © <span suppressHydrationWarning>{new Date().getFullYear()}</span>{" "}
+            {profile.name}. Built with Next.js, React Three Fiber & Tailwind.
           </p>
           <div className="flex gap-4 font-mono text-[11px] text-white/30">
             <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-white/70">

@@ -69,8 +69,14 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="dark">
+    // Browser extensions (Bitdefender, Grammarly, password managers) stamp
+    // attributes onto <html> and <body> before React hydrates. Suppressing here
+    // stops that from being reported as an app bug. React only suppresses one
+    // level deep, so extensions that touch nested nodes will still warn — that
+    // is the extension, not this site; check in a window with them disabled.
+    <html lang="en" className="dark" suppressHydrationWarning>
       <body
+        suppressHydrationWarning
         className={`${inter.variable} ${outfit.variable} ${jetbrains.variable} noise antialiased`}
       >
         {children}
