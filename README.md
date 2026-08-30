@@ -230,6 +230,43 @@ a reader-mode parser or a visitor with JS disabled sees `10M+`, `3×`, `−40%`,
 bare underscore. `./start.sh contrast` and a curl of the served HTML both check
 this.
 
+## Mobile and touch
+
+Audited at 320×568, 360×740, 390×844, 430×932, a phone in landscape (844×390)
+and an iPad mini — not just one narrow viewport.
+
+The breakpoint that matters here is **pointer type, not width**. A tablet in
+portrait is wider than a phone in landscape, so `sm:` got both wrong: an iPad
+and a landscape phone were being served the dense, mouse-oriented sizing. A
+`fine` variant is declared in `globals.css`:
+
+```css
+@custom-variant fine (@media (pointer: fine));
+```
+
+Type sizes and hit areas are written mobile-first and only *tighten* under
+`fine:` — so anything driven by a finger gets 44px targets and a larger type
+floor regardless of how wide the screen is.
+
+- 239 text runs under 11.5px → 17, and those 17 are SVG diagram lane labels
+  that scale with the viewBox rather than HTML text.
+- 75 touch targets under 40px → 24, of which the only one below WCAG 2.5.8's
+  24px floor is an email address inline in a sentence, which the criterion
+  explicitly exempts.
+- The particle field drops from 2,400 points to 800 and the pixel ratio from
+  1.75 to 1.25 below 640px — it is atmosphere on a phone, not the subject, and
+  a mid-range Android should not be shading 2,400 additive points per frame.
+- The legibility scrim goes from 45% to 72% opacity on phones, where the orb
+  sits directly behind the hero copy rather than beside it.
+
+Two layout bugs found by measuring rather than eyeballing, both the same root
+cause: a grid with no explicit mobile column count gets one *implicit* `auto`
+track, which sizes to its widest child — a diagram deliberately wider than the
+phone so it can pan. Pinning `grid-cols-1` and `min-w-0` fixed both. An
+`overflow-hidden` ancestor meant neither showed up as page scrollWidth, so the
+check has to look for elements painted past the viewport edge, after the
+reveal animations have played (their initial `translateX` is not overflow).
+
 ## Printing / PDF export
 
 Scroll-triggered reveals never fire when a page is printed — the whole document

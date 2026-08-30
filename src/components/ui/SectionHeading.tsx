@@ -56,7 +56,7 @@ export default function SectionHeading({
       {beat && (
         <Reveal delay={0.12}>
           <p
-            className={`mt-5 font-mono text-[12.5px] tracking-wide ${
+            className={`mt-5 font-mono text-[13.5px] fine:text-[12.5px] tracking-wide ${
               centered ? "" : "border-l-2 pl-4"
             }`}
             style={{

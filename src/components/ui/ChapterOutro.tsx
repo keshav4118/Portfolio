@@ -22,7 +22,7 @@ export default function ChapterOutro({
         <p className="max-w-xl text-[15px] leading-relaxed text-white/65">{line}</p>
         <a
           href={href}
-          className="group inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2 font-mono text-[12px] transition-colors"
+          className="group inline-flex shrink-0 items-center gap-2 rounded-full border min-h-11 fine:min-h-0 px-4 py-2 font-mono text-[13px] fine:text-[12px] transition-colors"
           style={{
             borderColor: "rgb(var(--chapter-rgb) / 0.32)",
             color: "var(--chapter-text)",

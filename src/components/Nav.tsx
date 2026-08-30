@@ -55,7 +55,7 @@ export default function Nav() {
         }`}
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8">
-          <a href="#home" className="group flex items-center gap-2.5">
+          <a href="#home" className="group flex min-h-11 items-center gap-2.5">
             <span className="relative flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-glow-cyan to-glow-violet font-display text-sm font-bold text-ink-950">
               KS
             </span>
@@ -71,7 +71,7 @@ export default function Nav() {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className={`relative rounded-full px-3.5 py-2 text-[13px] font-medium transition-colors ${
+                    className={`relative rounded-full px-3.5 py-2 text-[14px] fine:text-[13px] font-medium transition-colors ${
                       isActive ? "text-white" : "text-white/50 hover:text-white/85"
                     }`}
                   >
@@ -93,7 +93,7 @@ export default function Nav() {
             <a
               href={profile.resume}
               download
-              className="hidden rounded-full bg-white/8 px-4 py-2 text-[13px] font-medium text-white ring-1 ring-white/12 transition hover:bg-white/14 sm:block"
+              className="hidden rounded-full bg-white/8 min-h-11 fine:min-h-0 px-4 py-2 text-[14px] fine:text-[13px] font-medium text-white ring-1 ring-white/12 transition hover:bg-white/14 sm:block"
             >
               Résumé
             </a>

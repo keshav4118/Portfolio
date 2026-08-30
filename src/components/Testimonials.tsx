@@ -41,7 +41,7 @@ export default function Testimonials() {
 
                 <figcaption className="mt-6 border-t border-white/8 pt-4">
                   <p className="text-sm font-medium text-white">{t.name}</p>
-                  <p className="mt-0.5 text-[13px] text-white/65">
+                  <p className="mt-0.5 text-[14px] fine:text-[13px] text-white/65">
                     {t.role} · {t.company}
                   </p>
                   {t.source && (
@@ -49,7 +49,7 @@ export default function Testimonials() {
                       href={t.source}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-2 inline-flex items-center gap-1.5 font-mono text-[11px] text-glow-cyan/80 transition hover:text-glow-cyan"
+                      className="mt-2 inline-flex items-center gap-1.5 font-mono text-[12px] fine:text-[11px] text-glow-cyan/80 transition hover:text-glow-cyan"
                     >
                       Verify on LinkedIn
                       <svg viewBox="0 0 24 24" className="h-3 w-3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">

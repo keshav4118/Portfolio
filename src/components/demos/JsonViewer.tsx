@@ -47,12 +47,12 @@ export default function JsonViewer({
   return (
     <div className="overflow-hidden rounded-xl border border-white/10 bg-[#07070f]">
       <div className="flex flex-wrap items-center gap-1 border-b border-white/8 bg-white/[0.03] px-2.5 py-2">
-        <span className="mr-2 px-1.5 font-mono text-[11px] text-white/62">{title}</span>
+        <span className="mr-2 px-1.5 font-mono text-[12px] fine:text-[11px] text-white/62">{title}</span>
         {tabs.map((t) => (
           <button
             key={t.id}
             onClick={() => setActive(t.id)}
-            className={`relative rounded-md px-2.5 py-1 font-mono text-[11px] transition-colors ${
+            className={`relative rounded-md px-2.5 py-1 font-mono text-[12px] fine:text-[11px] transition-colors ${
               active === t.id ? "text-ink-950" : "text-white/65 hover:text-white/80"
             }`}
           >
@@ -68,11 +68,11 @@ export default function JsonViewer({
         ))}
       </div>
 
-      <p className="border-b border-white/8 px-4 py-2 text-[12px] text-white/62">
+      <p className="border-b border-white/8 px-4 py-2 text-[13px] fine:text-[12px] text-white/62">
         {tab.note}
       </p>
 
-      <pre className="max-h-[300px] overflow-auto px-4 py-3.5 font-mono text-[11.5px] leading-[1.7] text-white/70">
+      <pre className="max-h-[300px] overflow-auto px-4 py-3.5 font-mono text-[12.5px] fine:text-[11.5px] leading-[1.7] text-white/70">
         <code dangerouslySetInnerHTML={{ __html: highlight(json) }} />
       </pre>
     </div>

@@ -33,15 +33,15 @@ export default function Impact() {
                     prefix={"prefix" in s && s.prefix ? s.prefix : ""}
                   />
                 </div>
-                <div className="mt-3 text-[13px] font-medium text-white/85">{s.label}</div>
-                <div className="mt-1 text-[12px] leading-snug text-white/55">{s.note}</div>
+                <div className="mt-3 text-[14px] fine:text-[13px] font-medium text-white/85">{s.label}</div>
+                <div className="mt-1 text-[13px] fine:text-[12px] leading-snug text-white/55">{s.note}</div>
               </div>
             </Reveal>
           ))}
         </div>
 
         <Reveal delay={0.2}>
-          <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[13px] text-white/58">
+          <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[14px] fine:text-[13px] text-white/58">
             {supportingStats.map((line) => (
               <li key={line} className="flex items-center gap-2">
                 <span

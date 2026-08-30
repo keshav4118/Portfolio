@@ -97,7 +97,7 @@ export default function Hero() {
               <span className="pulse-ring absolute inset-0" />
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
             </span>
-            <span className="font-mono text-[11px] tracking-wider text-white/65">
+            <span className="font-mono text-[12px] fine:text-[11px] tracking-wider text-white/65">
               {profile.availability}
             </span>
           </motion.div>
@@ -223,7 +223,7 @@ export default function Hero() {
                   {s.value}
                   {s.suffix}
                 </div>
-                <div className="mt-0.5 font-mono text-[10.5px] uppercase tracking-wider text-white/58">
+                <div className="mt-0.5 font-mono text-[11.5px] fine:text-[10.5px] uppercase tracking-wider text-white/58">
                   {s.label}
                 </div>
               </div>

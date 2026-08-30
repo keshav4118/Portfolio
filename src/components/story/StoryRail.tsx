@@ -53,12 +53,12 @@ export default function StoryRail({ active }: { active: number }) {
                   }`}
                 >
                   <span
-                    className="font-mono text-[10px] tracking-[0.18em]"
+                    className="font-mono text-[11.5px] fine:text-[10px] tracking-[0.18em]"
                     style={{ color: isActive ? c.accent : "rgba(255,255,255,0.62)" }}
                   >
                     {c.index}
                   </span>
-                  <span className="font-mono text-[11px] text-white/55">{c.label}</span>
+                  <span className="font-mono text-[12px] fine:text-[11px] text-white/55">{c.label}</span>
                 </span>
               </a>
             </li>

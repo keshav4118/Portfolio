@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+/* Touch or cursor, regardless of screen width. Small type and dense hit areas
+   are fine for a mouse and hostile to a thumb — and a tablet in portrait is
+   wider than a phone in landscape, so a width breakpoint gets both wrong. */
+@custom-variant fine (@media (pointer: fine));
+
 @theme {
   --color-ink-950: #04040a;
   --color-ink-900: #07070f;

@@ -132,7 +132,7 @@ export default function Skills() {
                                 onClick={() => setOpen(key)}
                                 onTouchStart={() => setOpen(key)}
                                 aria-describedby={isOpen ? `tip-${uid}-${key}` : undefined}
-                                className={`flex w-full items-center gap-2 rounded-lg border px-2 py-1.5 text-left transition-colors ${
+                                className={`flex w-full items-center gap-2 rounded-lg border min-h-11 fine:min-h-0 px-2 py-1.5 text-left transition-colors ${
                                   isOpen
                                     ? `border-white/22 bg-white/8 ${a.text}`
                                     : "border-white/8 bg-white/4 text-white/60 hover:border-white/18 hover:text-white/90"
@@ -143,7 +143,7 @@ export default function Skills() {
                                   name={s.name}
                                   className={`h-3.5 w-3.5 shrink-0 ${isOpen ? "" : a.text}`}
                                 />
-                                <span className="truncate font-mono text-[10.5px]">
+                                <span className="truncate font-mono text-[11.5px] fine:text-[10.5px]">
                                   {s.name}
                                 </span>
                               </button>
@@ -155,7 +155,7 @@ export default function Skills() {
                                   initial={{ opacity: 0, y: 4, scale: 0.97 }}
                                   animate={{ opacity: 1, y: 0, scale: 1 }}
                                   transition={{ duration: 0.16 }}
-                                  className="pointer-events-none absolute bottom-[calc(100%+7px)] left-0 z-30 block w-[215px] rounded-lg border border-white/12 bg-ink-800 px-3 py-2 text-[11.5px] leading-snug text-white/85 shadow-xl shadow-black/60"
+                                  className="pointer-events-none absolute bottom-[calc(100%+7px)] left-0 z-30 block w-[215px] rounded-lg border border-white/12 bg-ink-800 px-3 py-2 text-[12.5px] fine:text-[11.5px] leading-snug text-white/85 shadow-xl shadow-black/60"
                                 >
                                   {s.use}
                                 </motion.span>
@@ -175,7 +175,7 @@ export default function Skills() {
           <Reveal delay={0.35}>
             <div className="glass relative flex h-full min-h-[180px] flex-col justify-between overflow-hidden rounded-2xl p-6">
               <div>
-                <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/58">
+                <p className="font-mono text-[12px] fine:text-[11px] uppercase tracking-[0.2em] text-white/58">
                   How I use it
                 </p>
                 <p className="mt-4 font-display text-lg leading-snug text-white/85">
@@ -190,10 +190,10 @@ export default function Skills() {
                     { k: "Every release", v: "gated on scanners, not opinions" },
                   ].map((row) => (
                     <div key={row.k} className="border-l border-white/10 pl-3">
-                      <dt className="font-mono text-[10px] uppercase tracking-wider text-glow-cyan/70">
+                      <dt className="font-mono text-[11.5px] fine:text-[10px] uppercase tracking-wider text-glow-cyan/70">
                         {row.k}
                       </dt>
-                      <dd className="mt-0.5 text-[13px] text-white/50">{row.v}</dd>
+                      <dd className="mt-0.5 text-[14px] fine:text-[13px] text-white/50">{row.v}</dd>
                     </div>
                   ))}
                 </dl>
@@ -204,7 +204,7 @@ export default function Skills() {
                   {[...techSphere, ...techSphere].map((t, i) => (
                     <span
                       key={`${t}-${i}`}
-                      className="whitespace-nowrap rounded-md bg-white/5 px-2.5 py-1 font-mono text-[11px] text-white/65"
+                      className="whitespace-nowrap rounded-md bg-white/5 px-2.5 py-1 font-mono text-[12px] fine:text-[11px] text-white/65"
                     >
                       {t}
                     </span>
@@ -219,7 +219,7 @@ export default function Skills() {
             <button
               onClick={() => setShowAll(!showAll)}
               aria-expanded={showAll}
-              className="inline-flex items-center gap-2 rounded-full border px-4 py-2 font-mono text-[12px] transition-colors"
+              className="inline-flex items-center gap-2 rounded-full border min-h-11 fine:min-h-0 px-4 py-2 font-mono text-[13px] fine:text-[12px] transition-colors"
               style={{
                 borderColor: "rgb(var(--chapter-rgb) / 0.32)",
                 color: "var(--chapter-text)",
@@ -239,7 +239,7 @@ export default function Skills() {
                 <path d="M6 9l6 6 6-6" />
               </motion.svg>
             </button>
-            <span className="font-mono text-[11px] text-white/45">
+            <span className="font-mono text-[12px] fine:text-[11px] text-white/45">
               {showAll ? "everything" : "the four that lead each group"}
             </span>
           </div>

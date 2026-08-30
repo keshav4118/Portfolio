@@ -132,7 +132,7 @@ export default function StoryStage({
       <div
         aria-hidden
         data-print-hide
-        className="pointer-events-none fixed inset-0 z-[1] bg-ink-950/45 lg:bg-transparent lg:bg-gradient-to-r lg:from-ink-950 lg:via-ink-950/80 lg:via-42% lg:to-ink-950/25"
+        className="pointer-events-none fixed inset-0 z-[1] bg-ink-950/72 sm:bg-ink-950/60 lg:bg-transparent lg:bg-gradient-to-r lg:from-ink-950 lg:via-ink-950/80 lg:via-42% lg:to-ink-950/25"
       />
     </>
   );

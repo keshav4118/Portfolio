@@ -33,8 +33,16 @@ import { buildFormations } from "./formations";
 import { story } from "./storyState";
 import { techSphere } from "@/data/site";
 
-/** Particle ceiling — ui-ux-pro-max threejs rule: start at 3000, profile before raising. */
-const COUNT = 2400;
+/**
+ * Particle ceiling — ui-ux-pro-max threejs rule: start at 3000, profile before
+ * raising. Phones get a third of that and a lower pixel ratio: the field is
+ * atmosphere there, not the subject, and a mid-range Android should not be
+ * asked to shade 2,400 additive points every frame.
+ */
+const COUNT_DESKTOP = 2400;
+const COUNT_MOBILE = 800;
+const isSmallScreen = () =>
+  typeof window !== "undefined" && window.matchMedia("(max-width: 640px)").matches;
 
 const FORMATION_ORDER: FormationKey[] = CHAPTERS.map((c) => c.formation);
 const ACCENTS = CHAPTERS.map((c) => new THREE.Color(c.accent));
@@ -58,10 +66,11 @@ function Constellation() {
   const points = useRef<THREE.Points>(null!);
   const material = useRef<THREE.PointsMaterial>(null!);
 
-  const formations = useMemo(() => buildFormations(COUNT), []);
+  const count = useMemo(() => (isSmallScreen() ? COUNT_MOBILE : COUNT_DESKTOP), []);
+  const formations = useMemo(() => buildFormations(count), [count]);
   // the live buffer the GPU reads, plus a scratch target we lerp toward
   const live = useMemo(() => new Float32Array(formations.core), [formations]);
-  const target = useMemo(() => new Float32Array(COUNT * 3), []);
+  const target = useMemo(() => new Float32Array(count * 3), [count]);
   const color = useMemo(() => new THREE.Color(CHAPTERS[0].accent), []);
 
   const geometry = useMemo(() => {
@@ -396,7 +405,7 @@ export default function StoryCanvas({ reduced }: { reduced: boolean }) {
   return (
     <Canvas
       camera={{ position: CHAPTERS[0].camera, fov: 45 }}
-      dpr={[1, 1.75]}
+      dpr={isSmallScreen() ? [1, 1.25] : [1, 1.75]}
       gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
       // one static frame under reduced motion — the story still reads, it just
       // stops moving. R3F disposes geometries and materials on unmount.

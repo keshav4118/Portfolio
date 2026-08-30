@@ -11,7 +11,7 @@ import ChapterOutro from "./ui/ChapterOutro";
 function IbmMark() {
   return (
     <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-blue-500/20 to-blue-400/5 ring-1 ring-blue-400/25">
-      <span className="font-display text-[11px] font-bold tracking-tight text-blue-300">
+      <span className="font-display text-[12px] fine:text-[11px] font-bold tracking-tight text-blue-300">
         IBM
       </span>
     </div>
@@ -50,7 +50,7 @@ export default function Certifications() {
                 <div className="flex items-center gap-3">
                   <IbmMark />
                   <div>
-                    <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-glow-cyan">
+                    <p className="font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.2em] text-glow-cyan">
                       Professional Certificate
                     </p>
                     <p className="text-xs text-white/62">
@@ -74,7 +74,7 @@ export default function Certifications() {
                     href={`https://coursera.org/verify/professional-cert/${featured.credentialId}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="rounded-full bg-white/8 px-4 py-2 text-[13px] font-medium text-white ring-1 ring-white/12 transition hover:bg-white/14"
+                    className="rounded-full bg-white/8 min-h-11 fine:min-h-0 px-4 py-2 text-[14px] fine:text-[13px] font-medium text-white ring-1 ring-white/12 transition hover:bg-white/14"
                   >
                     Verify credential
                   </a>
@@ -82,11 +82,11 @@ export default function Certifications() {
                     href={featured.file}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="rounded-full border border-white/12 px-4 py-2 text-[13px] font-medium text-white/70 transition hover:border-white/25 hover:text-white"
+                    className="rounded-full border border-white/12 min-h-11 fine:min-h-0 px-4 py-2 text-[14px] fine:text-[13px] font-medium text-white/70 transition hover:border-white/25 hover:text-white"
                   >
                     View certificate
                   </a>
-                  <span className="font-mono text-[11px] text-white/55">
+                  <span className="font-mono text-[12px] fine:text-[11px] text-white/55">
                     ID {featured.credentialId}
                   </span>
                 </div>
@@ -109,7 +109,7 @@ export default function Certifications() {
                     <div className="font-display text-2xl font-semibold text-gradient">
                       {s.v}
                     </div>
-                    <div className="text-[10px] uppercase tracking-wider text-white/58">
+                    <div className="text-[11.5px] fine:text-[10px] uppercase tracking-wider text-white/58">
                       {s.l}
                     </div>
                   </motion.div>
@@ -127,7 +127,7 @@ export default function Certifications() {
           >
             <span className="text-[14px] text-white/80">
               <span className="font-medium text-white">+ 8 verified IBM AI credentials</span>
-              <span className="ml-2 font-mono text-[11.5px] text-white/50">
+              <span className="ml-2 font-mono text-[12.5px] fine:text-[11.5px] text-white/50">
                 the courses behind the certificate
               </span>
             </span>
@@ -168,18 +168,18 @@ export default function Certifications() {
                 </span>
 
                 <div className="min-w-0 flex-1">
-                  <h3 className="text-[13px] font-medium leading-snug text-white/90">
+                  <h3 className="text-[14px] fine:text-[13px] font-medium leading-snug text-white/90">
                     {c.title}
                   </h3>
-                  <p className="mt-1 font-mono text-[10px] text-white/55">
+                  <p className="mt-1 font-mono text-[11.5px] fine:text-[10px] text-white/55">
                     {c.date} · {c.credentialId}
                   </p>
-                  <div className="mt-1.5 flex items-center gap-2.5 text-[11px]">
+                  <div className="mt-1.5 flex items-center gap-2.5 text-[12px] fine:text-[11px]">
                     <a
                       href={`https://coursera.org/verify/${c.credentialId}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-medium text-glow-cyan/80 transition hover:text-glow-cyan"
+                      className="inline-flex min-h-11 items-center font-medium text-glow-cyan/80 transition hover:text-glow-cyan fine:min-h-0"
                     >
                       Verify
                     </a>
@@ -188,7 +188,7 @@ export default function Certifications() {
                       href={c.file}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-white/62 transition hover:text-white/80"
+                      className="inline-flex min-h-11 items-center px-1.5 fine:min-h-0 text-white/62 transition hover:text-white/80"
                     >
                       PDF
                     </a>
@@ -202,14 +202,14 @@ export default function Certifications() {
         </motion.div>
 
         <Reveal delay={0.2}>
-          <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13px] text-white/58">
-            <span className="font-mono text-[11px] uppercase tracking-wider text-white/55">
+          <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-[14px] fine:text-[13px] text-white/58">
+            <span className="font-mono text-[12px] fine:text-[11px] uppercase tracking-wider text-white/55">
               Also completed
             </span>
             {alsoCompleted.map((c) => (
               <span
                 key={c}
-                className="rounded-full border border-white/8 px-3 py-1 text-[12px]"
+                className="rounded-full border border-white/8 px-3 py-1 text-[13px] fine:text-[12px]"
               >
                 {c}
               </span>
@@ -219,14 +219,14 @@ export default function Certifications() {
         <Reveal delay={0.24}>
           <div className="mt-10 grid gap-4 border-t border-white/8 pt-8 sm:grid-cols-2">
             <div>
-              <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/45">
+              <h3 className="font-mono text-[12px] fine:text-[11px] uppercase tracking-[0.2em] text-white/45">
                 Education
               </h3>
               <ul className="mt-4 space-y-3">
                 {education.map((e) => (
                   <li key={e.degree}>
                     <p className="text-sm font-medium text-white/90">{e.degree}</p>
-                    <p className="mt-0.5 text-[13px] text-white/55">
+                    <p className="mt-0.5 text-[14px] fine:text-[13px] text-white/55">
                       {e.school} · {e.period}
                     </p>
                   </li>
@@ -234,7 +234,7 @@ export default function Certifications() {
               </ul>
             </div>
             <div>
-              <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/45">
+              <h3 className="font-mono text-[12px] fine:text-[11px] uppercase tracking-[0.2em] text-white/45">
                 Also on
               </h3>
               <ul className="mt-4 space-y-2 text-sm">
@@ -243,7 +243,7 @@ export default function Certifications() {
                     href={profile.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-white/80 transition hover:text-white"
+                    className="inline-flex min-h-11 items-center text-white/80 transition hover:text-white fine:min-h-0"
                   >
                     GitHub · keshav4118 ↗
                   </a>
@@ -253,7 +253,7 @@ export default function Certifications() {
                     href={profile.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-white/80 transition hover:text-white"
+                    className="inline-flex min-h-11 items-center text-white/80 transition hover:text-white fine:min-h-0"
                   >
                     LinkedIn ↗
                   </a>
@@ -262,7 +262,7 @@ export default function Certifications() {
                   <a
                     href={profile.resume}
                     download
-                    className="text-white/80 transition hover:text-white"
+                    className="inline-flex min-h-11 items-center text-white/80 transition hover:text-white fine:min-h-0"
                   >
                     Résumé (PDF) ↓
                   </a>

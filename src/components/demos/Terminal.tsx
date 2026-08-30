@@ -57,10 +57,10 @@ export default function Terminal({
           <span className="h-2.5 w-2.5 rounded-full bg-amber-400/50" />
           <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/50" />
         </span>
-        <span className="ml-1.5 font-mono text-[11px] text-white/62">{title}</span>
+        <span className="ml-1.5 font-mono text-[12px] fine:text-[11px] text-white/62">{title}</span>
         <button
           onClick={replay}
-          className="ml-auto rounded-md border border-white/10 px-2 py-1 font-mono text-[10px] text-white/65 transition hover:border-white/25 hover:text-white/80"
+          className="ml-auto rounded-md border border-white/10 px-2 py-1 font-mono text-[11.5px] fine:text-[10px] text-white/65 transition hover:border-white/25 hover:text-white/80"
         >
           {done ? "Replay" : "Running…"}
         </button>
@@ -68,7 +68,7 @@ export default function Terminal({
 
       <div
         ref={scroller}
-        className="max-h-[280px] overflow-y-auto px-4 py-3.5 font-mono text-[12px] leading-[1.75]"
+        className="max-h-[280px] overflow-y-auto px-4 py-3.5 font-mono text-[13px] fine:text-[12px] leading-[1.75]"
       >
         {lines.slice(0, shown).map((l, i) => (
           <div key={i} className={`whitespace-pre-wrap ${TONE[l.kind ?? "out"]}`}>

@@ -23,7 +23,7 @@ export default function CaseStudyBody({ project }: { project: Project }) {
 
   return (
     <div className="max-h-[82vh] overflow-y-auto px-7 py-8 sm:px-9 sm:py-10">
-      <span className={`font-mono text-[10px] uppercase tracking-[0.2em] ${accent.text}`}>
+      <span className={`font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.2em] ${accent.text}`}>
         {project.category} · case study
       </span>
       <h3 className="mt-3 font-display text-3xl font-semibold text-white">{project.name}</h3>
@@ -32,7 +32,7 @@ export default function CaseStudyBody({ project }: { project: Project }) {
       <p className="mt-6 text-[15px] leading-relaxed text-white/68">{project.caseStudy.context}</p>
 
       <div className="mt-8">
-        <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">
+        <h4 className="font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.2em] text-white/55">
           The problem
         </h4>
         <p className="mt-3 text-[15px] leading-relaxed text-white/68">
@@ -42,7 +42,7 @@ export default function CaseStudyBody({ project }: { project: Project }) {
 
       {project.diagram && (
         <div className="mt-8">
-          <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">
+          <h4 className="font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.2em] text-white/55">
             Architecture
           </h4>
           <div className="mt-3 rounded-xl border border-white/8 bg-ink-950/60 p-4">
@@ -52,12 +52,12 @@ export default function CaseStudyBody({ project }: { project: Project }) {
       )}
 
       <div className="mt-8">
-        <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">Approach</h4>
+        <h4 className="font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.2em] text-white/55">Approach</h4>
         <ol className="mt-4 space-y-5">
           {project.caseStudy.approach.map((a, i) => (
             <li key={a.title} className="flex gap-4">
               <span
-                className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-white/5 font-mono text-[11px] ring-1 ${accent.ring} ${accent.text}`}
+                className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-white/5 font-mono text-[12px] fine:text-[11px] ring-1 ${accent.ring} ${accent.text}`}
               >
                 {i + 1}
               </span>
@@ -72,8 +72,8 @@ export default function CaseStudyBody({ project }: { project: Project }) {
 
       {project.demo && (
         <div className="mt-8">
-          <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">Try it</h4>
-          <p className="mb-3 mt-2 text-[13px] text-white/55">
+          <h4 className="font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.2em] text-white/55">Try it</h4>
+          <p className="mb-3 mt-2 text-[14px] fine:text-[13px] text-white/55">
             A simulation of the real payload shapes — illustrative, not a live service.
           </p>
           <Demo demo={project.demo} />
@@ -81,7 +81,7 @@ export default function CaseStudyBody({ project }: { project: Project }) {
       )}
 
       <div className="mt-8">
-        <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">Outcome</h4>
+        <h4 className="font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.2em] text-white/55">Outcome</h4>
         <ul className="mt-3 space-y-2.5">
           {project.caseStudy.outcome.map((o) => (
             <li key={o} className="flex gap-3 text-[15px] leading-relaxed text-white/68">
@@ -106,7 +106,7 @@ export default function CaseStudyBody({ project }: { project: Project }) {
         {project.stack.map((s) => (
           <span
             key={s}
-            className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/58"
+            className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[12px] fine:text-[11px] text-white/58"
           >
             {s}
           </span>

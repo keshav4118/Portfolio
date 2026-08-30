@@ -32,7 +32,7 @@ export default function DepthToggle({ className = "" }: { className?: string }) 
               type="button"
               aria-pressed={active}
               onClick={() => setDepth(o.id)}
-              className={`relative rounded-full border px-4 py-2 text-[13px] font-medium transition-colors ${
+              className={`relative min-h-11 rounded-full border px-4 py-2 text-[14px] font-medium transition-colors fine:min-h-0 fine:text-[13px] ${
                 active
                   ? "border-transparent text-ink-950"
                   : "border-white/14 text-white/70 hover:border-white/30 hover:text-white"
@@ -53,7 +53,7 @@ export default function DepthToggle({ className = "" }: { className?: string }) 
           );
         })}
       </div>
-      <p className="mt-2 font-mono text-[11px] text-white/58">
+      <p className="mt-2 font-mono text-[12px] fine:text-[11px] text-white/58">
         Showing the recruiter summary by default — engineering depth expands the
         architecture, the full toolkit and every credential.
       </p>

@@ -45,14 +45,14 @@ function ExpansionCard({
           <h3 className="font-display text-2xl font-semibold text-white sm:text-3xl">
             {project.name}
           </h3>
-          <span className={`font-mono text-[11px] uppercase tracking-[0.16em] ${a.text}`}>
+          <span className={`font-mono text-[12px] fine:text-[11px] uppercase tracking-[0.16em] ${a.text}`}>
             {project.category}
           </span>
         </div>
         <p className="mt-1.5 text-sm text-white/58">{project.tagline}</p>
 
         {project.status && (
-          <p className="mt-3 inline-flex rounded-full border border-white/12 bg-white/4 px-3 py-1 font-mono text-[11px] text-white/70">
+          <p className="mt-3 inline-flex rounded-full border border-white/12 bg-white/4 px-3 py-1 font-mono text-[12px] fine:text-[11px] text-white/70">
             {project.status}
           </p>
         )}
@@ -63,14 +63,14 @@ function ExpansionCard({
 
         {project.ownership && (
           <div className="mt-5">
-            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">
+            <p className="font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.2em] text-white/55">
               What I owned
             </p>
             <ul className="mt-2 flex flex-wrap gap-1.5">
               {project.ownership.map((o) => (
                 <li
                   key={o}
-                  className="rounded-md border border-white/10 bg-white/4 px-2 py-0.5 text-[12px] text-white/70"
+                  className="rounded-md border border-white/10 bg-white/4 px-2 py-0.5 text-[13px] fine:text-[12px] text-white/70"
                 >
                   {o}
                 </li>
@@ -83,7 +83,7 @@ function ExpansionCard({
           {project.metrics.map((m) => (
             <div key={m.label} className="bg-ink-950/85 px-3 py-3.5 text-center">
               <div className={`font-display text-lg font-semibold ${a.text}`}>{m.value}</div>
-              <div className="mt-0.5 text-[10px] uppercase tracking-wider text-white/55">
+              <div className="mt-0.5 text-[11.5px] fine:text-[10px] uppercase tracking-wider text-white/55">
                 {m.label}
               </div>
             </div>
@@ -94,7 +94,7 @@ function ExpansionCard({
           {project.stack.map((t) => (
             <span
               key={t}
-              className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/58"
+              className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[12px] fine:text-[11px] text-white/58"
             >
               {t}
             </span>
@@ -106,7 +106,7 @@ function ExpansionCard({
             <button
               onClick={() => setOverride(!open)}
               aria-expanded={open}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/4 px-3 py-1.5 font-mono text-[11px] text-white/62 transition hover:border-white/25 hover:text-white"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/4 min-h-11 fine:min-h-0 px-3 py-1.5 font-mono text-[12px] fine:text-[11px] text-white/62 transition hover:border-white/25 hover:text-white"
             >
               Architecture
               <motion.svg
@@ -126,7 +126,7 @@ function ExpansionCard({
           {project.caseStudy && (
             <button
               onClick={() => onOpen(project)}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/4 px-3 py-1.5 font-mono text-[11px] text-white/62 transition hover:border-white/25 hover:text-white"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/4 min-h-11 fine:min-h-0 px-3 py-1.5 font-mono text-[12px] fine:text-[11px] text-white/62 transition hover:border-white/25 hover:text-white"
             >
               Deep-dive case study
             </button>

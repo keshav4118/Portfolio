@@ -47,7 +47,7 @@ export default function Flagship() {
 
         {project.status && (
           <Reveal delay={0.05}>
-            <p className="mt-5 inline-flex rounded-full border border-white/12 bg-white/4 px-3 py-1 font-mono text-[11px] text-white/70">
+            <p className="mt-5 inline-flex rounded-full border border-white/12 bg-white/4 px-3 py-1 font-mono text-[12px] fine:text-[11px] text-white/70">
               {project.status}
             </p>
           </Reveal>
@@ -74,10 +74,10 @@ export default function Flagship() {
           </div>
         </Reveal>
 
-        <div className="mt-14 grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
+        <div className="mt-14 grid grid-cols-1 gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
           <div>
             <Reveal>
-              <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/55">
+              <h3 className="font-mono text-[12px] fine:text-[11px] uppercase tracking-[0.2em] text-white/55">
                 The problem
               </h3>
               <ul className="mt-4 space-y-2.5">
@@ -95,14 +95,14 @@ export default function Flagship() {
 
             {project.ownership && (
               <Reveal delay={0.06}>
-                <h3 className="mt-10 font-mono text-[11px] uppercase tracking-[0.2em] text-white/55">
+                <h3 className="mt-10 font-mono text-[12px] fine:text-[11px] uppercase tracking-[0.2em] text-white/55">
                   What I owned
                 </h3>
                 <ul className="mt-4 flex flex-wrap gap-1.5">
                   {project.ownership.map((o) => (
                     <li
                       key={o}
-                      className="rounded-md border border-white/10 bg-white/4 px-2.5 py-1 text-[12.5px] text-white/70"
+                      className="rounded-md border border-white/10 bg-white/4 px-2.5 py-1 text-[13.5px] fine:text-[12.5px] text-white/70"
                     >
                       {o}
                     </li>
@@ -112,7 +112,7 @@ export default function Flagship() {
             )}
 
             <Reveal delay={0.1}>
-              <h3 className="mt-10 font-mono text-[11px] uppercase tracking-[0.2em] text-white/55">
+              <h3 className="mt-10 font-mono text-[12px] fine:text-[11px] uppercase tracking-[0.2em] text-white/55">
                 What changed
               </h3>
               <dl className="mt-4 space-y-4">
@@ -127,8 +127,8 @@ export default function Flagship() {
           </div>
 
           <Reveal delay={0.14} direction="left">
-            <div>
-              <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/55">
+            <div className="min-w-0">
+              <h3 className="font-mono text-[12px] fine:text-[11px] uppercase tracking-[0.2em] text-white/55">
                 The system
               </h3>
               <div className="mt-4 rounded-2xl border border-white/8 bg-ink-950/60 p-4">
@@ -148,7 +148,7 @@ export default function Flagship() {
                     >
                       {m.value}
                     </div>
-                    <div className="mt-0.5 text-[10px] uppercase tracking-wider text-white/55">
+                    <div className="mt-0.5 text-[11.5px] fine:text-[10px] uppercase tracking-wider text-white/55">
                       {m.label}
                     </div>
                   </div>
@@ -159,7 +159,7 @@ export default function Flagship() {
                 {project.stack.map((t) => (
                   <span
                     key={t}
-                    className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/58"
+                    className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[12px] fine:text-[11px] text-white/58"
                   >
                     {t}
                   </span>
@@ -173,10 +173,10 @@ export default function Flagship() {
         {deep && project.demo && (
           <Reveal delay={0.1}>
             <div className="mt-12">
-              <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/55">
+              <h3 className="font-mono text-[12px] fine:text-[11px] uppercase tracking-[0.2em] text-white/55">
                 The payload, stage by stage
               </h3>
-              <p className="mb-3 mt-2 text-[13px] text-white/55">
+              <p className="mb-3 mt-2 text-[14px] fine:text-[13px] text-white/55">
                 A simulation of the real payload shapes — illustrative, not a live service.
               </p>
               <Demo demo={project.demo} />

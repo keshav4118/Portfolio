@@ -58,7 +58,7 @@ export default function Experience() {
                       {job.role}
                     </h3>
                     {job.current && (
-                      <span className="rounded-full border border-emerald-400/25 bg-emerald-400/10 px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-emerald-300">
+                      <span className="rounded-full border border-emerald-400/25 bg-emerald-400/10 px-2 py-0.5 font-mono text-[11.5px] fine:text-[10px] uppercase tracking-wider text-emerald-300">
                         Current
                       </span>
                     )}
@@ -69,7 +69,7 @@ export default function Experience() {
                     <span className="mx-2 text-white/30">·</span>
                     {job.location}
                     <span className="mx-2 text-white/30">·</span>
-                    <span className="font-mono text-[13px]">{job.period}</span>
+                    <span className="font-mono text-[14px] fine:text-[13px]">{job.period}</span>
                   </p>
 
                   <ul className="mt-5 max-w-3xl space-y-3">
@@ -85,7 +85,7 @@ export default function Experience() {
                     {job.tags.map((t) => (
                       <span
                         key={t}
-                        className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/65"
+                        className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[12px] fine:text-[11px] text-white/65"
                       >
                         {t}
                       </span>

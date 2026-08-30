@@ -123,7 +123,7 @@ export default function Contact() {
                     </svg>
                   </span>
                   <span className="min-w-0">
-                    <span className="block font-mono text-[10px] uppercase tracking-[0.18em] text-white/58">
+                    <span className="block font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.18em] text-white/58">
                       {c.label}
                     </span>
                     <span className="block truncate text-[15px] text-white/85">
@@ -153,7 +153,7 @@ export default function Contact() {
               <h3 className="font-display text-xl font-semibold text-white">
                 Compose a message
               </h3>
-              <p className="mt-1.5 text-[13px] text-white/62">
+              <p className="mt-1.5 text-[14px] fine:text-[13px] text-white/62">
                 This opens your own mail client with the message pre-filled — no form
                 submission, nothing stored here.
               </p>
@@ -215,7 +215,7 @@ export default function Contact() {
                 </div>
               </div>
 
-              <p className="mt-4 text-center text-[12px] text-white/58">
+              <p className="mt-4 text-center text-[13px] fine:text-[12px] text-white/58">
                 No mail client?{" "}
                 <a
                   href={`mailto:${profile.email}`}

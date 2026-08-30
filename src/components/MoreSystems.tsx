@@ -39,18 +39,18 @@ export default function MoreSystems() {
 
                   <div className="flex items-baseline justify-between gap-3">
                     <h3 className="font-display text-xl font-semibold text-white">{p.name}</h3>
-                    <span className={`shrink-0 font-mono text-[10px] uppercase tracking-[0.16em] ${a.text}`}>
+                    <span className={`shrink-0 font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.16em] ${a.text}`}>
                       {p.category}
                     </span>
                   </div>
-                  <p className="mt-1 text-[13px] text-white/58">{p.tagline}</p>
+                  <p className="mt-1 text-[14px] fine:text-[13px] text-white/58">{p.tagline}</p>
                   {p.status && (
-                    <p className="mt-2 font-mono text-[10.5px] text-white/58">{p.status}</p>
+                    <p className="mt-2 font-mono text-[11.5px] fine:text-[10.5px] text-white/58">{p.status}</p>
                   )}
 
                   <ul className="mt-4 flex flex-1 flex-wrap gap-x-4 gap-y-1.5">
                     {p.metrics.map((m) => (
-                      <li key={m.label} className="text-[13px] text-white/62">
+                      <li key={m.label} className="text-[14px] fine:text-[13px] text-white/62">
                         <span className={`font-display font-semibold ${a.text}`}>{m.value}</span>{" "}
                         {m.label}
                       </li>
@@ -61,18 +61,18 @@ export default function MoreSystems() {
                     {p.stack.slice(0, 5).map((t) => (
                       <span
                         key={t}
-                        className="rounded-md border border-white/8 bg-white/4 px-2 py-0.5 font-mono text-[10.5px] text-white/55"
+                        className="rounded-md border border-white/8 bg-white/4 px-2 py-0.5 font-mono text-[11.5px] fine:text-[10.5px] text-white/55"
                       >
                         {t}
                       </span>
                     ))}
                   </div>
 
-                  <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-white/8 pt-4 text-[12px]">
+                  <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-white/8 pt-4 text-[13px] fine:text-[12px]">
                     {p.caseStudy && (
                       <button
                         onClick={() => setActive(p)}
-                        className="font-medium transition hover:opacity-80"
+                        className="inline-flex min-h-11 items-center font-medium transition hover:opacity-80 fine:min-h-0"
                         style={{ color: "var(--chapter-text)" }}
                       >
                         Read the teardown
@@ -83,7 +83,7 @@ export default function MoreSystems() {
                         href={p.links.github}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-white/58 transition hover:text-white"
+                        className="inline-flex min-h-11 items-center text-white/58 transition hover:text-white fine:min-h-0"
                       >
                         GitHub ↗
                       </a>
@@ -98,7 +98,7 @@ export default function MoreSystems() {
         {labs.length > 0 && (
           <Reveal delay={0.2}>
             <div className="mt-8 rounded-2xl border border-dashed border-white/12 p-6">
-              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/58">
+              <p className="font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.2em] text-white/58">
                 Labs · personal builds
               </p>
               <div className="mt-4 flex flex-wrap items-baseline gap-x-4 gap-y-2">
@@ -106,7 +106,7 @@ export default function MoreSystems() {
                   <p key={p.name} className="text-[14px] text-white/62">
                     <span className="font-medium text-white/85">{p.name}</span>{" "}
                     <span className="text-white/60">— {p.tagline}.</span>{" "}
-                    <span className="font-mono text-[12px] text-white/58">
+                    <span className="font-mono text-[13px] fine:text-[12px] text-white/58">
                       {p.metrics.map((m) => `${m.value} ${m.label}`).join(" · ")}
                     </span>
                   </p>
