@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { profile, highlights } from "@/data/site";
+import { profile, stats } from "@/data/site";
+import DepthToggle from "./depth/DepthToggle";
 
 function useTypewriter(words: string[], speed = 70, pause = 1700) {
   const [index, setIndex] = useState(0);
@@ -130,8 +131,14 @@ export default function Hero() {
           >
             <span className="hidden h-px w-8 bg-glow-cyan/60 sm:block" />
             <p className="font-mono text-base text-white/75 sm:text-lg">
-              {typed}
-              <span className="caret ml-0.5 text-glow-cyan">_</span>
+              {/* The roles live in the markup, not in the animation. A crawler
+                  or a screen reader gets the full list; the typewriter is a
+                  presentation layer on top of it. */}
+              <span className="sr-only">{profile.roles.join(" \u00b7 ")}</span>
+              <span aria-hidden>
+                {typed}
+                <span className="caret ml-0.5 text-glow-cyan">_</span>
+              </span>
             </p>
           </motion.div>
 
@@ -141,10 +148,10 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 1.3 }}
             className="mt-6 max-w-xl text-[15px] leading-relaxed text-white/55 sm:text-base"
           >
-            I build backend systems that hold up under load and scrutiny —
-            reconciliation at <strong className="font-semibold text-white/85">10M+
-            transactions a day</strong>, ETL pipelines tripled in throughput, and
-            AI agent workflows that stay auditable end to end.
+            {profile.headline} Reconciliation at{" "}
+            <strong className="font-semibold text-white/90">10M+ transactions a day</strong>,
+            ETL pipelines tripled in throughput, and AI agent workflows that stay
+            auditable end to end.
           </motion.p>
 
           <motion.div
@@ -154,13 +161,13 @@ export default function Hero() {
             className="mt-9 flex flex-wrap items-center gap-3"
           >
             <a
-              href="#projects"
+              href="#flagship"
               className="group relative overflow-hidden rounded-full bg-gradient-to-r from-glow-cyan to-glow-violet px-6 py-3 text-sm font-semibold text-ink-950 transition-transform hover:scale-[1.03]"
             >
-              <span className="relative z-10">View my work</span>
+              <span className="relative z-10">Explore the flagship</span>
               <span className="absolute inset-0 translate-y-full bg-white transition-transform duration-300 group-hover:translate-y-0" />
               <span className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                View my work
+                Explore the flagship
               </span>
             </a>
 
@@ -168,7 +175,7 @@ export default function Hero() {
               href="#contact"
               className="rounded-full border border-white/14 px-6 py-3 text-sm font-medium text-white/85 transition hover:border-white/30 hover:bg-white/6"
             >
-              Get in touch
+              Talk to me
             </a>
 
             <a
@@ -189,19 +196,33 @@ export default function Hero() {
             </a>
           </motion.div>
 
-          <motion.ul
+          <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 1.6 }}
-            className="mt-12 flex flex-wrap gap-x-6 gap-y-2 font-mono text-[11px] uppercase tracking-wider text-white/58"
+            className="mt-12 flex flex-wrap gap-x-8 gap-y-4"
           >
-            {highlights.slice(0, 3).map((h) => (
-              <li key={h} className="flex items-center gap-2">
-                <span className="h-1 w-1 rounded-full bg-glow-cyan/70" />
-                {h}
-              </li>
+            {stats.map((s) => (
+              <div key={s.label}>
+                <div className="font-display text-2xl font-semibold text-gradient">
+                  {"prefix" in s && s.prefix ? s.prefix : null}
+                  {s.value}
+                  {s.suffix}
+                </div>
+                <div className="mt-0.5 font-mono text-[10.5px] uppercase tracking-wider text-white/58">
+                  {s.label}
+                </div>
+              </div>
             ))}
-          </motion.ul>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.8, delay: 1.75 }}
+          >
+            <DepthToggle className="mt-10" />
+          </motion.div>
         </div>
       </motion.div>
 

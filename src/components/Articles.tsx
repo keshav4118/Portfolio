@@ -86,11 +86,11 @@ export default function Articles() {
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
-          index="05"
-          eyebrow="Writing"
-          title="Architecture teardowns"
+          index="06"
+          eyebrow="Engineering decisions"
+          title="Not what I built. Why I built it that way."
           description="Three problems worth writing down — what I tried first, what the measurements said, and what I removed afterwards."
-          beat="What the measurements said, and what I deleted afterwards."
+          beat="Architecture teardowns \u2014 what the measurements said, and what I deleted afterwards."
         />
 
         <div className="mt-14 grid gap-5 lg:grid-cols-3">
@@ -148,9 +148,9 @@ export default function Articles() {
           })}
         </div>
         <ChapterOutro
-          line="Opinions are cheap without something backing them."
-          href="#certifications"
-          cta="See the credentials"
+          line="Now the technology list makes sense \u2014 every tool below was earned on the work above."
+          href="#skills"
+          cta="See the toolkit"
         />
       </div>
 

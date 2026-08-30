@@ -16,16 +16,27 @@ below): an intro hook, a problem, a journey, a solution, and a climax CTA. Each 
 owns a section, an accent colour, a camera position and a particle formation, and each one
 closes with a mini-CTA that hands off to the next.
 
-| # | Chapter | Section | 3D beat |
-|---|---------|---------|---------|
-| 00 | The hook | Hero | A dense core, holding together |
-| 01 | The problem | About | The core under strain — squashed, spiking |
-| 02 | The toolkit | Skills | It breaks into five clusters; the tech labels surface |
-| 03 | The climb | Experience | The cloud winds into an ascending double helix |
-| 04 | The systems | Projects | The helix resolves into an ordered 3D lattice |
-| 05 | The lessons | Writing | The lattice thins into clean concentric orbits |
-| 06 | The proof | Certifications | Three crystalline, ordered shells |
-| 07 | The invitation | Contact | Everything converges back to one luminous core |
+| # | Chapter | Section | What the visitor should feel |
+|---|---------|---------|------------------------------|
+| 00 | The hook | Hero | "This isn't a generic Python developer." |
+| 01 | The proof | Impact | "These numbers are substantial." |
+| 02 | The climb | Experience | "The same company kept promoting him." |
+| 03 | The flagship | ReconSyde | "He has actually operated serious systems." |
+| 04 | The expansion | QA Platform, Dev Pipeline | "Systems that test systems. Then systems that build them." |
+| 05 | More systems | HRMS, LeadOS, TradeSage, DevSecOps | "There is depth behind the three." |
+| 06 | Engineering decisions | Teardowns | "He thinks in trade-offs, not frameworks." |
+| 07 | The toolkit | Skills | "Now I understand why these are on his résumé." |
+| 08 | Verified | Credentials, education | "I can check all of this." |
+| 09 | The invitation | Contact | "I know exactly how to reach him." |
+
+The order is the point: impact and progression come **before** the technology
+list. A toolkit shown first reads as a catalogue; shown last, every entry has
+already been earned by something above it.
+
+Projects are tiered rather than flat — `flagship` gets its own chapter,
+`expansion` carries the three-step arc, `more` is four compact cards, and `lab`
+(the roadmap tracker) is a single line so a personal build never competes with
+production work.
 
 One `<Canvas>` renders all of it. `StoryStage` writes scroll position, floating chapter
 index and pointer into a plain mutable object (`storyState.ts`) that the render loop reads
@@ -200,6 +211,25 @@ Three.js rules taken from the same skill and enforced here:
 The full extracted constraint list, including what was rejected and why, is in the commit
 that introduced the story.
 
+## Depth: one page, two readers
+
+The hero offers **Recruiter · 60 seconds** or **Engineer · deep dive**. It is not
+two sites — it decides what is *expanded by default*: architecture diagrams, the
+full forty-item toolkit, the eight course credentials and the interactive
+payload viewers. Everything stays in the DOM either way, so the choice never
+costs a crawler or a screen reader anything, and every collapsed thing is still
+one click away in recruiter mode.
+
+## Nothing important lives only in JavaScript
+
+Animated numbers and the typewriter role are presentation, never the source of
+truth. `Counter` renders the real figure in the markup and marks the ticking
+layer `aria-hidden`; the hero renders the full role list the same way. A crawler,
+a reader-mode parser or a visitor with JS disabled sees `10M+`, `3×`, `−40%`,
+`6` and `Python Backend Engineer · Applied AI · Technical Lead` — not `0+` and a
+bare underscore. `./start.sh contrast` and a curl of the served HTML both check
+this.
+
 ## Contrast, and how it is checked
 
 Putting a live particle field behind text is the obvious way to make a portfolio
@@ -219,7 +249,7 @@ person actually sees:
 ./start.sh contrast     # exits non-zero if anything is below AA
 ```
 
-It reports 214 text runs across 8 sections × 2 viewports, and writes
+It reports 312 text runs across 10 sections × 2 viewports, and writes
 `reports/contrast.json`. The current state is **0 below AA**.
 
 The first run of this found 48 failures — and none of them were caused by the 3D. Every

@@ -17,7 +17,7 @@ export default function Footer() {
               </span>
             </a>
             <p className="mt-3 max-w-sm text-[13px] leading-relaxed text-white/58">
-              {profile.title} · {profile.subtitle}
+              {profile.identity}
               <br />
               {profile.location} — {profile.openTo}
             </p>

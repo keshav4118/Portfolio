@@ -124,7 +124,7 @@ async function auditSection(page, scratch, label, sectionId, dpr) {
     await scratch.setContent('<body></body>');
     await p.goto(URL, { waitUntil: 'load' });
     await p.waitForTimeout(3500);
-    for (const id of ['home', 'about', 'skills', 'experience', 'projects', 'writing', 'certifications', 'contact']) {
+    for (const id of ['home', 'impact', 'experience', 'flagship', 'expansion', 'systems', 'writing', 'skills', 'certifications', 'contact']) {
       results.push(...(await auditSection(p, scratch, label, id, 2)));
       await p.reload({ waitUntil: 'load' });   // restore rAF
       await p.waitForTimeout(2200);

@@ -22,12 +22,12 @@ const jetbrains = JetBrains_Mono({
 });
 
 const description =
-  "Python Backend / AI Engineer and Technical Lead — Django, DRF, FastAPI, Celery, PostgreSQL, LangGraph and RAG. 5 years building reconciliation, ETL and agent systems that stay measurable and auditable.";
+  "Python Backend Engineer · Applied AI · Technical Lead. I build backend systems that survive scale, failure and scrutiny — 10M+ transactions a day reconciled, 3× ETL throughput, 6 engineers led.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://keshavsharma.vercel.app"),
   title: {
-    default: `${profile.name} — ${profile.title}`,
+    default: `${profile.name} — ${profile.identity}`,
     template: `%s · ${profile.name}`,
   },
   description,

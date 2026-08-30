@@ -1,0 +1,5930 @@
+[
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "Based in Gurgaon · open to relocation & remo",
+  "size": 11,
+  "large": false,
+  "ratio": 8.12,
+  "need": 4.5,
+  "fg": [
+   171,
+   170,
+   173
+  ],
+  "bg": [
+   18,
+   17,
+   24
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "Python Backe",
+  "size": 18,
+  "large": false,
+  "ratio": 11.09,
+  "need": 4.5,
+  "fg": [
+   192,
+   192,
+   194
+  ],
+  "bg": [
+   6,
+   6,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "I build backend systems that survive scale, ",
+  "size": 16,
+  "large": false,
+  "ratio": 9.34,
+  "need": 4.5,
+  "fg": [
+   177,
+   176,
+   179
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "10M+ transactions a day",
+  "size": 16,
+  "large": false,
+  "ratio": 15.94,
+  "need": 4.5,
+  "fg": [
+   229,
+   228,
+   230
+  ],
+  "bg": [
+   6,
+   6,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "Explore the flagship",
+  "size": 14,
+  "large": false,
+  "ratio": 8.3,
+  "need": 4.5,
+  "fg": [
+   7,
+   7,
+   13
+  ],
+  "bg": [
+   103,
+   171,
+   241
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "Talk to me",
+  "size": 14,
+  "large": false,
+  "ratio": 14.3,
+  "need": 4.5,
+  "fg": [
+   217,
+   217,
+   218
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "transactions / day",
+  "size": 11,
+  "large": false,
+  "ratio": 6.84,
+  "need": 4.5,
+  "fg": [
+   150,
+   150,
+   153
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "ETL throughput",
+  "size": 11,
+  "large": false,
+  "ratio": 6.82,
+  "need": 4.5,
+  "fg": [
+   150,
+   150,
+   153
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "memory use",
+  "size": 11,
+  "large": false,
+  "ratio": 6.84,
+  "need": 4.5,
+  "fg": [
+   151,
+   151,
+   153
+  ],
+  "bg": [
+   8,
+   8,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "engineers led",
+  "size": 11,
+  "large": false,
+  "ratio": 6.85,
+  "need": 4.5,
+  "fg": [
+   151,
+   151,
+   153
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "Choose your depth",
+  "size": 10,
+  "large": false,
+  "ratio": 6.18,
+  "need": 4.5,
+  "fg": [
+   142,
+   142,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "Recruiter",
+  "size": 13,
+  "large": false,
+  "ratio": 8.73,
+  "need": 4.5,
+  "fg": [
+   10,
+   11,
+   19
+  ],
+  "bg": [
+   92,
+   181,
+   240
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "60 seconds",
+  "size": 13,
+  "large": false,
+  "ratio": 5.76,
+  "need": 4.5,
+  "fg": [
+   24,
+   27,
+   46
+  ],
+  "bg": [
+   123,
+   144,
+   243
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "Engineer",
+  "size": 13,
+  "large": false,
+  "ratio": 9.11,
+  "need": 4.5,
+  "fg": [
+   181,
+   180,
+   182
+  ],
+  "bg": [
+   17,
+   17,
+   23
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "deep dive",
+  "size": 13,
+  "large": false,
+  "ratio": 7.02,
+  "need": 4.5,
+  "fg": [
+   159,
+   158,
+   160
+  ],
+  "bg": [
+   17,
+   17,
+   23
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "The proof",
+  "size": 12,
+  "large": false,
+  "ratio": 8.37,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   14
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "What the work actually moved",
+  "size": 48,
+  "large": true,
+  "ratio": 19.99,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "The numbers first — the rest of the page is ",
+  "size": 13,
+  "large": false,
+  "ratio": 11.97,
+  "need": 4.5,
+  "fg": [
+   126,
+   211,
+   251
+  ],
+  "bg": [
+   7,
+   8,
+   14
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "transactions / day",
+  "size": 13,
+  "large": false,
+  "ratio": 14.08,
+  "need": 4.5,
+  "fg": [
+   217,
+   217,
+   219
+  ],
+  "bg": [
+   9,
+   10,
+   16
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "reconciled, and auditable",
+  "size": 12,
+  "large": false,
+  "ratio": 6.2,
+  "need": 4.5,
+  "fg": [
+   144,
+   144,
+   147
+  ],
+  "bg": [
+   9,
+   10,
+   17
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "ETL throughput",
+  "size": 13,
+  "large": false,
+  "ratio": 14.05,
+  "need": 4.5,
+  "fg": [
+   217,
+   217,
+   218
+  ],
+  "bg": [
+   9,
+   9,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "on the same hardware",
+  "size": 12,
+  "large": false,
+  "ratio": 6.21,
+  "need": 4.5,
+  "fg": [
+   144,
+   144,
+   147
+  ],
+  "bg": [
+   9,
+   9,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "memory use",
+  "size": 13,
+  "large": false,
+  "ratio": 14.05,
+  "need": 4.5,
+  "fg": [
+   217,
+   217,
+   218
+  ],
+  "bg": [
+   9,
+   9,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "chunked, streaming loads",
+  "size": 12,
+  "large": false,
+  "ratio": 6.22,
+  "need": 4.5,
+  "fg": [
+   144,
+   144,
+   147
+  ],
+  "bg": [
+   9,
+   9,
+   16
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "engineers led",
+  "size": 13,
+  "large": false,
+  "ratio": 14.03,
+  "need": 4.5,
+  "fg": [
+   217,
+   217,
+   218
+  ],
+  "bg": [
+   9,
+   9,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "as technical lead",
+  "size": 12,
+  "large": false,
+  "ratio": 6.22,
+  "need": 4.5,
+  "fg": [
+   144,
+   144,
+   147
+  ],
+  "bg": [
+   9,
+   9,
+   16
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "5 years building backends, all of it in prod",
+  "size": 13,
+  "large": false,
+  "ratio": 6.81,
+  "need": 4.5,
+  "fg": [
+   150,
+   152,
+   154
+  ],
+  "bg": [
+   8,
+   11,
+   17
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "70% less manual reconciliation effort",
+  "size": 13,
+  "large": false,
+  "ratio": 6.85,
+  "need": 4.5,
+  "fg": [
+   151,
+   151,
+   153
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "80% less security-audit effort",
+  "size": 13,
+  "large": false,
+  "ratio": 6.78,
+  "need": 4.5,
+  "fg": [
+   150,
+   150,
+   153
+  ],
+  "bg": [
+   8,
+   8,
+   14
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "50–60M-row audit tables inside a 7-second bu",
+  "size": 13,
+  "large": false,
+  "ratio": 6.73,
+  "need": 4.5,
+  "fg": [
+   151,
+   152,
+   157
+  ],
+  "bg": [
+   10,
+   13,
+   25
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "Python Backend Engineer and Technical Lead w",
+  "size": 17,
+  "large": false,
+  "ratio": 9.62,
+  "need": 4.5,
+  "fg": [
+   180,
+   179,
+   181
+  ],
+  "bg": [
+   7,
+   8,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "Recently I have extended into applied GenAI ",
+  "size": 17,
+  "large": false,
+  "ratio": 9.64,
+  "need": 4.5,
+  "fg": [
+   180,
+   179,
+   181
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "Numbers are a claim. The next section is who",
+  "size": 15,
+  "large": false,
+  "ratio": 8.41,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "impact",
+  "text": "See the climb",
+  "size": 12,
+  "large": false,
+  "ratio": 12.03,
+  "need": 4.5,
+  "fg": [
+   126,
+   211,
+   251
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Experience",
+  "size": 12,
+  "large": false,
+  "ratio": 8.41,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Five years. One company. Three levels.",
+  "size": 48,
+  "large": true,
+  "ratio": 20.03,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   12
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Five years. One company. Three levels.",
+  "size": 13,
+  "large": false,
+  "ratio": 10.07,
+  "need": 4.5,
+  "fg": [
+   165,
+   180,
+   251
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Junior Developer to Team Lead at BancApp Aut",
+  "size": 18,
+  "large": false,
+  "ratio": 6.21,
+  "need": 4.5,
+  "fg": [
+   142,
+   142,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Team Lead",
+  "size": 24,
+  "large": true,
+  "ratio": 20.03,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "BancApp Automation Pvt Ltd",
+  "size": 14,
+  "large": false,
+  "ratio": 11.09,
+  "need": 4.5,
+  "fg": [
+   192,
+   192,
+   194
+  ],
+  "bg": [
+   6,
+   6,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Gurgaon, India",
+  "size": 14,
+  "large": false,
+  "ratio": 10.61,
+  "need": 4.5,
+  "fg": [
+   188,
+   188,
+   190
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Jan 2023 — Present",
+  "size": 13,
+  "large": false,
+  "ratio": 5.24,
+  "need": 4.5,
+  "fg": [
+   131,
+   130,
+   134
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Sustained delivery across a 6-engineer Pytho",
+  "size": 15,
+  "large": false,
+  "ratio": 7.3,
+  "need": 4.5,
+  "fg": [
+   156,
+   155,
+   158
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Reduced manual reconciliation effort by 70% ",
+  "size": 15,
+  "large": false,
+  "ratio": 7.3,
+  "need": 4.5,
+  "fg": [
+   155,
+   155,
+   158
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Tripled ETL throughput and reduced memory us",
+  "size": 15,
+  "large": false,
+  "ratio": 7.3,
+  "need": 4.5,
+  "fg": [
+   156,
+   156,
+   158
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Prepared Audit Trail operations for 50–60M-r",
+  "size": 15,
+  "large": false,
+  "ratio": 7.3,
+  "need": 4.5,
+  "fg": [
+   156,
+   156,
+   158
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Expanded release evidence to 181 Django test",
+  "size": 15,
+  "large": false,
+  "ratio": 7.3,
+  "need": 4.5,
+  "fg": [
+   155,
+   156,
+   158
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Reduced manual security-audit effort by 80% ",
+  "size": 15,
+  "large": false,
+  "ratio": 7.3,
+  "need": 4.5,
+  "fg": [
+   155,
+   155,
+   158
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "experience",
+  "text": "Covered ~1.5 years of client data across 120",
+  "size": 15,
+  "large": false,
+  "ratio": 7.3,
+  "need": 4.5,
+  "fg": [
+   156,
+   155,
+   158
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "The flagship",
+  "size": 12,
+  "large": false,
+  "ratio": 8.34,
+  "need": 4.5,
+  "fg": [
+   167,
+   168,
+   171
+  ],
+  "bg": [
+   7,
+   10,
+   17
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "ReconSyde",
+  "size": 48,
+  "large": true,
+  "ratio": 19.78,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   7,
+   9,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "Ten million transactions a day, every one of",
+  "size": 13,
+  "large": false,
+  "ratio": 13.37,
+  "need": 4.5,
+  "fg": [
+   104,
+   231,
+   248
+  ],
+  "bg": [
+   8,
+   12,
+   19
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "transactions every day.",
+  "size": 24,
+  "large": true,
+  "ratio": 14.13,
+  "need": 3,
+  "fg": [
+   217,
+   218,
+   219
+  ],
+  "bg": [
+   7,
+   10,
+   17
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "And every one of them had to stay traceable.",
+  "size": 15,
+  "large": false,
+  "ratio": 7.64,
+  "need": 4.5,
+  "fg": [
+   160,
+   161,
+   164
+  ],
+  "bg": [
+   7,
+   11,
+   18
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "The problem",
+  "size": 11,
+  "large": false,
+  "ratio": 6.19,
+  "need": 4.5,
+  "fg": [
+   143,
+   143,
+   146
+  ],
+  "bg": [
+   7,
+   8,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "Multi-format files from dozens of institutio",
+  "size": 15,
+  "large": false,
+  "ratio": 9.08,
+  "need": 4.5,
+  "fg": [
+   174,
+   175,
+   177
+  ],
+  "bg": [
+   7,
+   9,
+   16
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "Millions of transactions a day",
+  "size": 15,
+  "large": false,
+  "ratio": 9.09,
+  "need": 4.5,
+  "fg": [
+   174,
+   175,
+   177
+  ],
+  "bg": [
+   7,
+   8,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "Failures that must never double-count money",
+  "size": 15,
+  "large": false,
+  "ratio": 9.09,
+  "need": 4.5,
+  "fg": [
+   174,
+   175,
+   177
+  ],
+  "bg": [
+   7,
+   8,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "Every decision provable to an auditor months",
+  "size": 15,
+  "large": false,
+  "ratio": 9.1,
+  "need": 4.5,
+  "fg": [
+   174,
+   175,
+   177
+  ],
+  "bg": [
+   7,
+   8,
+   14
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "What changed",
+  "size": 11,
+  "large": false,
+  "ratio": 6.2,
+  "need": 4.5,
+  "fg": [
+   142,
+   143,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "Chunking",
+  "size": 14,
+  "large": false,
+  "ratio": 15.91,
+  "need": 4.5,
+  "fg": [
+   229,
+   228,
+   230
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "peak memory becomes a function of chunk size",
+  "size": 14,
+  "large": false,
+  "ratio": 6.84,
+  "need": 4.5,
+  "fg": [
+   150,
+   150,
+   153
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "Idempotency",
+  "size": 14,
+  "large": false,
+  "ratio": 15.93,
+  "need": 4.5,
+  "fg": [
+   229,
+   228,
+   230
+  ],
+  "bg": [
+   6,
+   6,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "a deterministic business key, so replay conv",
+  "size": 14,
+  "large": false,
+  "ratio": 6.85,
+  "need": 4.5,
+  "fg": [
+   150,
+   150,
+   153
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "Schema validation",
+  "size": 14,
+  "large": false,
+  "ratio": 15.92,
+  "need": 4.5,
+  "fg": [
+   229,
+   228,
+   230
+  ],
+  "bg": [
+   7,
+   6,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "an unexpected column fails at the edge, loud",
+  "size": 14,
+  "large": false,
+  "ratio": 6.85,
+  "need": 4.5,
+  "fg": [
+   150,
+   150,
+   153
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "Index strategy",
+  "size": 14,
+  "large": false,
+  "ratio": 15.92,
+  "need": 4.5,
+  "fg": [
+   229,
+   228,
+   230
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "The system",
+  "size": 11,
+  "large": false,
+  "ratio": 6.16,
+  "need": 4.5,
+  "fg": [
+   143,
+   147,
+   150
+  ],
+  "bg": [
+   8,
+   16,
+   23
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "txns / day",
+  "size": 10,
+  "large": false,
+  "ratio": 6.16,
+  "need": 4.5,
+  "fg": [
+   144,
+   143,
+   147
+  ],
+  "bg": [
+   9,
+   9,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "throughput",
+  "size": 10,
+  "large": false,
+  "ratio": 6.15,
+  "need": 4.5,
+  "fg": [
+   144,
+   143,
+   147
+  ],
+  "bg": [
+   9,
+   9,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "The expansion",
+  "size": 12,
+  "large": false,
+  "ratio": 8.41,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Systems that test, systems that build",
+  "size": 48,
+  "large": true,
+  "ratio": 20.04,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   12
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Systems that test systems. Then systems that",
+  "size": 13,
+  "large": false,
+  "ratio": 8.18,
+  "need": 4.5,
+  "fg": [
+   231,
+   122,
+   248
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Backend at scale was the foundation. These t",
+  "size": 18,
+  "large": false,
+  "ratio": 6.21,
+  "need": 4.5,
+  "fg": [
+   143,
+   143,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Then I started building systems that test sy",
+  "size": 20,
+  "large": false,
+  "ratio": 13.87,
+  "need": 4.5,
+  "fg": [
+   219,
+   219,
+   219
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "QA Automation Platform",
+  "size": 30,
+  "large": true,
+  "ratio": 19.19,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   13,
+   13,
+   19
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Platform",
+  "size": 11,
+  "large": false,
+  "ratio": 10.33,
+  "need": 4.5,
+  "fg": [
+   196,
+   180,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Configuration-driven black-box QA",
+  "size": 14,
+  "large": false,
+  "ratio": 6.81,
+  "need": 4.5,
+  "fg": [
+   153,
+   153,
+   156
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Clients onboard any web or API product with ",
+  "size": 15,
+  "large": false,
+  "ratio": 7.6,
+  "need": 4.5,
+  "fg": [
+   162,
+   162,
+   165
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "backend tests",
+  "size": 10,
+  "large": false,
+  "ratio": 6.19,
+  "need": 4.5,
+  "fg": [
+   144,
+   144,
+   148
+  ],
+  "bg": [
+   10,
+   10,
+   16
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "browser acceptance",
+  "size": 10,
+  "large": false,
+  "ratio": 6.18,
+  "need": 4.5,
+  "fg": [
+   144,
+   144,
+   148
+  ],
+  "bg": [
+   10,
+   10,
+   16
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "test engines",
+  "size": 10,
+  "large": false,
+  "ratio": 6.18,
+  "need": 4.5,
+  "fg": [
+   144,
+   144,
+   148
+  ],
+  "bg": [
+   11,
+   10,
+   17
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Playwright",
+  "size": 11,
+  "large": false,
+  "ratio": 6.57,
+  "need": 4.5,
+  "fg": [
+   157,
+   157,
+   160
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 6.56,
+  "need": 4.5,
+  "fg": [
+   158,
+   157,
+   160
+  ],
+  "bg": [
+   24,
+   24,
+   28
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Pydantic",
+  "size": 11,
+  "large": false,
+  "ratio": 6.55,
+  "need": 4.5,
+  "fg": [
+   158,
+   157,
+   159
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Architecture",
+  "size": 11,
+  "large": false,
+  "ratio": 7.31,
+  "need": 4.5,
+  "fg": [
+   166,
+   166,
+   169
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Deep-dive case study",
+  "size": 11,
+  "large": false,
+  "ratio": 7.31,
+  "need": 4.5,
+  "fg": [
+   166,
+   166,
+   169
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "More systems",
+  "size": 12,
+  "large": false,
+  "ratio": 8.4,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "The rest of the work",
+  "size": 48,
+  "large": true,
+  "ratio": 20.03,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   12
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "The rest of the work, without the ceremony.",
+  "size": 13,
+  "large": false,
+  "ratio": 10.87,
+  "need": 4.5,
+  "fg": [
+   196,
+   181,
+   252
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "AuditReady HRMS",
+  "size": 20,
+  "large": false,
+  "ratio": 19.05,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   22
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Payroll-first HRMS for regulated fintech",
+  "size": 13,
+  "large": false,
+  "ratio": 6.77,
+  "need": 4.5,
+  "fg": [
+   154,
+   153,
+   156
+  ],
+  "bg": [
+   15,
+   14,
+   22
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "passing tests",
+  "size": 13,
+  "large": false,
+  "ratio": 9.57,
+  "need": 4.5,
+  "fg": [
+   129,
+   198,
+   174
+  ],
+  "bg": [
+   16,
+   15,
+   24
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "tenant scoped",
+  "size": 13,
+  "large": false,
+  "ratio": 10.24,
+  "need": 4.5,
+  "fg": [
+   121,
+   206,
+   175
+  ],
+  "bg": [
+   15,
+   14,
+   22
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "statutory traces",
+  "size": 13,
+  "large": false,
+  "ratio": 8.31,
+  "need": 4.5,
+  "fg": [
+   149,
+   177,
+   168
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 5.95,
+  "need": 4.5,
+  "fg": [
+   151,
+   150,
+   154
+  ],
+  "bg": [
+   25,
+   25,
+   32
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Read the teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 10.22,
+  "need": 4.5,
+  "fg": [
+   196,
+   181,
+   252
+  ],
+  "bg": [
+   17,
+   16,
+   25
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "GitHub ↗",
+  "size": 12,
+  "large": false,
+  "ratio": 6.76,
+  "need": 4.5,
+  "fg": [
+   154,
+   153,
+   158
+  ],
+  "bg": [
+   16,
+   15,
+   24
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Evidence-led business intelligence",
+  "size": 13,
+  "large": false,
+  "ratio": 6.8,
+  "need": 4.5,
+  "fg": [
+   153,
+   153,
+   156
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "observations",
+  "size": 13,
+  "large": false,
+  "ratio": 11.51,
+  "need": 4.5,
+  "fg": [
+   231,
+   198,
+   79
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "deduplicated",
+  "size": 13,
+  "large": false,
+  "ratio": 10.38,
+  "need": 4.5,
+  "fg": [
+   215,
+   190,
+   98
+  ],
+  "bg": [
+   15,
+   15,
+   21
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "exact radius",
+  "size": 13,
+  "large": false,
+  "ratio": 12.28,
+  "need": 4.5,
+  "fg": [
+   242,
+   203,
+   65
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "SQLAlchemy",
+  "size": 11,
+  "large": false,
+  "ratio": 5.99,
+  "need": 4.5,
+  "fg": [
+   150,
+   150,
+   153
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 5.72,
+  "need": 4.5,
+  "fg": [
+   155,
+   154,
+   159
+  ],
+  "bg": [
+   34,
+   32,
+   43
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Read the teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 10.41,
+  "need": 4.5,
+  "fg": [
+   196,
+   181,
+   252
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "TradeSage AI",
+  "size": 20,
+  "large": false,
+  "ratio": 18.78,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   17,
+   16,
+   25
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "AI-assisted paper-trading workflow",
+  "size": 13,
+  "large": false,
+  "ratio": 6.76,
+  "need": 4.5,
+  "fg": [
+   155,
+   154,
+   158
+  ],
+  "bg": [
+   17,
+   15,
+   25
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "signal engine",
+  "size": 13,
+  "large": false,
+  "ratio": 9.75,
+  "need": 4.5,
+  "fg": [
+   254,
+   161,
+   173
+  ],
+  "bg": [
+   18,
+   17,
+   27
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "sentiment",
+  "size": 13,
+  "large": false,
+  "ratio": 9.94,
+  "need": 4.5,
+  "fg": [
+   254,
+   161,
+   173
+  ],
+  "bg": [
+   15,
+   15,
+   23
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "risk automation",
+  "size": 13,
+  "large": false,
+  "ratio": 9.13,
+  "need": 4.5,
+  "fg": [
+   231,
+   160,
+   170
+  ],
+  "bg": [
+   15,
+   14,
+   21
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 5.95,
+  "need": 4.5,
+  "fg": [
+   151,
+   150,
+   154
+  ],
+  "bg": [
+   26,
+   25,
+   32
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Supabase",
+  "size": 11,
+  "large": false,
+  "ratio": 5.93,
+  "need": 4.5,
+  "fg": [
+   150,
+   150,
+   153
+  ],
+  "bg": [
+   25,
+   25,
+   30
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Read the teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 10.28,
+  "need": 4.5,
+  "fg": [
+   196,
+   181,
+   252
+  ],
+  "bg": [
+   16,
+   15,
+   24
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "DevSecOps Pipeline",
+  "size": 20,
+  "large": false,
+  "ratio": 19.17,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   13,
+   13,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Platform",
+  "size": 10,
+  "large": false,
+  "ratio": 11.5,
+  "need": 4.5,
+  "fg": [
+   117,
+   212,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Single gated CI/CD security lane",
+  "size": 13,
+  "large": false,
+  "ratio": 6.8,
+  "need": 4.5,
+  "fg": [
+   153,
+   153,
+   156
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "audit effort",
+  "size": 13,
+  "large": false,
+  "ratio": 10.52,
+  "need": 4.5,
+  "fg": [
+   120,
+   202,
+   238
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "scanners gated",
+  "size": 13,
+  "large": false,
+  "ratio": 8.09,
+  "need": 4.5,
+  "fg": [
+   154,
+   171,
+   181
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "critical shipped",
+  "size": 13,
+  "large": false,
+  "ratio": 8.33,
+  "need": 4.5,
+  "fg": [
+   150,
+   174,
+   187
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "SonarQube",
+  "size": 11,
+  "large": false,
+  "ratio": 6,
+  "need": 4.5,
+  "fg": [
+   151,
+   151,
+   153
+  ],
+  "bg": [
+   25,
+   25,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Gitleaks",
+  "size": 11,
+  "large": false,
+  "ratio": 6.02,
+  "need": 4.5,
+  "fg": [
+   150,
+   151,
+   153
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Read the teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 10.44,
+  "need": 4.5,
+  "fg": [
+   196,
+   181,
+   252
+  ],
+  "bg": [
+   13,
+   13,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Labs · personal builds",
+  "size": 10,
+  "large": false,
+  "ratio": 6.8,
+  "need": 4.5,
+  "fg": [
+   150,
+   150,
+   154
+  ],
+  "bg": [
+   8,
+   8,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "AI Backend Roadmap Tracker",
+  "size": 14,
+  "large": false,
+  "ratio": 14.29,
+  "need": 4.5,
+  "fg": [
+   217,
+   217,
+   218
+  ],
+  "bg": [
+   7,
+   7,
+   14
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "150-day gated learning system",
+  "size": 14,
+  "large": false,
+  "ratio": 7.3,
+  "need": 4.5,
+  "fg": [
+   156,
+   156,
+   158
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "150 gated days · 366 Q&A answered · 99 code ",
+  "size": 12,
+  "large": false,
+  "ratio": 6.85,
+  "need": 4.5,
+  "fg": [
+   150,
+   150,
+   153
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Engineering decisions",
+  "size": 12,
+  "large": false,
+  "ratio": 8.41,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Not what I built. Why I built it that way.",
+  "size": 48,
+  "large": true,
+  "ratio": 20.03,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   12
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Architecture teardowns \\u2014 what the measu",
+  "size": 13,
+  "large": false,
+  "ratio": 11.99,
+  "need": 4.5,
+  "fg": [
+   250,
+   191,
+   38
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Three problems worth writing down — what I t",
+  "size": 18,
+  "large": false,
+  "ratio": 6.2,
+  "need": 4.5,
+  "fg": [
+   142,
+   142,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "PostgreSQL · indexing",
+  "size": 10,
+  "large": false,
+  "ratio": 13.21,
+  "need": 4.5,
+  "fg": [
+   85,
+   233,
+   252
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "BRIN-First: Keeping 60M-Row Audit Trails Ins",
+  "size": 20,
+  "large": false,
+  "ratio": 19.19,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   13,
+   13,
+   19
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "We built table partitioning for our heaviest",
+  "size": 15,
+  "large": false,
+  "ratio": 5.38,
+  "need": 4.5,
+  "fg": [
+   135,
+   135,
+   138
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 7.28,
+  "need": 4.5,
+  "fg": [
+   166,
+   166,
+   169
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Query planning",
+  "size": 11,
+  "large": false,
+  "ratio": 7.31,
+  "need": 4.5,
+  "fg": [
+   166,
+   166,
+   169
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Read teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 13.23,
+  "need": 4.5,
+  "fg": [
+   85,
+   233,
+   252
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Celery · concurrency",
+  "size": 10,
+  "large": false,
+  "ratio": 10.31,
+  "need": 4.5,
+  "fg": [
+   196,
+   180,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Token-Guarded Invalidation: When Idempotent ",
+  "size": 20,
+  "large": false,
+  "ratio": 19.15,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   13,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Four independent triggers, one shared cache,",
+  "size": 15,
+  "large": false,
+  "ratio": 5.28,
+  "need": 4.5,
+  "fg": [
+   134,
+   134,
+   137
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Read teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 10.32,
+  "need": 4.5,
+  "fg": [
+   196,
+   180,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "ETL · Python",
+  "size": 10,
+  "large": false,
+  "ratio": 10.75,
+  "need": 4.5,
+  "fg": [
+   243,
+   168,
+   254
+  ],
+  "bg": [
+   16,
+   15,
+   22
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Idempotent Ingestion Without Blowing the Hea",
+  "size": 20,
+  "large": false,
+  "ratio": 18.87,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   17,
+   15,
+   23
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Multi-format financial files, workers with a",
+  "size": 15,
+  "large": false,
+  "ratio": 5.25,
+  "need": 4.5,
+  "fg": [
+   135,
+   134,
+   138
+  ],
+  "bg": [
+   17,
+   15,
+   23
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 7.24,
+  "need": 4.5,
+  "fg": [
+   167,
+   166,
+   169
+  ],
+  "bg": [
+   26,
+   25,
+   31
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Read teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 10.83,
+  "need": 4.5,
+  "fg": [
+   243,
+   168,
+   254
+  ],
+  "bg": [
+   15,
+   14,
+   21
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Now the technology list makes sense \\u2014 e",
+  "size": 15,
+  "large": false,
+  "ratio": 8.41,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "See the toolkit",
+  "size": 12,
+  "large": false,
+  "ratio": 11.98,
+  "need": 4.5,
+  "fg": [
+   250,
+   191,
+   38
+  ],
+  "bg": [
+   8,
+   7,
+   14
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "skills",
+  "text": "What I build with",
+  "size": 48,
+  "large": true,
+  "ratio": 20.05,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   12
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "skills",
+  "text": "Earned through the systems above, not collec",
+  "size": 13,
+  "large": false,
+  "ratio": 7.42,
+  "need": 4.5,
+  "fg": [
+   167,
+   140,
+   249
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "skills",
+  "text": "Every one of these was earned on the systems",
+  "size": 18,
+  "large": false,
+  "ratio": 6.2,
+  "need": 4.5,
+  "fg": [
+   142,
+   143,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "skills",
+  "text": "Backend Engineering",
+  "size": 18,
+  "large": false,
+  "ratio": 19.17,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   13,
+   13,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "skills",
+  "text": "SQLAlchemy",
+  "size": 11,
+  "large": false,
+  "ratio": 6.89,
+  "need": 4.5,
+  "fg": [
+   161,
+   161,
+   164
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "skills",
+  "text": "Data & Scale",
+  "size": 18,
+  "large": false,
+  "ratio": 19.04,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "skills",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 6.86,
+  "need": 4.5,
+  "fg": [
+   161,
+   161,
+   164
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "skills",
+  "text": "AI Engineering",
+  "size": 18,
+  "large": false,
+  "ratio": 19.09,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "skills",
+  "text": "LangGraph",
+  "size": 11,
+  "large": false,
+  "ratio": 6.78,
+  "need": 4.5,
+  "fg": [
+   161,
+   161,
+   164
+  ],
+  "bg": [
+   26,
+   24,
+   31
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "skills",
+  "text": "ChromaDB",
+  "size": 11,
+  "large": false,
+  "ratio": 6.87,
+  "need": 4.5,
+  "fg": [
+   161,
+   161,
+   164
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "Credentials",
+  "size": 12,
+  "large": false,
+  "ratio": 8.4,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "Verified, not claimed",
+  "size": 48,
+  "large": true,
+  "ratio": 20.03,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   12
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "Credentials, education, and links you can ch",
+  "size": 13,
+  "large": false,
+  "ratio": 10.46,
+  "need": 4.5,
+  "fg": [
+   54,
+   211,
+   154
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "Nine IBM certificates completed on Coursera ",
+  "size": 18,
+  "large": false,
+  "ratio": 6.21,
+  "need": 4.5,
+  "fg": [
+   143,
+   143,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "Professional Certificate",
+  "size": 10,
+  "large": false,
+  "ratio": 10.61,
+  "need": 4.5,
+  "fg": [
+   36,
+   211,
+   237
+  ],
+  "bg": [
+   15,
+   14,
+   21
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "IBM · Coursera",
+  "size": 12,
+  "large": false,
+  "ratio": 7.57,
+  "need": 4.5,
+  "fg": [
+   162,
+   162,
+   166
+  ],
+  "bg": [
+   15,
+   14,
+   21
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "IBM RAG and Agentic AI",
+  "size": 36,
+  "large": true,
+  "ratio": 19.1,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "An eight-course specialization covering retr",
+  "size": 15,
+  "large": false,
+  "ratio": 6.16,
+  "need": 4.5,
+  "fg": [
+   146,
+   146,
+   148
+  ],
+  "bg": [
+   15,
+   14,
+   21
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "Verify credential",
+  "size": 13,
+  "large": false,
+  "ratio": 15.49,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   37,
+   34,
+   43
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "View certificate",
+  "size": 13,
+  "large": false,
+  "ratio": 9.44,
+  "need": 4.5,
+  "fg": [
+   183,
+   182,
+   185
+  ],
+  "bg": [
+   16,
+   15,
+   22
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "R9W0JVDWR9WS",
+  "size": 11,
+  "large": false,
+  "ratio": 6.16,
+  "need": 4.5,
+  "fg": [
+   146,
+   146,
+   148
+  ],
+  "bg": [
+   15,
+   14,
+   21
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "certificates",
+  "size": 10,
+  "large": false,
+  "ratio": 6.47,
+  "need": 4.5,
+  "fg": [
+   157,
+   158,
+   161
+  ],
+  "bg": [
+   25,
+   27,
+   34
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "completed",
+  "size": 10,
+  "large": false,
+  "ratio": 6.55,
+  "need": 4.5,
+  "fg": [
+   157,
+   157,
+   160
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "+ 8 verified IBM AI credentials",
+  "size": 14,
+  "large": false,
+  "ratio": 18.6,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   20,
+   16,
+   26
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "the courses behind the certificate",
+  "size": 12,
+  "large": false,
+  "ratio": 5.22,
+  "need": 4.5,
+  "fg": [
+   135,
+   134,
+   138
+  ],
+  "bg": [
+   17,
+   16,
+   22
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "Also completed",
+  "size": 11,
+  "large": false,
+  "ratio": 6.2,
+  "need": 4.5,
+  "fg": [
+   146,
+   144,
+   148
+  ],
+  "bg": [
+   13,
+   9,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "Programming for Data Science with Python — C",
+  "size": 12,
+  "large": false,
+  "ratio": 6.82,
+  "need": 4.5,
+  "fg": [
+   151,
+   150,
+   153
+  ],
+  "bg": [
+   9,
+   8,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "Data Analysis & Visualization Foundations — ",
+  "size": 12,
+  "large": false,
+  "ratio": 6.84,
+  "need": 4.5,
+  "fg": [
+   150,
+   150,
+   153
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "certifications",
+  "text": "Excel: Basics & Advanced — Coursera",
+  "size": 12,
+  "large": false,
+  "ratio": 6.85,
+  "need": 4.5,
+  "fg": [
+   151,
+   151,
+   153
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "Let's build something solid",
+  "size": 48,
+  "large": true,
+  "ratio": 19.93,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   7,
+   14
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "Everything back into one place — and an open",
+  "size": 13,
+  "large": false,
+  "ratio": 11.04,
+  "need": 4.5,
+  "fg": [
+   36,
+   211,
+   237
+  ],
+  "bg": [
+   7,
+   8,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "Open to backend, AI engineering and technica",
+  "size": 18,
+  "large": false,
+  "ratio": 6.18,
+  "need": 4.5,
+  "fg": [
+   142,
+   143,
+   146
+  ],
+  "bg": [
+   7,
+   8,
+   15
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "keshav4118@gmail.com",
+  "size": 15,
+  "large": false,
+  "ratio": 13.67,
+  "need": 4.5,
+  "fg": [
+   218,
+   218,
+   219
+  ],
+  "bg": [
+   14,
+   16,
+   23
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "+91 79744 65705",
+  "size": 15,
+  "large": false,
+  "ratio": 13.7,
+  "need": 4.5,
+  "fg": [
+   218,
+   218,
+   219
+  ],
+  "bg": [
+   14,
+   15,
+   22
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "LinkedIn",
+  "size": 10,
+  "large": false,
+  "ratio": 6.77,
+  "need": 4.5,
+  "fg": [
+   153,
+   153,
+   156
+  ],
+  "bg": [
+   14,
+   15,
+   22
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "keshav-sharma",
+  "size": 15,
+  "large": false,
+  "ratio": 13.76,
+  "need": 4.5,
+  "fg": [
+   218,
+   218,
+   219
+  ],
+  "bg": [
+   13,
+   15,
+   21
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "keshav4118",
+  "size": 15,
+  "large": false,
+  "ratio": 13.83,
+  "need": 4.5,
+  "fg": [
+   218,
+   218,
+   219
+  ],
+  "bg": [
+   14,
+   14,
+   21
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "Send a message",
+  "size": 20,
+  "large": false,
+  "ratio": 15.02,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   15,
+   40,
+   55
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "This opens your mail client with the message",
+  "size": 13,
+  "large": false,
+  "ratio": 6.44,
+  "need": 4.5,
+  "fg": [
+   163,
+   174,
+   180
+  ],
+  "bg": [
+   15,
+   44,
+   60
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "Send message",
+  "size": 14,
+  "large": false,
+  "ratio": 7.64,
+  "need": 4.5,
+  "fg": [
+   7,
+   7,
+   13
+  ],
+  "bg": [
+   114,
+   159,
+   243
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "Prefer direct?",
+  "size": 12,
+  "large": false,
+  "ratio": 6.18,
+  "need": 4.5,
+  "fg": [
+   93,
+   158,
+   169
+  ],
+  "bg": [
+   15,
+   17,
+   24
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "keshav4118@gmail.com",
+  "size": 12,
+  "large": false,
+  "ratio": 6.95,
+  "need": 4.5,
+  "fg": [
+   32,
+   171,
+   193
+  ],
+  "bg": [
+   14,
+   16,
+   22
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "Based in Gurgaon · open to relocation & remo",
+  "size": 11,
+  "large": false,
+  "ratio": 7.97,
+  "need": 4.5,
+  "fg": [
+   172,
+   172,
+   176
+  ],
+  "bg": [
+   23,
+   21,
+   32
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "Python Backen",
+  "size": 16,
+  "large": false,
+  "ratio": 10.86,
+  "need": 4.5,
+  "fg": [
+   193,
+   193,
+   196
+  ],
+  "bg": [
+   13,
+   11,
+   22
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "I build backend systems that survive scale, ",
+  "size": 15,
+  "large": false,
+  "ratio": 8.6,
+  "need": 4.5,
+  "fg": [
+   178,
+   182,
+   188
+  ],
+  "bg": [
+   12,
+   26,
+   44
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "10M+ transactions a day",
+  "size": 15,
+  "large": false,
+  "ratio": 11.59,
+  "need": 4.5,
+  "fg": [
+   210,
+   211,
+   215
+  ],
+  "bg": [
+   14,
+   27,
+   46
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "Explore the flagship",
+  "size": 14,
+  "large": false,
+  "ratio": 8.38,
+  "need": 4.5,
+  "fg": [
+   7,
+   7,
+   13
+  ],
+  "bg": [
+   102,
+   172,
+   241
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "Talk to me",
+  "size": 14,
+  "large": false,
+  "ratio": 12.51,
+  "need": 4.5,
+  "fg": [
+   218,
+   221,
+   223
+  ],
+  "bg": [
+   9,
+   29,
+   47
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "transactions / day",
+  "size": 11,
+  "large": false,
+  "ratio": 6.78,
+  "need": 4.5,
+  "fg": [
+   150,
+   152,
+   154
+  ],
+  "bg": [
+   8,
+   12,
+   18
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "ETL throughput",
+  "size": 11,
+  "large": false,
+  "ratio": 6.8,
+  "need": 4.5,
+  "fg": [
+   151,
+   152,
+   155
+  ],
+  "bg": [
+   8,
+   11,
+   17
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "memory use",
+  "size": 11,
+  "large": false,
+  "ratio": 6.82,
+  "need": 4.5,
+  "fg": [
+   151,
+   153,
+   155
+  ],
+  "bg": [
+   7,
+   12,
+   18
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "engineers led",
+  "size": 11,
+  "large": false,
+  "ratio": 6.82,
+  "need": 4.5,
+  "fg": [
+   151,
+   153,
+   155
+  ],
+  "bg": [
+   7,
+   12,
+   18
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "Choose your depth",
+  "size": 10,
+  "large": false,
+  "ratio": 6.51,
+  "need": 4.5,
+  "fg": [
+   123,
+   154,
+   161
+  ],
+  "bg": [
+   7,
+   12,
+   18
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "Recruiter",
+  "size": 13,
+  "large": false,
+  "ratio": 8.73,
+  "need": 4.5,
+  "fg": [
+   10,
+   11,
+   19
+  ],
+  "bg": [
+   92,
+   181,
+   240
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "60 seconds",
+  "size": 13,
+  "large": false,
+  "ratio": 5.77,
+  "need": 4.5,
+  "fg": [
+   24,
+   27,
+   47
+  ],
+  "bg": [
+   123,
+   144,
+   243
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "Engineer",
+  "size": 13,
+  "large": false,
+  "ratio": 8.96,
+  "need": 4.5,
+  "fg": [
+   181,
+   181,
+   183
+  ],
+  "bg": [
+   17,
+   21,
+   26
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "deep dive",
+  "size": 13,
+  "large": false,
+  "ratio": 6.95,
+  "need": 4.5,
+  "fg": [
+   159,
+   159,
+   160
+  ],
+  "bg": [
+   17,
+   20,
+   25
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "The proof",
+  "size": 12,
+  "large": false,
+  "ratio": 8.39,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "What the work actually moved",
+  "size": 36,
+  "large": true,
+  "ratio": 19.99,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "The numbers first — the rest of the page is ",
+  "size": 13,
+  "large": false,
+  "ratio": 11.98,
+  "need": 4.5,
+  "fg": [
+   126,
+   211,
+   251
+  ],
+  "bg": [
+   7,
+   8,
+   14
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "transactions / day",
+  "size": 13,
+  "large": false,
+  "ratio": 13.92,
+  "need": 4.5,
+  "fg": [
+   217,
+   218,
+   219
+  ],
+  "bg": [
+   9,
+   12,
+   21
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "reconciled, and auditable",
+  "size": 12,
+  "large": false,
+  "ratio": 6.2,
+  "need": 4.5,
+  "fg": [
+   145,
+   145,
+   149
+  ],
+  "bg": [
+   10,
+   13,
+   22
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "ETL throughput",
+  "size": 13,
+  "large": false,
+  "ratio": 13.84,
+  "need": 4.5,
+  "fg": [
+   217,
+   218,
+   219
+  ],
+  "bg": [
+   9,
+   13,
+   22
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "on the same hardware",
+  "size": 12,
+  "large": false,
+  "ratio": 6.21,
+  "need": 4.5,
+  "fg": [
+   145,
+   146,
+   149
+  ],
+  "bg": [
+   10,
+   13,
+   22
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "memory use",
+  "size": 13,
+  "large": false,
+  "ratio": 14.03,
+  "need": 4.5,
+  "fg": [
+   217,
+   218,
+   219
+  ],
+  "bg": [
+   9,
+   11,
+   17
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "chunked, streaming loads",
+  "size": 12,
+  "large": false,
+  "ratio": 6.22,
+  "need": 4.5,
+  "fg": [
+   144,
+   145,
+   148
+  ],
+  "bg": [
+   9,
+   11,
+   17
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "engineers led",
+  "size": 13,
+  "large": false,
+  "ratio": 14,
+  "need": 4.5,
+  "fg": [
+   217,
+   218,
+   219
+  ],
+  "bg": [
+   9,
+   11,
+   18
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "as technical lead",
+  "size": 12,
+  "large": false,
+  "ratio": 6.21,
+  "need": 4.5,
+  "fg": [
+   144,
+   144,
+   148
+  ],
+  "bg": [
+   9,
+   11,
+   17
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "5 years building backends, all of it in prod",
+  "size": 13,
+  "large": false,
+  "ratio": 6.81,
+  "need": 4.5,
+  "fg": [
+   151,
+   154,
+   156
+  ],
+  "bg": [
+   8,
+   15,
+   22
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "70% less manual reconciliation effort",
+  "size": 13,
+  "large": false,
+  "ratio": 6.8,
+  "need": 4.5,
+  "fg": [
+   151,
+   154,
+   156
+  ],
+  "bg": [
+   8,
+   15,
+   21
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "80% less security-audit effort",
+  "size": 13,
+  "large": false,
+  "ratio": 6.83,
+  "need": 4.5,
+  "fg": [
+   151,
+   154,
+   156
+  ],
+  "bg": [
+   8,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "impact",
+  "text": "50–60M-row audit tables inside a 7-second bu",
+  "size": 13,
+  "large": false,
+  "ratio": 6.85,
+  "need": 4.5,
+  "fg": [
+   151,
+   153,
+   155
+  ],
+  "bg": [
+   8,
+   12,
+   18
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "experience",
+  "text": "Experience",
+  "size": 12,
+  "large": false,
+  "ratio": 8.39,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "experience",
+  "text": "Five years. One company. Three levels.",
+  "size": 36,
+  "large": true,
+  "ratio": 20,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "experience",
+  "text": "Five years. One company. Three levels.",
+  "size": 13,
+  "large": false,
+  "ratio": 10.06,
+  "need": 4.5,
+  "fg": [
+   165,
+   180,
+   251
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "experience",
+  "text": "Junior Developer to Team Lead at BancApp Aut",
+  "size": 16,
+  "large": false,
+  "ratio": 6.21,
+  "need": 4.5,
+  "fg": [
+   143,
+   143,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "experience",
+  "text": "Team Lead",
+  "size": 24,
+  "large": true,
+  "ratio": 19.84,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "experience",
+  "text": "BancApp Automation Pvt Ltd",
+  "size": 14,
+  "large": false,
+  "ratio": 10.63,
+  "need": 4.5,
+  "fg": [
+   194,
+   194,
+   198
+  ],
+  "bg": [
+   14,
+   15,
+   31
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "experience",
+  "text": "Gurgaon, India",
+  "size": 14,
+  "large": false,
+  "ratio": 10.03,
+  "need": 4.5,
+  "fg": [
+   191,
+   191,
+   196
+  ],
+  "bg": [
+   18,
+   18,
+   38
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "experience",
+  "text": "Jan 2023 — Present",
+  "size": 13,
+  "large": false,
+  "ratio": 5.19,
+  "need": 4.5,
+  "fg": [
+   135,
+   135,
+   148
+  ],
+  "bg": [
+   17,
+   18,
+   41
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "experience",
+  "text": "Sustained delivery across a 6-engineer Pytho",
+  "size": 15,
+  "large": false,
+  "ratio": 7.3,
+  "need": 4.5,
+  "fg": [
+   156,
+   156,
+   158
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "experience",
+  "text": "Reduced manual reconciliation effort by 70% ",
+  "size": 15,
+  "large": false,
+  "ratio": 7.29,
+  "need": 4.5,
+  "fg": [
+   156,
+   156,
+   158
+  ],
+  "bg": [
+   7,
+   7,
+   14
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "experience",
+  "text": "Tripled ETL throughput and reduced memory us",
+  "size": 15,
+  "large": false,
+  "ratio": 7.26,
+  "need": 4.5,
+  "fg": [
+   156,
+   156,
+   159
+  ],
+  "bg": [
+   7,
+   10,
+   16
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "The flagship",
+  "size": 12,
+  "large": false,
+  "ratio": 8.17,
+  "need": 4.5,
+  "fg": [
+   167,
+   170,
+   173
+  ],
+  "bg": [
+   8,
+   17,
+   25
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "ReconSyde",
+  "size": 36,
+  "large": true,
+  "ratio": 18.76,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   8,
+   18,
+   24
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "Ten million transactions a day, every one of",
+  "size": 13,
+  "large": false,
+  "ratio": 12.75,
+  "need": 4.5,
+  "fg": [
+   104,
+   231,
+   248
+  ],
+  "bg": [
+   9,
+   20,
+   26
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "transactions every day.",
+  "size": 20,
+  "large": false,
+  "ratio": 13.5,
+  "need": 4.5,
+  "fg": [
+   218,
+   220,
+   220
+  ],
+  "bg": [
+   9,
+   20,
+   27
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "And every one of them had to stay traceable.",
+  "size": 15,
+  "large": false,
+  "ratio": 7.44,
+  "need": 4.5,
+  "fg": [
+   160,
+   164,
+   167
+  ],
+  "bg": [
+   10,
+   20,
+   27
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "The problem",
+  "size": 11,
+  "large": false,
+  "ratio": 6.16,
+  "need": 4.5,
+  "fg": [
+   143,
+   148,
+   150
+  ],
+  "bg": [
+   8,
+   17,
+   25
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "Multi-format files from dozens of institutio",
+  "size": 15,
+  "large": false,
+  "ratio": 8.84,
+  "need": 4.5,
+  "fg": [
+   174,
+   177,
+   179
+  ],
+  "bg": [
+   9,
+   17,
+   24
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "Millions of transactions a day",
+  "size": 15,
+  "large": false,
+  "ratio": 8.95,
+  "need": 4.5,
+  "fg": [
+   174,
+   177,
+   179
+  ],
+  "bg": [
+   8,
+   14,
+   21
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "Failures that must never double-count money",
+  "size": 15,
+  "large": false,
+  "ratio": 8.99,
+  "need": 4.5,
+  "fg": [
+   174,
+   176,
+   178
+  ],
+  "bg": [
+   8,
+   13,
+   20
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "Every decision provable to an auditor months",
+  "size": 15,
+  "large": false,
+  "ratio": 9.04,
+  "need": 4.5,
+  "fg": [
+   174,
+   176,
+   178
+  ],
+  "bg": [
+   8,
+   12,
+   18
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "What changed",
+  "size": 11,
+  "large": false,
+  "ratio": 6.18,
+  "need": 4.5,
+  "fg": [
+   143,
+   144,
+   146
+  ],
+  "bg": [
+   7,
+   10,
+   16
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "Chunking",
+  "size": 14,
+  "large": false,
+  "ratio": 15.74,
+  "need": 4.5,
+  "fg": [
+   229,
+   228,
+   230
+  ],
+  "bg": [
+   7,
+   9,
+   15
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "peak memory becomes a function of chunk size",
+  "size": 14,
+  "large": false,
+  "ratio": 6.87,
+  "need": 4.5,
+  "fg": [
+   151,
+   152,
+   154
+  ],
+  "bg": [
+   7,
+   9,
+   15
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "Idempotency",
+  "size": 14,
+  "large": false,
+  "ratio": 15.8,
+  "need": 4.5,
+  "fg": [
+   229,
+   228,
+   230
+  ],
+  "bg": [
+   7,
+   8,
+   14
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "a deterministic business key, so replay conv",
+  "size": 14,
+  "large": false,
+  "ratio": 6.83,
+  "need": 4.5,
+  "fg": [
+   151,
+   151,
+   153
+  ],
+  "bg": [
+   7,
+   8,
+   14
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "Schema validation",
+  "size": 14,
+  "large": false,
+  "ratio": 15.89,
+  "need": 4.5,
+  "fg": [
+   229,
+   228,
+   230
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "an unexpected column fails at the edge, loud",
+  "size": 14,
+  "large": false,
+  "ratio": 6.87,
+  "need": 4.5,
+  "fg": [
+   151,
+   151,
+   153
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "expansion",
+  "text": "The expansion",
+  "size": 12,
+  "large": false,
+  "ratio": 8.39,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "expansion",
+  "text": "Systems that test, systems that build",
+  "size": 36,
+  "large": true,
+  "ratio": 20.01,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   12
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "expansion",
+  "text": "Systems that test systems. Then systems that",
+  "size": 13,
+  "large": false,
+  "ratio": 8.17,
+  "need": 4.5,
+  "fg": [
+   231,
+   122,
+   248
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "expansion",
+  "text": "Backend at scale was the foundation. These t",
+  "size": 16,
+  "large": false,
+  "ratio": 6.21,
+  "need": 4.5,
+  "fg": [
+   143,
+   143,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "expansion",
+  "text": "Then I started building systems that test sy",
+  "size": 18,
+  "large": false,
+  "ratio": 13.71,
+  "need": 4.5,
+  "fg": [
+   219,
+   219,
+   219
+  ],
+  "bg": [
+   17,
+   15,
+   23
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "expansion",
+  "text": "QA Automation Platform",
+  "size": 24,
+  "large": true,
+  "ratio": 18.79,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   18,
+   15,
+   24
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "expansion",
+  "text": "Platform",
+  "size": 11,
+  "large": false,
+  "ratio": 10.15,
+  "need": 4.5,
+  "fg": [
+   196,
+   180,
+   254
+  ],
+  "bg": [
+   19,
+   16,
+   25
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "expansion",
+  "text": "Configuration-driven black-box QA",
+  "size": 14,
+  "large": false,
+  "ratio": 6.78,
+  "need": 4.5,
+  "fg": [
+   156,
+   155,
+   158
+  ],
+  "bg": [
+   20,
+   16,
+   26
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "expansion",
+  "text": "Clients onboard any web or API product with ",
+  "size": 15,
+  "large": false,
+  "ratio": 7.47,
+  "need": 4.5,
+  "fg": [
+   165,
+   163,
+   169
+  ],
+  "bg": [
+   22,
+   17,
+   28
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "More systems",
+  "size": 12,
+  "large": false,
+  "ratio": 8.39,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "The rest of the work",
+  "size": 36,
+  "large": true,
+  "ratio": 20,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "The rest of the work, without the ceremony.",
+  "size": 13,
+  "large": false,
+  "ratio": 10.86,
+  "need": 4.5,
+  "fg": [
+   196,
+   181,
+   252
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "AuditReady HRMS",
+  "size": 20,
+  "large": false,
+  "ratio": 19.15,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "Payroll-first HRMS for regulated fintech",
+  "size": 13,
+  "large": false,
+  "ratio": 6.82,
+  "need": 4.5,
+  "fg": [
+   154,
+   154,
+   156
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "passing tests",
+  "size": 13,
+  "large": false,
+  "ratio": 9.62,
+  "need": 4.5,
+  "fg": [
+   129,
+   197,
+   173
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "tenant scoped",
+  "size": 13,
+  "large": false,
+  "ratio": 9.28,
+  "need": 4.5,
+  "fg": [
+   133,
+   193,
+   172
+  ],
+  "bg": [
+   15,
+   15,
+   21
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "statutory traces",
+  "size": 13,
+  "large": false,
+  "ratio": 8.35,
+  "need": 4.5,
+  "fg": [
+   148,
+   177,
+   169
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 5.77,
+  "need": 4.5,
+  "fg": [
+   155,
+   154,
+   160
+  ],
+  "bg": [
+   35,
+   30,
+   48
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "Read the teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 10.3,
+  "need": 4.5,
+  "fg": [
+   196,
+   181,
+   251
+  ],
+  "bg": [
+   16,
+   15,
+   22
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "GitHub ↗",
+  "size": 12,
+  "large": false,
+  "ratio": 6.54,
+  "need": 4.5,
+  "fg": [
+   159,
+   156,
+   163
+  ],
+  "bg": [
+   26,
+   21,
+   39
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "Evidence-led business intelligence",
+  "size": 13,
+  "large": false,
+  "ratio": 6.77,
+  "need": 4.5,
+  "fg": [
+   155,
+   154,
+   158
+  ],
+  "bg": [
+   16,
+   15,
+   24
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "observations",
+  "size": 13,
+  "large": false,
+  "ratio": 11.33,
+  "need": 4.5,
+  "fg": [
+   231,
+   198,
+   79
+  ],
+  "bg": [
+   17,
+   16,
+   24
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "deduplicated",
+  "size": 13,
+  "large": false,
+  "ratio": 10.62,
+  "need": 4.5,
+  "fg": [
+   221,
+   192,
+   92
+  ],
+  "bg": [
+   17,
+   16,
+   25
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "exact radius",
+  "size": 13,
+  "large": false,
+  "ratio": 12.24,
+  "need": 4.5,
+  "fg": [
+   244,
+   205,
+   62
+  ],
+  "bg": [
+   17,
+   16,
+   25
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "SQLAlchemy",
+  "size": 11,
+  "large": false,
+  "ratio": 5.95,
+  "need": 4.5,
+  "fg": [
+   152,
+   152,
+   155
+  ],
+  "bg": [
+   28,
+   26,
+   35
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 5.95,
+  "need": 4.5,
+  "fg": [
+   151,
+   151,
+   155
+  ],
+  "bg": [
+   27,
+   26,
+   34
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "Read the teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 10.14,
+  "need": 4.5,
+  "fg": [
+   196,
+   181,
+   252
+  ],
+  "bg": [
+   18,
+   17,
+   27
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "writing",
+  "text": "Engineering decisions",
+  "size": 12,
+  "large": false,
+  "ratio": 8.39,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "writing",
+  "text": "Not what I built. Why I built it that way.",
+  "size": 36,
+  "large": true,
+  "ratio": 20,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "writing",
+  "text": "Architecture teardowns \\u2014 what the measu",
+  "size": 13,
+  "large": false,
+  "ratio": 11.98,
+  "need": 4.5,
+  "fg": [
+   250,
+   191,
+   38
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "writing",
+  "text": "Three problems worth writing down — what I t",
+  "size": 16,
+  "large": false,
+  "ratio": 6.2,
+  "need": 4.5,
+  "fg": [
+   143,
+   143,
+   146
+  ],
+  "bg": [
+   8,
+   7,
+   14
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "writing",
+  "text": "PostgreSQL · indexing",
+  "size": 10,
+  "large": false,
+  "ratio": 12.19,
+  "need": 4.5,
+  "fg": [
+   84,
+   232,
+   251
+  ],
+  "bg": [
+   26,
+   21,
+   29
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "writing",
+  "text": "BRIN-First: Keeping 60M-Row Audit Trails Ins",
+  "size": 20,
+  "large": false,
+  "ratio": 18.71,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   19,
+   15,
+   25
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "writing",
+  "text": "We built table partitioning for our heaviest",
+  "size": 15,
+  "large": false,
+  "ratio": 5.26,
+  "need": 4.5,
+  "fg": [
+   137,
+   135,
+   140
+  ],
+  "bg": [
+   21,
+   16,
+   27
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "writing",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 7.16,
+  "need": 4.5,
+  "fg": [
+   168,
+   167,
+   170
+  ],
+  "bg": [
+   29,
+   26,
+   35
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "writing",
+  "text": "Query planning",
+  "size": 11,
+  "large": false,
+  "ratio": 7.17,
+  "need": 4.5,
+  "fg": [
+   169,
+   167,
+   171
+  ],
+  "bg": [
+   31,
+   26,
+   35
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "writing",
+  "text": "Read teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 12.93,
+  "need": 4.5,
+  "fg": [
+   85,
+   233,
+   252
+  ],
+  "bg": [
+   19,
+   16,
+   25
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "skills",
+  "text": "What I build with",
+  "size": 36,
+  "large": true,
+  "ratio": 20,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "skills",
+  "text": "Earned through the systems above, not collec",
+  "size": 13,
+  "large": false,
+  "ratio": 7.41,
+  "need": 4.5,
+  "fg": [
+   167,
+   140,
+   249
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "skills",
+  "text": "Every one of these was earned on the systems",
+  "size": 16,
+  "large": false,
+  "ratio": 6.21,
+  "need": 4.5,
+  "fg": [
+   143,
+   143,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "skills",
+  "text": "Backend Engineering",
+  "size": 18,
+  "large": false,
+  "ratio": 19.08,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "skills",
+  "text": "SQLAlchemy",
+  "size": 11,
+  "large": false,
+  "ratio": 6.88,
+  "need": 4.5,
+  "fg": [
+   161,
+   161,
+   164
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "skills",
+  "text": "Data & Scale",
+  "size": 18,
+  "large": false,
+  "ratio": 19.14,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "skills",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 6.87,
+  "need": 4.5,
+  "fg": [
+   161,
+   161,
+   164
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "Credentials",
+  "size": 12,
+  "large": false,
+  "ratio": 8.39,
+  "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "Verified, not claimed",
+  "size": 36,
+  "large": true,
+  "ratio": 20,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "Credentials, education, and links you can ch",
+  "size": 13,
+  "large": false,
+  "ratio": 10.45,
+  "need": 4.5,
+  "fg": [
+   54,
+   211,
+   154
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "Nine IBM certificates completed on Coursera ",
+  "size": 16,
+  "large": false,
+  "ratio": 6.21,
+  "need": 4.5,
+  "fg": [
+   143,
+   143,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "Professional Certificate",
+  "size": 10,
+  "large": false,
+  "ratio": 9.36,
+  "need": 4.5,
+  "fg": [
+   36,
+   210,
+   236
+  ],
+  "bg": [
+   15,
+   29,
+   38
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "IBM · Coursera",
+  "size": 12,
+  "large": false,
+  "ratio": 7.16,
+  "need": 4.5,
+  "fg": [
+   163,
+   168,
+   171
+  ],
+  "bg": [
+   15,
+   29,
+   37
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "IBM RAG and Agentic AI",
+  "size": 30,
+  "large": true,
+  "ratio": 18.33,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   14,
+   20,
+   26
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "An eight-course specialization covering retr",
+  "size": 15,
+  "large": false,
+  "ratio": 6.18,
+  "need": 4.5,
+  "fg": [
+   146,
+   146,
+   148
+  ],
+  "bg": [
+   14,
+   14,
+   21
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "Verify credential",
+  "size": 13,
+  "large": false,
+  "ratio": 15.73,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   34,
+   34,
+   39
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "View certificate",
+  "size": 13,
+  "large": false,
+  "ratio": 9.5,
+  "need": 4.5,
+  "fg": [
+   182,
+   182,
+   184
+  ],
+  "bg": [
+   15,
+   14,
+   21
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "R9W0JVDWR9WS",
+  "size": 11,
+  "large": false,
+  "ratio": 6.16,
+  "need": 4.5,
+  "fg": [
+   146,
+   146,
+   148
+  ],
+  "bg": [
+   15,
+   14,
+   21
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "certificates",
+  "size": 10,
+  "large": false,
+  "ratio": 6.45,
+  "need": 4.5,
+  "fg": [
+   158,
+   157,
+   160
+  ],
+  "bg": [
+   27,
+   25,
+   32
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "certifications",
+  "text": "completed",
+  "size": 10,
+  "large": false,
+  "ratio": 6.5,
+  "need": 4.5,
+  "fg": [
+   159,
+   158,
+   160
+  ],
+  "bg": [
+   26,
+   25,
+   31
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "contact",
+  "text": "Let's build something solid",
+  "size": 36,
+  "large": true,
+  "ratio": 19.91,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   7,
+   14
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "contact",
+  "text": "Everything back into one place — and an open",
+  "size": 13,
+  "large": false,
+  "ratio": 10.52,
+  "need": 4.5,
+  "fg": [
+   36,
+   208,
+   234
+  ],
+  "bg": [
+   8,
+   12,
+   18
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "contact",
+  "text": "Open to backend, AI engineering and technica",
+  "size": 16,
+  "large": false,
+  "ratio": 5.51,
+  "need": 4.5,
+  "fg": [
+   142,
+   158,
+   166
+  ],
+  "bg": [
+   7,
+   40,
+   59
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "contact",
+  "text": "keshav4118@gmail.com",
+  "size": 15,
+  "large": false,
+  "ratio": 9.64,
+  "need": 4.5,
+  "fg": [
+   218,
+   223,
+   226
+  ],
+  "bg": [
+   14,
+   53,
+   73
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "contact",
+  "text": "+91 79744 65705",
+  "size": 15,
+  "large": false,
+  "ratio": 9.46,
+  "need": 4.5,
+  "fg": [
+   218,
+   223,
+   227
+  ],
+  "bg": [
+   15,
+   54,
+   74
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "contact",
+  "text": "LinkedIn",
+  "size": 10,
+  "large": false,
+  "ratio": 6.39,
+  "need": 4.5,
+  "fg": [
+   154,
+   158,
+   161
+  ],
+  "bg": [
+   18,
+   28,
+   35
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "contact",
+  "text": "keshav-sharma",
+  "size": 15,
+  "large": false,
+  "ratio": 12.96,
+  "need": 4.5,
+  "fg": [
+   219,
+   220,
+   221
+  ],
+  "bg": [
+   16,
+   24,
+   31
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "contact",
+  "text": "keshav4118",
+  "size": 15,
+  "large": false,
+  "ratio": 13.28,
+  "need": 4.5,
+  "fg": [
+   219,
+   220,
+   220
+  ],
+  "bg": [
+   15,
+   21,
+   28
+  ]
+ }
+]

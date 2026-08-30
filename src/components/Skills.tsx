@@ -4,6 +4,7 @@ import { useId, useState } from "react";
 import { skillGroups, techSphere } from "@/data/site";
 import { motion } from "framer-motion";
 import BrandIcon from "./ui/BrandIcon";
+import { useDepth } from "./depth/DepthContext";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
 import ChapterOutro from "./ui/ChapterOutro";
@@ -55,16 +56,23 @@ const ACCENT: Record<string, { text: string; ring: string; glow: string }> = {
 export default function Skills() {
   const [open, setOpen] = useState<string | null>(null);
   const uid = useId().replace(/:/g, "");
+  const { deep } = useDepth();
+  // The four that lead each group are enough to place me. The rest is one
+  // click away — a wall of forty logos reads as keyword stuffing.
+  // Depth chooses the default; an explicit click wins from then on.
+  const [override, setOverride] = useState<boolean | null>(null);
+  const showAll = override ?? deep;
+  const setShowAll = (v: boolean) => setOverride(v);
 
   return (
     <section id="skills" className="relative overflow-hidden pt-[clamp(3.5rem,9vh,7rem)] pb-[clamp(2rem,5vh,4rem)]">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
-          index="02"
+          index="07"
           eyebrow="Toolkit"
           title="What I build with"
-          description="Five years of Python backend depth, extended into agentic AI and hardened by DevSecOps habits. Hover any tile to see what I actually used it for."
-          beat="The core breaks into the things I actually build with."
+          description="Every one of these was earned on the systems above. Hover any tile to see what I actually used it for."
+          beat="Earned through the systems above, not collected."
         />
 
         {/* the shared stage holds the tag sphere for this chapter — this block
@@ -104,7 +112,10 @@ export default function Skills() {
                       </h3>
 
                       <ul className="mt-4 grid grid-cols-2 gap-1.5">
-                        {group.skills.map((s) => {
+                        {(showAll
+                          ? group.skills
+                          : group.skills.filter((sk) => sk.core)
+                        ).map((s) => {
                           const key = `${group.title}:${s.name}`;
                           const isOpen = open === key;
                           return (
@@ -198,10 +209,41 @@ export default function Skills() {
             </div>
           </Reveal>
         </div>
+        <Reveal delay={0.2}>
+          <div className="mt-8 flex flex-wrap items-center gap-4">
+            <button
+              onClick={() => setShowAll(!showAll)}
+              aria-expanded={showAll}
+              className="inline-flex items-center gap-2 rounded-full border px-4 py-2 font-mono text-[12px] transition-colors"
+              style={{
+                borderColor: "rgb(var(--chapter-rgb) / 0.32)",
+                color: "var(--chapter-text)",
+              }}
+            >
+              {showAll ? "Show the essentials" : "Explore the full toolkit"}
+              <motion.svg
+                animate={{ rotate: showAll ? 180 : 0 }}
+                transition={{ duration: 0.25 }}
+                viewBox="0 0 24 24"
+                className="h-3.5 w-3.5"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+              >
+                <path d="M6 9l6 6 6-6" />
+              </motion.svg>
+            </button>
+            <span className="font-mono text-[11px] text-white/45">
+              {showAll ? "everything" : "the four that lead each group"}
+            </span>
+          </div>
+        </Reveal>
+
         <ChapterOutro
-          line="Tools are only interesting once something has been built with them."
-          href="#experience"
-          cta="How I grew into them"
+          line="Tools are a claim too. The next section is the part you can check yourself."
+          href="#certifications"
+          cta="Verify all of it"
         />
       </div>
     </section>

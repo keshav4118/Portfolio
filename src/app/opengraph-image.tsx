@@ -50,7 +50,7 @@ export default function OpengraphImage() {
         </div>
 
         <div style={{ display: "flex", fontSize: 38, marginTop: 18, color: "#b9b9d0" }}>
-          {profile.title} · {profile.subtitle}
+          {profile.identity}
         </div>
 
         <div
@@ -87,7 +87,7 @@ export default function OpengraphImage() {
             color: "#6f6f8c",
           }}
         >
-          10M+ transactions reconciled per day · 3× ETL throughput · 5 years
+          10M+ transactions/day · 3× ETL throughput · −40% memory · 6 engineers led
         </div>
       </div>
     ),

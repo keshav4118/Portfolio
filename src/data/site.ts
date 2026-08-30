@@ -2,34 +2,44 @@ export const profile = {
   name: "Keshav Sharma",
   firstName: "Keshav",
   lastName: "Sharma",
-  title: "Python Backend / AI Engineer",
-  subtitle: "Technical Lead · Full-Stack Delivery",
+  title: "Python Backend Engineer",
+  subtitle: "Applied AI · Technical Lead",
+  /** the full identity line, used in the hero and social card */
+  identity: "Python Backend Engineer · Applied AI · Technical Lead",
   roles: [
     "Python Backend Engineer",
-    "AI / GenAI Engineer",
+    "Applied AI Engineer",
     "Technical Lead",
-    "DevSecOps Practitioner",
-    "Full-Stack Builder",
   ],
   location: "Gurgaon, India",
-  openTo: "Open to Pune, Indore & Remote",
+  openTo: "Based in Gurgaon · open to relocation & remote",
   email: "keshav4118@gmail.com",
   phone: "+91 79744 65705",
   phoneHref: "+917974465705",
   linkedin: "https://www.linkedin.com/in/keshav-sharma-4327931b0/",
   github: "https://github.com/keshav4118",
   resume: "/Keshav_Sharma_Resume.pdf",
+  headline: "I build backend systems that survive scale, failure and scrutiny.",
   summary:
-    "Python Backend / AI Engineer and Technical Lead with 5 years of experience delivering Django/DRF, FastAPI, ETL, PostgreSQL, Redis, Celery, Docker and CI/CD systems. I led a team of 6 engineers, supported reconciliation at 10M+ transactions per day, tripled ETL throughput and cut manual reconciliation effort by 70%.",
+    "Python Backend Engineer and Technical Lead with 5 years of experience delivering Django/DRF, FastAPI, ETL, PostgreSQL, Redis, Celery, Docker and CI/CD systems. I led a team of 6 engineers, supported reconciliation at 10M+ transactions per day, tripled ETL throughput and cut manual reconciliation effort by 70%.",
   summary2:
     "Recently I have extended into applied GenAI — building production-oriented agent systems with LangChain, LangGraph, RAG and local LLMs, always with the same instinct that shaped my backend work: make it measurable, make it auditable, and prove it with tests.",
 };
 
+/** The four that do the most work in the first fifteen seconds. */
 export const stats = [
-  { value: 5, suffix: "+", label: "Years building backends" },
-  { value: 10, suffix: "M+", label: "Transactions reconciled / day" },
-  { value: 6, suffix: "", label: "Engineers led as Tech Lead" },
-  { value: 80, suffix: "%", label: "Security-audit effort removed" },
+  { value: 10, suffix: "M+", label: "transactions / day", note: "reconciled, and auditable" },
+  { value: 3, suffix: "\u00d7", label: "ETL throughput", note: "on the same hardware" },
+  { value: 40, suffix: "%", prefix: "\u2212", label: "memory use", note: "chunked, streaming loads" },
+  { value: 6, suffix: "", label: "engineers led", note: "as technical lead" },
+];
+
+/** Kept smaller, underneath — real but not the headline. */
+export const supportingStats = [
+  "5 years building backends, all of it in production",
+  "70% less manual reconciliation effort",
+  "80% less security-audit effort",
+  "50\u201360M-row audit tables inside a 7-second budget",
 ];
 
 export const highlights = [
@@ -42,6 +52,8 @@ export const highlights = [
 ];
 
 export type Skill = {
+  /** the four per group shown before "explore the full toolkit" */
+  core?: boolean;
   name: string;
   /** simple-icons slug; omitted skills render a monogram tile instead */
   icon?: string;
@@ -62,13 +74,13 @@ export const skillGroups: SkillGroup[] = [
     icon: "server",
     accent: "cyan",
     skills: [
-      { name: "Python", icon: "python", use: "Primary language for five years — reconciliation engines, ETL, agents." },
-      { name: "Django", icon: "django", use: "Split a REST monolith into 15+ domain apps: auth, audit, workflow, reporting." },
+      { core: true, name: "Python", icon: "python", use: "Primary language for five years — reconciliation engines, ETL, agents." },
+      { core: true, name: "Django", icon: "django", use: "Split a REST monolith into 15+ domain apps: auth, audit, workflow, reporting." },
       { name: "DRF", icon: "django", use: "Versioned REST contracts with RBAC across 50+ roles and throttled auth." },
-      { name: "FastAPI", icon: "fastapi", use: "Async services for the QA platform and LeadOS, typed end-to-end with Pydantic." },
-      { name: "Celery", icon: "celery", use: "Queue orchestration for 10M+ daily reconciliations and summary rebuilds." },
+      { core: true, name: "FastAPI", icon: "fastapi", use: "Async services for the QA platform and LeadOS, typed end-to-end with Pydantic." },
+      { core: true, name: "Celery", icon: "celery", use: "Queue orchestration for 10M+ daily reconciliations and summary rebuilds." },
       { name: "Pydantic", icon: "pydantic", use: "Schema contracts between the Excel parser and the execution engine." },
-      { name: "SQLAlchemy", icon: "sqlalchemy", use: "Core-level bulk loads and staging-table merges outside the Django ORM." },
+      { core: true, name: "SQLAlchemy", icon: "sqlalchemy", use: "Core-level bulk loads and staging-table merges outside the Django ORM." },
       { name: "Pytest", icon: "pytest", use: "181 backend tests gating every Audit Trail release." },
     ],
   },
@@ -77,9 +89,9 @@ export const skillGroups: SkillGroup[] = [
     icon: "database",
     accent: "violet",
     skills: [
-      { name: "PostgreSQL", icon: "postgresql", use: "50–60M-row audit tables kept inside a 7-second cold-response budget." },
-      { name: "Redis", icon: "redis", use: "Filter-combination cache with table-version gating and nightly warm jobs." },
-      { name: "Pandas", icon: "pandas", use: "Chunked ingestion of Excel/CSV/PDF — 3× throughput, 40% less memory." },
+      { core: true, name: "PostgreSQL", icon: "postgresql", use: "50–60M-row audit tables kept inside a 7-second cold-response budget." },
+      { core: true, name: "Redis", icon: "redis", use: "Filter-combination cache with table-version gating and nightly warm jobs." },
+      { core: true, name: "Pandas", icon: "pandas", use: "Chunked ingestion of Excel/CSV/PDF — 3× throughput, 40% less memory." },
       { name: "NumPy", icon: "numpy", use: "Vectorised balance checks and numeric normalisation in the load path." },
       { name: "MySQL", icon: "mysql", use: "Backing store for the LetsFind business-listings API." },
       { name: "BRIN indexes", use: "pages_per_range=128, autosummarize — broad date windows without a B-tree's write cost." },
@@ -92,11 +104,11 @@ export const skillGroups: SkillGroup[] = [
     icon: "sparkles",
     accent: "fuchsia",
     skills: [
-      { name: "LangGraph", icon: "langgraph", use: "Eight-agent build pipeline with confidence routing and escalation nodes." },
+      { core: true, name: "LangGraph", icon: "langgraph", use: "Eight-agent build pipeline with confidence routing and escalation nodes." },
       { name: "LangChain", icon: "langchain", use: "Tool binding, structured output and retrieval chains across agent roles." },
-      { name: "RAG", use: "Past-project context injected into the planner before every LLM call." },
-      { name: "ChromaDB", use: "Vector store for project memory, scoped per run and version-controlled." },
-      { name: "Ollama", icon: "ollama", use: "Local LLM drafting for QA test intent — reviewed by a human before it runs." },
+      { core: true, name: "RAG", use: "Past-project context injected into the planner before every LLM call." },
+      { core: true, name: "ChromaDB", use: "Vector store for project memory, scoped per run and version-controlled." },
+      { core: true, name: "Ollama", icon: "ollama", use: "Local LLM drafting for QA test intent — reviewed by a human before it runs." },
       { name: "Hugging Face", icon: "huggingface", use: "FinBERT sentiment scoring over market news in TradeSage." },
       { name: "Agent design", use: "File-ownership protection and self-healing fix loops between generating agents." },
       { name: "Prompt contracts", use: "Typed task envelopes so agent output is validated, not trusted." },
@@ -107,14 +119,14 @@ export const skillGroups: SkillGroup[] = [
     icon: "shield",
     accent: "emerald",
     skills: [
-      { name: "Docker", icon: "docker", use: "Reproducible builds for backend, frontend and the Playwright runner." },
-      { name: "Jenkins", icon: "jenkins", use: "One gated pipeline: scan, test, publish, verify — fail-on-critical." },
+      { core: true, name: "Docker", icon: "docker", use: "Reproducible builds for backend, frontend and the Playwright runner." },
+      { core: true, name: "Jenkins", icon: "jenkins", use: "One gated pipeline: scan, test, publish, verify — fail-on-critical." },
       { name: "GitHub Actions", icon: "githubactions", use: "Lint, type-check and test gates on every pull request." },
-      { name: "AWS", use: "EC2, S3, IAM, Secrets Manager, ECS, EFS and ElastiCache in production." },
+      { core: true, name: "AWS", use: "EC2, S3, IAM, Secrets Manager, ECS, EFS and ElastiCache in production." },
       { name: "Azure", use: "ACR image publishing and VM-hosted deployments for client environments." },
       { name: "Linux", icon: "linux", use: "Day-to-day operating surface — systemd units, journald, cron, tuning." },
       { name: "SonarQube", icon: "sonarqubeserver", use: "Quality gate wired to fail the build on new critical issues." },
-      { name: "Trivy", icon: "trivy", use: "Container and dependency scanning ahead of every registry push." },
+      { core: true, name: "Trivy", icon: "trivy", use: "Container and dependency scanning ahead of every registry push." },
       { name: "Semgrep", use: "Static analysis rules tuned to the codebase, not the vendor default set." },
       { name: "OWASP", icon: "owasp", use: "Dependency-Check reporting folded into the audit evidence bundle." },
     ],
@@ -124,12 +136,12 @@ export const skillGroups: SkillGroup[] = [
     icon: "layers",
     accent: "amber",
     skills: [
-      { name: "React", icon: "react", use: "Generated frontend scaffolds and the roadmap tracker's 13 views." },
-      { name: "Next.js", icon: "nextdotjs", use: "App Router frontends for the QA platform, HRMS and LeadOS." },
-      { name: "TypeScript", icon: "typescript", use: "Typed API clients so a backend contract change breaks the build." },
+      { core: true, name: "React", icon: "react", use: "Generated frontend scaffolds and the roadmap tracker's 13 views." },
+      { core: true, name: "Next.js", icon: "nextdotjs", use: "App Router frontends for the QA platform, HRMS and LeadOS." },
+      { core: true, name: "TypeScript", icon: "typescript", use: "Typed API clients so a backend contract change breaks the build." },
       { name: "Angular", icon: "angular", use: "45 shared components and 18 D3 chart types in the ReconSyde console." },
       { name: "Tailwind CSS", icon: "tailwindcss", use: "Token-driven design systems — including this site." },
-      { name: "Playwright", use: "UI/API regression suites and the QA platform's browser execution engine." },
+      { core: true, name: "Playwright", use: "UI/API regression suites and the QA platform's browser execution engine." },
       { name: "Cypress", icon: "cypress", use: "Legacy end-to-end coverage on the ReconSyde Angular frontend." },
       { name: "k6", icon: "k6", use: "Load and soak profiles run as a release gate, not an afterthought." },
     ],
@@ -209,7 +221,17 @@ export type DiagramKey =
 
 export type DemoKey = "reconsyde-json" | "leados-json" | "qa-terminal" | "roadmap-terminal";
 
+/**
+ * Tier drives hierarchy, not just ordering:
+ *   flagship  — one system, given its own chapter
+ *   expansion — the two that show the arc: systems that test, systems that build
+ *   more      — real work, compact cards
+ *   lab       — personal builds, kept out of the recruiter path
+ */
+export type ProjectTier = "flagship" | "expansion" | "more" | "lab";
+
 export type Project = {
+  tier: ProjectTier;
   name: string;
   tagline: string;
   description: string;
@@ -218,6 +240,8 @@ export type Project = {
   category: "Enterprise" | "AI" | "Platform" | "Product";
   accent: string;
   featured?: boolean;
+  /** the beat this project plays in the three-step arc */
+  arc?: string;
   /** architecture diagram rendered inline inside the card */
   diagram?: DiagramKey;
   /** interactive widget shown in the deep-dive modal */
@@ -233,6 +257,7 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    tier: "flagship",
     name: "ReconSyde",
     tagline: "Financial Reconciliation & ETL Platform",
     description:
@@ -279,6 +304,7 @@ export const projects: Project[] = [
     },
   },
   {
+    tier: "expansion",
     name: "QA Automation Platform",
     tagline: "Configuration-driven black-box QA",
     description:
@@ -292,6 +318,8 @@ export const projects: Project[] = [
     category: "Platform",
     accent: "violet",
     featured: true,
+    /** the beat this project plays in the arc */
+    arc: "Then I started building systems that test systems.",
     diagram: "qa-platform",
     demo: "qa-terminal",
     caseStudy: {
@@ -325,6 +353,7 @@ export const projects: Project[] = [
     },
   },
   {
+    tier: "expansion",
     name: "Autonomous Dev Pipeline",
     tagline: "Multi-agent software factory",
     description:
@@ -338,6 +367,7 @@ export const projects: Project[] = [
     category: "AI",
     accent: "fuchsia",
     featured: true,
+    arc: "Then I started building systems that build systems.",
     diagram: "agents",
     caseStudy: {
       context:
@@ -370,6 +400,7 @@ export const projects: Project[] = [
     },
   },
   {
+    tier: "more",
     name: "AuditReady HRMS",
     tagline: "Payroll-first HRMS for regulated fintech",
     description:
@@ -415,6 +446,7 @@ export const projects: Project[] = [
     },
   },
   {
+    tier: "more",
     name: "LeadOS",
     tagline: "Evidence-led business intelligence",
     description:
@@ -460,6 +492,7 @@ export const projects: Project[] = [
     },
   },
   {
+    tier: "more",
     name: "TradeSage AI",
     tagline: "AI-assisted paper-trading workflow",
     description:
@@ -504,6 +537,7 @@ export const projects: Project[] = [
     },
   },
   {
+    tier: "more",
     name: "DevSecOps Pipeline",
     tagline: "Single gated CI/CD security lane",
     description:
@@ -544,6 +578,7 @@ export const projects: Project[] = [
     },
   },
   {
+    tier: "lab",
     name: "AI Backend Roadmap Tracker",
     tagline: "150-day gated learning system",
     description:
@@ -916,11 +951,11 @@ export const education = [
 
 export const navLinks = [
   { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Experience", href: "#experience" },
-  { label: "Projects", href: "#projects" },
-  { label: "Writing", href: "#writing" },
-  { label: "Certifications", href: "#certifications" },
+  { label: "Impact", href: "#impact" },
+  { label: "Climb", href: "#experience" },
+  { label: "Flagship", href: "#flagship" },
+  { label: "Expansion", href: "#expansion" },
+  { label: "Decisions", href: "#writing" },
+  { label: "Toolkit", href: "#skills" },
   { label: "Contact", href: "#contact" },
 ];

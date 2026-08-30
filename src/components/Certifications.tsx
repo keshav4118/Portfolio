@@ -1,7 +1,9 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { certifications, alsoCompleted } from "@/data/site";
+import { useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
+import { certifications, alsoCompleted, education, profile } from "@/data/site";
+import { useDepth } from "./depth/DepthContext";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
 import ChapterOutro from "./ui/ChapterOutro";
@@ -18,6 +20,11 @@ function IbmMark() {
 
 export default function Certifications() {
   const [featured, ...rest] = certifications;
+  const { deep } = useDepth();
+  // Work should occupy more of the page than credentials at five years in —
+  // so the eight course certificates collapse behind the professional one.
+  const [override, setOverride] = useState<boolean | null>(null);
+  const open = override ?? deep;
 
   return (
     <section id="certifications" className="relative overflow-hidden pt-[clamp(3.5rem,9vh,7rem)] pb-[clamp(2rem,5vh,4rem)]">
@@ -25,11 +32,11 @@ export default function Certifications() {
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
-          index="06"
+          index="08"
           eyebrow="Credentials"
           title="Verified, not claimed"
           description="Nine IBM certificates completed on Coursera in 2026, capped by the RAG and Agentic AI Professional Certificate. Every credential below links to its verification page."
-          beat="Nine credentials, every one of them verifiable."
+          beat="Credentials, education, and links you can check."
         />
 
         {/* featured professional certificate */}
@@ -112,7 +119,42 @@ export default function Certifications() {
           </div>
         </Reveal>
 
-        {/* remaining eight — compact 4x2 grid */}
+        <Reveal delay={0.14}>
+          <button
+            onClick={() => setOverride(!open)}
+            aria-expanded={open}
+            className="mt-4 inline-flex w-full items-center justify-between gap-4 rounded-xl border border-white/10 bg-white/[0.03] px-5 py-3.5 text-left transition hover:border-white/22"
+          >
+            <span className="text-[14px] text-white/80">
+              <span className="font-medium text-white">+ 8 verified IBM AI credentials</span>
+              <span className="ml-2 font-mono text-[11.5px] text-white/50">
+                the courses behind the certificate
+              </span>
+            </span>
+            <motion.svg
+              animate={{ rotate: open ? 180 : 0 }}
+              transition={{ duration: 0.25 }}
+              viewBox="0 0 24 24"
+              className="h-4 w-4 shrink-0 text-white/58"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+            >
+              <path d="M6 9l6 6 6-6" />
+            </motion.svg>
+          </button>
+        </Reveal>
+
+        <AnimatePresence initial={false}>
+          {open && (
+            <motion.div
+              initial={{ height: 0, opacity: 0 }}
+              animate={{ height: "auto", opacity: 1 }}
+              exit={{ height: 0, opacity: 0 }}
+              transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+              className="overflow-hidden"
+            >
         <div className="mt-4 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
           {rest.map((c, i) => (
             <Reveal key={c.credentialId} delay={i * 0.04}>
@@ -155,6 +197,10 @@ export default function Certifications() {
           ))}
         </div>
 
+            </motion.div>
+          )}
+        </AnimatePresence>
+
         <Reveal delay={0.2}>
           <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13px] text-white/58">
             <span className="font-mono text-[11px] uppercase tracking-wider text-white/55">
@@ -170,8 +216,64 @@ export default function Certifications() {
             ))}
           </div>
         </Reveal>
+        <Reveal delay={0.24}>
+          <div className="mt-10 grid gap-4 border-t border-white/8 pt-8 sm:grid-cols-2">
+            <div>
+              <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/45">
+                Education
+              </h3>
+              <ul className="mt-4 space-y-3">
+                {education.map((e) => (
+                  <li key={e.degree}>
+                    <p className="text-sm font-medium text-white/90">{e.degree}</p>
+                    <p className="mt-0.5 text-[13px] text-white/55">
+                      {e.school} · {e.period}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/45">
+                Also on
+              </h3>
+              <ul className="mt-4 space-y-2 text-sm">
+                <li>
+                  <a
+                    href={profile.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-white/80 transition hover:text-white"
+                  >
+                    GitHub · keshav4118 ↗
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={profile.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-white/80 transition hover:text-white"
+                  >
+                    LinkedIn ↗
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={profile.resume}
+                    download
+                    className="text-white/80 transition hover:text-white"
+                  >
+                    Résumé (PDF) ↓
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </Reveal>
+
         <ChapterOutro
-          line="That is the whole story — problem, tools, climb, systems, lessons, proof."
+          line="That is the whole arc — impact, climb, flagship, expansion, decisions, proof."
           href="#contact"
           cta="Start a conversation"
         />
