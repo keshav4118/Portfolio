@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { projects, type Project } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
+import ChapterOutro from "./ui/ChapterOutro";
 import TiltCard from "./ui/TiltCard";
 import Modal from "./ui/Modal";
 import FlowDiagram from "./diagrams/FlowDiagram";
@@ -303,6 +304,7 @@ export default function Projects() {
           eyebrow="Selected work"
           title="Systems I've shipped"
           description="Production platforms and applied-AI builds — each one measured by what it actually changed, not by how it looked in a demo. Open the architecture on any card, or read the full teardown."
+          beat="Where it all became something you can point at."
         />
 
         <Reveal delay={0.1}>
@@ -335,6 +337,11 @@ export default function Projects() {
             ))}
           </AnimatePresence>
         </motion.div>
+        <ChapterOutro
+          line="Shipping is one half. Knowing why it worked is the other."
+          href="#writing"
+          cta="Read the teardowns"
+        />
       </div>
 
       <CaseStudyModal project={active} onClose={() => setActive(null)} />

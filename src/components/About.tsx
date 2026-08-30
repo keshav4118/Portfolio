@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { profile, stats, education } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
+import ChapterOutro from "./ui/ChapterOutro";
 import Counter from "./ui/Counter";
 
 export default function About() {
@@ -17,6 +18,7 @@ export default function About() {
           eyebrow="About"
           title="Backend engineer, first principles"
           description="I care about systems you can reason about at 3am: explicit contracts, idempotent writes, and a test that proves the claim in the changelog."
+          beat="Systems that have to hold up under load and under audit."
         />
 
         <div className="mt-16 grid gap-12 lg:grid-cols-[1.25fr_1fr] lg:gap-16">
@@ -111,6 +113,11 @@ export default function About() {
             </Reveal>
           </div>
         </div>
+        <ChapterOutro
+          line="Numbers are easy to write down. The next section is what produced them."
+          href="#skills"
+          cta="See the toolkit"
+        />
       </div>
     </section>
   );

@@ -74,7 +74,7 @@ export default function Contact() {
           eyebrow="Contact"
           title="Let's build something solid"
           description="Open to backend, AI engineering and technical-lead roles in Gurgaon, Pune, Indore or fully remote. The fastest route is email."
-          align="center"
+          beat="Everything back into one place — and an open line."
         />
 
         <div className="mt-16 grid gap-5 lg:grid-cols-[1fr_1.1fr]">

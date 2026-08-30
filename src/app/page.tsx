@@ -9,6 +9,7 @@ import Testimonials from "@/components/Testimonials";
 import Certifications from "@/components/Certifications";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import StoryProvider from "@/components/story/StoryProvider";
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import ScrollProgress from "@/components/ui/ScrollProgress";
 import { profile, certifications, education } from "@/data/site";
@@ -62,10 +63,18 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <a
+        href="#about"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[90] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink-950"
+      >
+        Skip to content
+      </a>
+
       <SmoothScroll />
       <ScrollProgress />
+      <StoryProvider />
       <Nav />
-      <main className="relative">
+      <main className="relative z-10">
         <Hero />
         <About />
         <Skills />

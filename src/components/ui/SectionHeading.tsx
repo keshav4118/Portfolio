@@ -7,12 +7,15 @@ export default function SectionHeading({
   eyebrow,
   title,
   description,
+  beat,
   align = "left",
 }: {
   index?: string;
   eyebrow: string;
   title: string;
   description?: string;
+  /** the chapter's narrative beat — one line, sets up what follows */
+  beat?: string;
   align?: "left" | "center";
 }) {
   const centered = align === "center";
@@ -24,11 +27,20 @@ export default function SectionHeading({
           className={`flex items-center gap-3 ${centered ? "justify-center" : ""}`}
         >
           {index && (
-            <span className="font-mono text-xs tracking-[0.24em] text-glow-cyan">
+            <span
+              className="font-mono text-xs tracking-[0.24em]"
+              style={{ color: "var(--chapter)" }}
+            >
               {index}
             </span>
           )}
-          <span className="h-px w-10 bg-gradient-to-r from-glow-cyan to-transparent" />
+          <span
+            className="h-px w-10"
+            style={{
+              background:
+                "linear-gradient(to right, var(--chapter), transparent)",
+            }}
+          />
           <span className="font-mono text-xs uppercase tracking-[0.24em] text-white/45">
             {eyebrow}
           </span>
@@ -41,8 +53,24 @@ export default function SectionHeading({
         </h2>
       </Reveal>
 
+      {beat && (
+        <Reveal delay={0.12}>
+          <p
+            className={`mt-5 font-mono text-[12.5px] tracking-wide ${
+              centered ? "" : "border-l-2 pl-4"
+            }`}
+            style={{
+              color: "rgb(var(--chapter-rgb) / 0.85)",
+              borderColor: "rgb(var(--chapter-rgb) / 0.35)",
+            }}
+          >
+            {beat}
+          </p>
+        </Reveal>
+      )}
+
       {description && (
-        <Reveal delay={0.14}>
+        <Reveal delay={0.18}>
           <p className="mt-4 text-base leading-relaxed text-white/55 sm:text-lg">
             {description}
           </p>

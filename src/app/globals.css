@@ -17,6 +17,10 @@
 }
 
 :root {
+  /* the live chapter accent — StoryProvider rewrites these as you scroll */
+  --chapter: #22d3ee;
+  --chapter-rgb: 34 211 238;
+
   --bg: #04040a;
   --fg: #e8e8f2;
   --muted: #8b8ba7;
@@ -43,6 +47,7 @@ html.lenis body {
 
 body {
   background: var(--bg);
+  transition: none;
   color: var(--fg);
   font-family: var(--font-sans);
   overflow-x: hidden;
@@ -65,6 +70,17 @@ body {
 ::-webkit-scrollbar-thumb {
   background: linear-gradient(180deg, #22d3ee, #8b5cf6);
   border-radius: 99px;
+}
+
+/* the page tint follows the active chapter */
+.chapter-tint {
+  background:
+    radial-gradient(
+      1100px 600px at 50% 0%,
+      rgb(var(--chapter-rgb) / 0.055),
+      transparent 70%
+    );
+  transition: background 900ms ease;
 }
 
 /* ---------- ambient background ---------- */

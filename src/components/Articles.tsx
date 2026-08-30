@@ -4,6 +4,7 @@ import { useState } from "react";
 import { articles, type Article } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
+import ChapterOutro from "./ui/ChapterOutro";
 import Modal from "./ui/Modal";
 
 const ACCENT: Record<string, { text: string; line: string; ring: string }> = {
@@ -89,6 +90,7 @@ export default function Articles() {
           eyebrow="Writing"
           title="Architecture teardowns"
           description="Three problems worth writing down — what I tried first, what the measurements said, and what I removed afterwards."
+          beat="What the measurements said, and what I deleted afterwards."
         />
 
         <div className="mt-14 grid gap-5 lg:grid-cols-3">
@@ -145,6 +147,11 @@ export default function Articles() {
             );
           })}
         </div>
+        <ChapterOutro
+          line="Opinions are cheap without something backing them."
+          href="#certifications"
+          cta="See the credentials"
+        />
       </div>
 
       <Reader article={active} onClose={() => setActive(null)} />

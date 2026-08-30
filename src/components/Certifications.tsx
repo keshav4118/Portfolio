@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { certifications, alsoCompleted } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
+import ChapterOutro from "./ui/ChapterOutro";
 
 function IbmMark() {
   return (
@@ -28,6 +29,7 @@ export default function Certifications() {
           eyebrow="Credentials"
           title="Verified, not claimed"
           description="Nine IBM certificates completed on Coursera in 2026, capped by the RAG and Agentic AI Professional Certificate. Every credential below links to its verification page."
+          beat="Nine credentials, every one of them verifiable."
         />
 
         {/* featured professional certificate */}
@@ -168,6 +170,11 @@ export default function Certifications() {
             ))}
           </div>
         </Reveal>
+        <ChapterOutro
+          line="That is the whole story — problem, tools, climb, systems, lessons, proof."
+          href="#contact"
+          cta="Start a conversation"
+        />
       </div>
     </section>
   );

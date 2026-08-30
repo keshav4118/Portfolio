@@ -1,14 +1,12 @@
 "use client";
 
 import { useId, useState } from "react";
-import dynamic from "next/dynamic";
 import { skillGroups, techSphere } from "@/data/site";
 import { motion } from "framer-motion";
 import BrandIcon from "./ui/BrandIcon";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
-
-const TechSphere = dynamic(() => import("./three/TechSphere"), { ssr: false });
+import ChapterOutro from "./ui/ChapterOutro";
 
 const ICONS: Record<string, React.ReactNode> = {
   server: (
@@ -66,16 +64,12 @@ export default function Skills() {
           eyebrow="Toolkit"
           title="What I build with"
           description="Five years of Python backend depth, extended into agentic AI and hardened by DevSecOps habits. Hover any tile to see what I actually used it for."
-          align="center"
+          beat="The core breaks into the things I actually build with."
         />
 
-        {/* 3D tag sphere */}
-        <Reveal delay={0.1}>
-          <div className="relative mx-auto mt-6 h-[380px] w-full max-w-4xl sm:h-[480px]">
-            <div className="pointer-events-none absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-glow-violet/12 blur-[110px]" />
-            <TechSphere />
-          </div>
-        </Reveal>
+        {/* the shared stage holds the tag sphere for this chapter — this block
+            reserves the room it needs and stays empty of its own content */}
+        <div aria-hidden className="pointer-events-none h-16 w-full lg:h-64" />
 
         {/* skill groups */}
         <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -204,6 +198,11 @@ export default function Skills() {
             </div>
           </Reveal>
         </div>
+        <ChapterOutro
+          line="Tools are only interesting once something has been built with them."
+          href="#experience"
+          cta="How I grew into them"
+        />
       </div>
     </section>
   );

@@ -5,6 +5,7 @@ import { useRef } from "react";
 import { experience } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
+import ChapterOutro from "./ui/ChapterOutro";
 
 export default function Experience() {
   const ref = useRef<HTMLDivElement>(null);
@@ -24,6 +25,7 @@ export default function Experience() {
           eyebrow="Experience"
           title="Five years, one company, three levels"
           description="Junior Developer to Team Lead at BancApp Automation — growing with the reconciliation product rather than around it."
+          beat="Junior developer to team lead, without changing company."
         />
 
         <div ref={ref} className="relative mt-16 pl-8 sm:pl-12">
@@ -94,6 +96,11 @@ export default function Experience() {
             ))}
           </div>
         </div>
+        <ChapterOutro
+          line="Four years of promotions is a summary. The systems are the evidence."
+          href="#projects"
+          cta="See what shipped"
+        />
       </div>
     </section>
   );

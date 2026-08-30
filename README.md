@@ -1,19 +1,47 @@
 # Keshav Sharma — Portfolio
 
-A 3D-animated personal portfolio built with Next.js 16 (App Router), React Three Fiber,
-Framer Motion, Lenis and Tailwind CSS v4. Content is driven entirely from one file, so
-updating the site never means touching a component.
+A scroll-driven 3D narrative portfolio built with Next.js 16 (App Router), React Three
+Fiber, Framer Motion, Lenis and Tailwind CSS v4. The whole page is one story in eight
+chapters, told by a single persistent WebGL stage. Content is driven entirely from one
+file, so updating the site never means touching a component.
 
 **Live:** _add your Vercel URL here after the first deploy_
 
 ---
+
+## The story
+
+The page follows the **Scroll-Triggered Storytelling** pattern (see *Design provenance*
+below): an intro hook, a problem, a journey, a solution, and a climax CTA. Each chapter
+owns a section, an accent colour, a camera position and a particle formation, and each one
+closes with a mini-CTA that hands off to the next.
+
+| # | Chapter | Section | 3D beat |
+|---|---------|---------|---------|
+| 00 | The hook | Hero | A dense core, holding together |
+| 01 | The problem | About | The core under strain — squashed, spiking |
+| 02 | The toolkit | Skills | It breaks into five clusters; the tech labels surface |
+| 03 | The climb | Experience | The cloud winds into an ascending double helix |
+| 04 | The systems | Projects | The helix resolves into an ordered 3D lattice |
+| 05 | The lessons | Writing | The lattice thins into clean concentric orbits |
+| 06 | The proof | Certifications | Three crystalline, ordered shells |
+| 07 | The invitation | Contact | Everything converges back to one luminous core |
+
+One `<Canvas>` renders all of it. `StoryStage` writes scroll position, floating chapter
+index and pointer into a plain mutable object (`storyState.ts`) that the render loop reads
+— never React state, so scrolling never triggers a re-render. Only the discrete chapter
+index is lifted into React, to drive the rail and the page-wide `--chapter` colour.
+
+Chapters declare a `presence` value: content-dense sections drop the stage to atmosphere
+(0.24 behind Projects) while the hero and contact run it at full strength, so body copy
+always clears its contrast bar.
 
 ## Stack
 
 | Layer | Choice |
 |---|---|
 | Framework | Next.js 16 (App Router, Turbopack, TypeScript) |
-| 3D | `three` + `@react-three/fiber` + `@react-three/drei` |
+| 3D | `three` + `@react-three/fiber` + `@react-three/drei` — one persistent scene |
 | Motion | `framer-motion` (reveals, tilt, layout transitions) |
 | Smooth scroll | `lenis` (disabled under `prefers-reduced-motion`) |
 | Styling | Tailwind CSS v4 (`@theme` tokens in `globals.css`) |
@@ -84,6 +112,14 @@ src/
 │   ├── three/
 │   │   ├── HeroScene.tsx     # distorted core, orbit rings, satellites, starfield
 │   │   └── TechSphere.tsx    # Fibonacci-distributed 3D tag cloud
+│   ├── story/
+│   │   ├── chapters.ts       # the eight chapters: accent, camera, formation, presence
+│   │   ├── formations.ts     # eight particle formations, pure functions of the index
+│   │   ├── storyState.ts     # the mutable frame-state bridge (not React state)
+│   │   ├── StoryCanvas.tsx   # the single persistent scene + scroll-scrubbed camera rig
+│   │   ├── StoryStage.tsx    # scroll → story bridge, legibility scrim
+│   │   ├── StoryRail.tsx     # fixed chapter progress indicator
+│   │   └── StoryProvider.tsx # mounts the stage, publishes --chapter to CSS
 │   ├── diagrams/
 │   │   ├── FlowDiagram.tsx   # grid layout + arrow routing from node/edge data
 │   │   ├── ScrollableDiagram.tsx  # in-card pan affordance
@@ -128,6 +164,31 @@ sitemap point at the real domain:
 - `url` in the JSON-LD block in `src/app/page.tsx`
 - `sitemap` in `src/app/robots.ts` and the entry in `src/app/sitemap.ts`
 
+## Design provenance
+
+The information architecture came out of
+[`ui-ux-pro-max`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (MIT). Its
+generator matched this brief to the **Scroll-Triggered Storytelling** pattern, and that
+pattern's rules are what the story implements: a progress indicator, a mini-CTA closing
+each chapter plus one climax CTA, progressive per-chapter colour, a narrative that reads
+without any scroll effects, and simplification on mobile.
+
+Its style and typography suggestions (Brutalism, Caveat/Quicksand, a light monochrome
+palette) were **not** adopted — they suit a personal/creative brief, not a dark technical
+portfolio, and the existing design system already had a coherent identity.
+
+Three.js rules taken from the same skill and enforced here:
+
+- a scripted, scroll-scrubbed camera rig rather than `OrbitControls` (which would let a
+  viewer orbit away mid-reveal);
+- continuous scrubbing via per-frame damping, never `onEnter`/`onLeave` snaps;
+- a 2,400-particle field, under the skill's 3,000 starting ceiling;
+- pointer input handled for touch as well as mouse;
+- no section pinning and no parallax on body copy.
+
+The full extracted constraint list, including what was rejected and why, is in the commit
+that introduced the story.
+
 ## Accessibility
 
 - Every animation is gated behind `prefers-reduced-motion`; Lenis does not initialise at all.
@@ -138,3 +199,12 @@ sitemap point at the real domain:
   the trigger on close.
 - Toolkit tooltips open on focus as well as hover, and tap-toggle on touch devices.
 - Every diagram carries an `aria-label` describing what it shows.
+- A skip link is the first tab stop.
+- Heading levels are sequential — one `h1`, one `h2` per chapter, `h3` below.
+- Under `prefers-reduced-motion` the scene renders a single static frame
+  (`frameloop="demand"`), the camera holds its opening position, the particle morph and
+  all scroll-scrub are skipped, and Lenis never initialises — every chapter renders in its
+  final readable state.
+- The 3D stage is `aria-hidden` and `pointer-events: none`; nothing in the story is
+  conveyed by the canvas alone. Each chapter states its beat in text.
+- The render loop pauses when the tab is hidden.

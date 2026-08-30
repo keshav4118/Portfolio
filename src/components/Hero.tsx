@@ -1,11 +1,8 @@
 "use client";
 
-import dynamic from "next/dynamic";
 import { useEffect, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { profile, highlights } from "@/data/site";
-
-const HeroScene = dynamic(() => import("./three/HeroScene"), { ssr: false });
 
 function useTypewriter(words: string[], speed = 70, pause = 1700) {
   const [index, setIndex] = useState(0);
@@ -68,12 +65,7 @@ export default function Hero() {
       <div className="pointer-events-none absolute left-1/2 top-[-10%] h-[520px] w-[820px] -translate-x-1/2 rounded-full bg-glow-violet/12 blur-[150px]" />
       <div className="pointer-events-none absolute bottom-[-15%] right-[5%] h-[420px] w-[520px] rounded-full bg-glow-cyan/8 blur-[140px]" />
 
-      {/* 3D canvas — offset right on desktop so it never fights the headline */}
-      <div className="absolute inset-0 z-0 opacity-35 sm:opacity-60 lg:left-[32%] lg:opacity-100">
-        <HeroScene />
-      </div>
-
-      {/* legibility vignette over the canvas */}
+      {/* legibility vignette over the shared story stage */}
       <div className="pointer-events-none absolute inset-0 z-[1] bg-ink-950/55 lg:bg-transparent lg:bg-gradient-to-r lg:from-ink-950 lg:via-ink-950/75 lg:via-40% lg:to-transparent" />
 
       <motion.div
