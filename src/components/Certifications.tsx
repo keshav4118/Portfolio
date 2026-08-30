@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import { certifications, alsoCompleted } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
-import TiltCard from "./ui/TiltCard";
 
 function IbmMark() {
   return (
@@ -25,7 +24,7 @@ export default function Certifications() {
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
-          index="05"
+          index="06"
           eyebrow="Credentials"
           title="Verified, not claimed"
           description="Nine IBM certificates completed on Coursera in 2026, capped by the RAG and Agentic AI Professional Certificate. Every credential below links to its verification page."
@@ -111,43 +110,45 @@ export default function Certifications() {
           </div>
         </Reveal>
 
-        {/* remaining certificates */}
-        <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {/* remaining eight — compact 4x2 grid */}
+        <div className="mt-4 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
           {rest.map((c, i) => (
-            <Reveal key={c.credentialId} delay={i * 0.05}>
-              <TiltCard intensity={8} className="group h-full">
-                <div className="glass edge-glow relative flex h-full flex-col rounded-2xl p-5">
-                  <div className="tilt-layer flex h-full flex-col">
-                    <IbmMark />
-                    <h3 className="mt-4 flex-1 font-display text-[15px] font-medium leading-snug text-white/90">
-                      {c.title}
-                    </h3>
-                    <p className="mt-3 font-mono text-[11px] text-white/35">
-                      {c.date} · {c.credentialId}
-                    </p>
+            <Reveal key={c.credentialId} delay={i * 0.04}>
+              <div className="glass edge-glow group relative flex h-full items-start gap-3 rounded-xl px-3.5 py-3">
+                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-gradient-to-br from-blue-500/20 to-blue-400/5 ring-1 ring-blue-400/25">
+                  <span className="font-display text-[8px] font-bold tracking-tight text-blue-300">
+                    IBM
+                  </span>
+                </span>
 
-                    <div className="mt-4 flex items-center gap-3 border-t border-white/8 pt-3.5 text-[12px]">
-                      <a
-                        href={`https://coursera.org/verify/${c.credentialId}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-medium text-glow-cyan/85 transition hover:text-glow-cyan"
-                      >
-                        Verify
-                      </a>
-                      <span className="text-white/15">·</span>
-                      <a
-                        href={c.file}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-white/45 transition hover:text-white/80"
-                      >
-                        PDF
-                      </a>
-                    </div>
+                <div className="min-w-0 flex-1">
+                  <h3 className="text-[13px] font-medium leading-snug text-white/90">
+                    {c.title}
+                  </h3>
+                  <p className="mt-1 font-mono text-[10px] text-white/30">
+                    {c.date} · {c.credentialId}
+                  </p>
+                  <div className="mt-1.5 flex items-center gap-2.5 text-[11px]">
+                    <a
+                      href={`https://coursera.org/verify/${c.credentialId}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-medium text-glow-cyan/80 transition hover:text-glow-cyan"
+                    >
+                      Verify
+                    </a>
+                    <span className="text-white/15">·</span>
+                    <a
+                      href={c.file}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-white/40 transition hover:text-white/80"
+                    >
+                      PDF
+                    </a>
                   </div>
                 </div>
-              </TiltCard>
+              </div>
             </Reveal>
           ))}
         </div>

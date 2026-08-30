@@ -1,10 +1,12 @@
 "use client";
 
+import { useId, useState } from "react";
 import dynamic from "next/dynamic";
 import { skillGroups, techSphere } from "@/data/site";
+import { motion } from "framer-motion";
+import BrandIcon from "./ui/BrandIcon";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
-import TiltCard from "./ui/TiltCard";
 
 const TechSphere = dynamic(() => import("./three/TechSphere"), { ssr: false });
 
@@ -53,6 +55,9 @@ const ACCENT: Record<string, { text: string; ring: string; glow: string }> = {
 };
 
 export default function Skills() {
+  const [open, setOpen] = useState<string | null>(null);
+  const uid = useId().replace(/:/g, "");
+
   return (
     <section id="skills" className="relative overflow-hidden py-28 sm:py-36">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
@@ -60,7 +65,7 @@ export default function Skills() {
           index="02"
           eyebrow="Toolkit"
           title="What I build with"
-          description="Five years of Python backend depth, extended into agentic AI and hardened by DevSecOps habits."
+          description="Five years of Python backend depth, extended into agentic AI and hardened by DevSecOps habits. Hover any tile to see what I actually used it for."
           align="center"
         />
 
@@ -78,12 +83,12 @@ export default function Skills() {
             const a = ACCENT[group.accent];
             return (
               <Reveal key={group.title} delay={i * 0.07}>
-                <TiltCard intensity={7} className="group h-full">
-                  <div className="glass edge-glow relative h-full overflow-hidden rounded-2xl p-6">
+                <div className="group h-full">
+                  <div className="glass edge-glow relative h-full rounded-2xl p-6">
                     <div
-                      className={`pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full blur-3xl ${a.glow}`}
+                      className={`pointer-events-none absolute -right-4 -top-4 h-32 w-32 rounded-full blur-3xl ${a.glow}`}
                     />
-                    <div className="tilt-layer">
+                    <div>
                       <div
                         className={`inline-flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 ring-1 ${a.ring}`}
                       >
@@ -104,19 +109,55 @@ export default function Skills() {
                         {group.title}
                       </h3>
 
-                      <ul className="mt-4 flex flex-wrap gap-1.5">
-                        {group.skills.map((s) => (
-                          <li
-                            key={s}
-                            className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/60 transition-colors hover:border-white/20 hover:text-white/90"
-                          >
-                            {s}
-                          </li>
-                        ))}
+                      <ul className="mt-4 grid grid-cols-2 gap-1.5">
+                        {group.skills.map((s) => {
+                          const key = `${group.title}:${s.name}`;
+                          const isOpen = open === key;
+                          return (
+                            <li key={s.name} className="relative">
+                              <button
+                                type="button"
+                                onMouseEnter={() => setOpen(key)}
+                                onMouseLeave={() => setOpen(null)}
+                                onFocus={() => setOpen(key)}
+                                onBlur={() => setOpen(null)}
+                                onClick={() => setOpen(isOpen ? null : key)}
+                                aria-describedby={isOpen ? `tip-${uid}-${key}` : undefined}
+                                className={`flex w-full items-center gap-2 rounded-lg border px-2 py-1.5 text-left transition-colors ${
+                                  isOpen
+                                    ? `border-white/22 bg-white/8 ${a.text}`
+                                    : "border-white/8 bg-white/4 text-white/60 hover:border-white/18 hover:text-white/90"
+                                }`}
+                              >
+                                <BrandIcon
+                                  slug={s.icon}
+                                  name={s.name}
+                                  className={`h-3.5 w-3.5 shrink-0 ${isOpen ? "" : a.text}`}
+                                />
+                                <span className="truncate font-mono text-[10.5px]">
+                                  {s.name}
+                                </span>
+                              </button>
+
+                              {isOpen && (
+                                <motion.span
+                                  id={`tip-${uid}-${key}`}
+                                  role="tooltip"
+                                  initial={{ opacity: 0, y: 4, scale: 0.97 }}
+                                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                                  transition={{ duration: 0.16 }}
+                                  className="pointer-events-none absolute bottom-[calc(100%+7px)] left-0 z-30 block w-[215px] rounded-lg border border-white/12 bg-ink-800 px-3 py-2 text-[11.5px] leading-snug text-white/85 shadow-xl shadow-black/60"
+                                >
+                                  {s.use}
+                                </motion.span>
+                              )}
+                            </li>
+                          );
+                        })}
                       </ul>
                     </div>
                   </div>
-                </TiltCard>
+                </div>
               </Reveal>
             );
           })}
@@ -126,12 +167,27 @@ export default function Skills() {
             <div className="glass relative flex h-full min-h-[180px] flex-col justify-between overflow-hidden rounded-2xl p-6">
               <div>
                 <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/35">
-                  Always shipping
+                  How I use it
                 </p>
                 <p className="mt-4 font-display text-lg leading-snug text-white/85">
                   Measurable, auditable, tested — the same bar for a payroll run
                   and an LLM agent.
                 </p>
+
+                <dl className="mt-6 space-y-3">
+                  {[
+                    { k: "Every claim", v: "backed by a test or a benchmark" },
+                    { k: "Every write", v: "idempotent and replay-safe" },
+                    { k: "Every release", v: "gated on scanners, not opinions" },
+                  ].map((row) => (
+                    <div key={row.k} className="border-l border-white/10 pl-3">
+                      <dt className="font-mono text-[10px] uppercase tracking-wider text-glow-cyan/70">
+                        {row.k}
+                      </dt>
+                      <dd className="mt-0.5 text-[13px] text-white/50">{row.v}</dd>
+                    </div>
+                  ))}
+                </dl>
               </div>
               <div className="marquee-mask relative -mx-6 mt-6 h-7 overflow-hidden">
                 <div className="marquee-track absolute inset-y-0 left-0 flex gap-2">

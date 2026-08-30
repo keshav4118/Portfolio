@@ -70,7 +70,7 @@ export default function Contact() {
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
-          index="06"
+          index="07"
           eyebrow="Contact"
           title="Let's build something solid"
           description="Open to backend, AI engineering and technical-lead roles in Gurgaon, Pune, Indore or fully remote. The fastest route is email."

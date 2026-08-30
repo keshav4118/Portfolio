@@ -17,6 +17,8 @@ updating the site never means touching a component.
 | Motion | `framer-motion` (reveals, tilt, layout transitions) |
 | Smooth scroll | `lenis` (disabled under `prefers-reduced-motion`) |
 | Styling | Tailwind CSS v4 (`@theme` tokens in `globals.css`) |
+| Diagrams | Declarative SVG flow engine (nodes + edges as data, not hand-drawn SVG) |
+| Icons | `simple-icons` brand marks, with monogram fallbacks for unlisted brands |
 | SEO | Metadata API, JSON-LD `Person`, dynamic OG image, robots + sitemap |
 
 ## Local development
@@ -31,9 +33,38 @@ npm run start      # serve the production build
 ## Editing content
 
 **Everything lives in [`src/data/site.ts`](src/data/site.ts)** — profile, stats, skill
-groups, the 3D tag-sphere word list, experience, projects, certifications and education.
-Add a project or a certificate by appending an object to the relevant array; the sections
-render from those arrays and the project filters derive from the `category` field.
+groups, the 3D tag-sphere word list, experience, projects, case studies, articles,
+testimonials, certifications and education. Add a project or a certificate by appending an
+object to the relevant array; the sections render from those arrays and the project filters
+derive from the `category` field.
+
+### Adding testimonials
+
+`testimonials` ships **empty on purpose** and the section hides itself until it has
+entries — nothing is published until a real colleague has actually said it. Paste real
+quotes (LinkedIn recommendations are the easiest source) into that array; the optional
+`source` field renders a "Verify on LinkedIn" link so a recruiter can check one in a click.
+
+### Adding a project architecture diagram
+
+Diagrams are data. Add a key to `DiagramKey`, set `diagram` on the project, then describe
+the flow in [`src/components/diagrams/flows.ts`](src/components/diagrams/flows.ts) as nodes
+on a grid plus edges between them:
+
+```ts
+nodes: [{ id: "api", label: "FastAPI", sub: "async", col: 1, row: 0, kind: "process" }],
+edges: [{ from: "api", to: "db", label: "upsert" }],
+```
+
+Node kinds (`source`, `process`, `agent`, `store`, `gate`, `output`) pick the colour.
+`FlowDiagram` computes the viewBox, routes the arrows and animates the paths.
+
+### Adding an interactive demo
+
+Add a key to `DemoKey`, set `demo` on the project, and add the payload or script to
+[`src/components/demos/demoData.tsx`](src/components/demos/demoData.tsx) — either a
+`JsonViewer` tab set or a `Terminal` line script. They are labelled as simulations of the
+real payload shapes on the page, because that is what they are.
 
 To swap the résumé, replace `public/Keshav_Sharma_Resume.pdf` (keep the filename, or update
 `profile.resume`). Certificate PDFs live in `public/certificates/` and are referenced by the
@@ -53,8 +84,14 @@ src/
 │   ├── three/
 │   │   ├── HeroScene.tsx     # distorted core, orbit rings, satellites, starfield
 │   │   └── TechSphere.tsx    # Fibonacci-distributed 3D tag cloud
-│   ├── ui/                   # Reveal, TiltCard, Counter, SectionHeading, …
-│   └── Nav / Hero / About / Skills / Experience / Projects / Certifications / Contact / Footer
+│   ├── diagrams/
+│   │   ├── FlowDiagram.tsx   # grid layout + arrow routing from node/edge data
+│   │   ├── ScrollableDiagram.tsx  # in-card pan affordance
+│   │   └── flows.ts          # the seven architecture diagrams, as data
+│   ├── demos/                # Terminal playback + JSON payload viewer
+│   ├── ui/                   # Reveal, TiltCard, Counter, Modal, BrandIcon, …
+│   └── Nav / Hero / About / Skills / Experience / Testimonials / Projects /
+│       Articles / Certifications / Contact / Footer
 └── data/site.ts              # ← all content
 ```
 
@@ -97,3 +134,7 @@ sitemap point at the real domain:
 - The hero name is exposed to screen readers as plain text (`sr-only`) while the animated
   per-letter version is `aria-hidden`.
 - All interactive elements are real `<a>`/`<button>` elements with visible focus states.
+- The case-study and article modals trap Tab focus, close on Escape, and restore focus to
+  the trigger on close.
+- Toolkit tooltips open on focus as well as hover, and tap-toggle on touch devices.
+- Every diagram carries an `aria-label` describing what it shows.

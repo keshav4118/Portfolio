@@ -9,7 +9,7 @@ export default function SectionHeading({
   description,
   align = "left",
 }: {
-  index: string;
+  index?: string;
   eyebrow: string;
   title: string;
   description?: string;
@@ -23,9 +23,11 @@ export default function SectionHeading({
         <div
           className={`flex items-center gap-3 ${centered ? "justify-center" : ""}`}
         >
-          <span className="font-mono text-xs tracking-[0.24em] text-glow-cyan">
-            {index}
-          </span>
+          {index && (
+            <span className="font-mono text-xs tracking-[0.24em] text-glow-cyan">
+              {index}
+            </span>
+          )}
           <span className="h-px w-10 bg-gradient-to-r from-glow-cyan to-transparent" />
           <span className="font-mono text-xs uppercase tracking-[0.24em] text-white/45">
             {eyebrow}
