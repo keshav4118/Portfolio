@@ -50,6 +50,7 @@ const CHANNELS = [
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
   const [sent, setSent] = useState(false);
+  const [copied, setCopied] = useState(false);
 
   function onSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -73,7 +74,7 @@ export default function Contact() {
           index="09"
           eyebrow="Contact"
           title="Let's build something solid"
-          description="Open to backend, AI engineering and technical-lead roles in Gurgaon, Pune, Indore or fully remote. The fastest route is email."
+          description="Open to backend, applied-AI and technical-lead roles. Gurgaon, India — open to relocation and remote. The fastest route is email."
           beat="Everything back into one place — and an open line."
         />
 
@@ -133,10 +134,11 @@ export default function Contact() {
               <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-glow-violet/50 to-transparent" />
 
               <h3 className="font-display text-xl font-semibold text-white">
-                Send a message
+                Compose a message
               </h3>
               <p className="mt-1.5 text-[13px] text-white/62">
-                This opens your mail client with the message pre-filled.
+                This opens your own mail client with the message pre-filled — no form
+                submission, nothing stored here.
               </p>
 
               <div className="mt-6 space-y-4">
@@ -172,8 +174,20 @@ export default function Contact() {
                 whileTap={{ scale: 0.98 }}
                 className="mt-6 w-full rounded-xl bg-gradient-to-r from-glow-cyan to-glow-violet px-6 py-3.5 text-sm font-semibold text-ink-950 transition-transform hover:scale-[1.01]"
               >
-                {sent ? "Opening your mail client…" : "Send message"}
+                {sent ? "Opening your mail client…" : "Open email draft"}
               </motion.button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  navigator.clipboard?.writeText(profile.email);
+                  setCopied(true);
+                  window.setTimeout(() => setCopied(false), 2000);
+                }}
+                className="mt-3 w-full rounded-xl border border-white/12 px-6 py-3 text-sm font-medium text-white/80 transition hover:border-white/28 hover:text-white"
+              >
+                {copied ? "Email address copied" : "Copy email address"}
+              </button>
 
               <p className="mt-4 text-center text-[12px] text-white/55">
                 Prefer direct?{" "}

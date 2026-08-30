@@ -5,9 +5,22 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { profile, stats } from "@/data/site";
 import DepthToggle from "./depth/DepthToggle";
 
-function useTypewriter(words: string[], speed = 70, pause = 1700) {
+/**
+ * The typewriter never supplies information. The heading is rendered with the
+ * canonical identity line, and this only rewrites the visible characters after
+ * hydration — so a crawler, a printed page or a JS-less visitor reads the whole
+ * thing, and `aria-label` keeps it whole for assistive tech throughout.
+ */
+function useTypewriter(
+  words: string[],
+  initial: string,
+  speed = 70,
+  pause = 1700,
+) {
   const [index, setIndex] = useState(0);
-  const [text, setText] = useState("");
+  // starts as the full identity so the served markup is the real line, then
+  // rewinds and begins cycling once JavaScript takes over
+  const [text, setText] = useState(initial);
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
@@ -51,7 +64,7 @@ const WORD_OFFSETS = NAME_WORDS.reduce<number[]>(
 );
 
 export default function Hero() {
-  const typed = useTypewriter(profile.roles);
+  const typed = useTypewriter(profile.roles, profile.identity);
   const { scrollYProgress } = useScroll();
   const y = useTransform(scrollYProgress, [0, 0.25], [0, 130]);
   const opacity = useTransform(scrollYProgress, [0, 0.18], [1, 0]);
@@ -85,7 +98,7 @@ export default function Hero() {
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
             </span>
             <span className="font-mono text-[11px] tracking-wider text-white/65">
-              {profile.openTo}
+              {profile.availability}
             </span>
           </motion.div>
 
@@ -130,17 +143,16 @@ export default function Hero() {
             className="mt-6 flex min-h-[2.2rem] items-center gap-3"
           >
             <span className="hidden h-px w-8 bg-glow-cyan/60 sm:block" />
-            {/* The identity is a real heading with real text. The typewriter is
-                a presentation layer on top of it, so a crawler, a screen reader
-                or a printed page gets the canonical line rather than a caret. */}
-            <h2 className="font-mono text-base font-normal text-white/75 sm:text-lg">
-              <span className="sr-only" data-print-real>
-                {profile.identity}
-              </span>
-              <span aria-hidden data-print-anim>
-                {typed}
-                <span className="caret ml-0.5 text-glow-cyan">_</span>
-              </span>
+            {/* One heading, one string. The markup renders the canonical
+                identity, JavaScript replaces the visible text with the typed
+                fragment after hydration, and the caret is a CSS pseudo-element
+                so no underscore ever lands in the document text. aria-label
+                keeps the accessible name whole while the visual text types. */}
+            <h2
+              aria-label={profile.identity}
+              className="typing font-mono text-base font-normal text-white/75 sm:text-lg"
+            >
+              <span aria-hidden="true">{typed}</span>
             </h2>
           </motion.div>
 

@@ -2,20 +2,39 @@
  {
   "label": "desktop",
   "section": "home",
-  "text": "Based in Gurgaon · open to relocation & remo",
+  "text": "Gurgaon, India · open to relocation & remote",
   "size": 11,
   "large": false,
-  "ratio": 8.12,
+  "ratio": 8.13,
   "need": 4.5,
   "fg": [
    171,
-   170,
+   171,
    173
   ],
   "bg": [
    18,
    17,
    24
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "Python Backend Engine",
+  "size": 18,
+  "large": false,
+  "ratio": 11.08,
+  "need": 4.5,
+  "fg": [
+   192,
+   192,
+   194
+  ],
+  "bg": [
+   7,
+   6,
+   13
   ]
  },
  {
@@ -62,7 +81,7 @@
   "text": "Explore the flagship",
   "size": 14,
   "large": false,
-  "ratio": 8.3,
+  "ratio": 8.26,
   "need": 4.5,
   "fg": [
    7,
@@ -70,8 +89,8 @@
    13
   ],
   "bg": [
-   103,
-   171,
+   104,
+   170,
    241
   ]
  },
@@ -81,7 +100,7 @@
   "text": "Talk to me",
   "size": 14,
   "large": false,
-  "ratio": 14.3,
+  "ratio": 14.29,
   "need": 4.5,
   "fg": [
    217,
@@ -119,7 +138,7 @@
   "text": "ETL throughput",
   "size": 11,
   "large": false,
-  "ratio": 6.82,
+  "ratio": 6.83,
   "need": 4.5,
   "fg": [
    150,
@@ -146,8 +165,8 @@
    153
   ],
   "bg": [
-   8,
-   8,
+   7,
+   7,
    13
   ]
  },
@@ -160,7 +179,7 @@
   "ratio": 6.85,
   "need": 4.5,
   "fg": [
-   151,
+   150,
    151,
    153
   ],
@@ -173,15 +192,53 @@
  {
   "label": "desktop",
   "section": "home",
-  "text": "Choose your depth",
-  "size": 10,
+  "text": "Recruiter summary",
+  "size": 13,
   "large": false,
-  "ratio": 6.18,
+  "ratio": 8.66,
   "need": 4.5,
   "fg": [
-   142,
-   142,
-   146
+   7,
+   7,
+   13
+  ],
+  "bg": [
+   96,
+   177,
+   241
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "60 seconds",
+  "size": 13,
+  "large": false,
+  "ratio": 5.35,
+  "need": 4.5,
+  "fg": [
+   25,
+   26,
+   47
+  ],
+  "bg": [
+   128,
+   132,
+   244
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "home",
+  "text": "Engineering depth",
+  "size": 13,
+  "large": false,
+  "ratio": 9.17,
+  "need": 4.5,
+  "fg": [
+   176,
+   175,
+   177
   ],
   "bg": [
    7,
@@ -192,77 +249,39 @@
  {
   "label": "desktop",
   "section": "home",
-  "text": "Recruiter",
+  "text": "architecture & trade-offs",
   "size": 13,
   "large": false,
-  "ratio": 8.73,
+  "ratio": 7.15,
   "need": 4.5,
   "fg": [
-   10,
-   11,
-   19
+   155,
+   154,
+   156
   ],
   "bg": [
-   92,
-   181,
-   240
+   7,
+   7,
+   13
   ]
  },
  {
   "label": "desktop",
   "section": "home",
-  "text": "60 seconds",
-  "size": 13,
+  "text": "Showing the recruiter summary by default — e",
+  "size": 11,
   "large": false,
-  "ratio": 5.76,
+  "ratio": 6.83,
   "need": 4.5,
   "fg": [
-   24,
-   27,
-   46
+   150,
+   150,
+   153
   ],
   "bg": [
-   123,
-   144,
-   243
-  ]
- },
- {
-  "label": "desktop",
-  "section": "home",
-  "text": "Engineer",
-  "size": 13,
-  "large": false,
-  "ratio": 9.11,
-  "need": 4.5,
-  "fg": [
-   181,
-   180,
-   182
-  ],
-  "bg": [
-   17,
-   17,
-   23
-  ]
- },
- {
-  "label": "desktop",
-  "section": "home",
-  "text": "deep dive",
-  "size": 13,
-  "large": false,
-  "ratio": 7.02,
-  "need": 4.5,
-  "fg": [
-   159,
-   158,
-   160
-  ],
-  "bg": [
-   17,
-   17,
-   23
+   7,
+   7,
+   13
   ]
  },
  {
@@ -404,7 +423,7 @@
   "text": "memory use",
   "size": 13,
   "large": false,
-  "ratio": 14.07,
+  "ratio": 14.05,
   "need": 4.5,
   "fg": [
    217,
@@ -432,8 +451,8 @@
   ],
   "bg": [
    9,
-   10,
-   17
+   9,
+   16
   ]
  },
  {
@@ -442,7 +461,7 @@
   "text": "engineers led",
   "size": 13,
   "large": false,
-  "ratio": 14.05,
+  "ratio": 14.03,
   "need": 4.5,
   "fg": [
    217,
@@ -461,7 +480,7 @@
   "text": "as technical lead",
   "size": 12,
   "large": false,
-  "ratio": 6.22,
+  "ratio": 6.21,
   "need": 4.5,
   "fg": [
    144,
@@ -469,9 +488,9 @@
    147
   ],
   "bg": [
-   10,
-   10,
-   17
+   9,
+   9,
+   16
   ]
  },
  {
@@ -518,17 +537,17 @@
   "text": "80% less security-audit effort",
   "size": 13,
   "large": false,
-  "ratio": 6.72,
+  "ratio": 6.76,
   "need": 4.5,
   "fg": [
    150,
-   151,
-   155
+   150,
+   152
   ],
   "bg": [
-   10,
-   11,
-   20
+   8,
+   8,
+   14
   ]
  },
  {
@@ -537,7 +556,7 @@
   "text": "50–60M-row audit tables inside a 7-second bu",
   "size": 13,
   "large": false,
-  "ratio": 6.67,
+  "ratio": 6.68,
   "need": 4.5,
   "fg": [
    152,
@@ -784,7 +803,7 @@
   "text": "Sustained delivery across a 6-engineer Pytho",
   "size": 15,
   "large": false,
-  "ratio": 7.29,
+  "ratio": 7.3,
   "need": 4.5,
   "fg": [
    156,
@@ -971,15 +990,34 @@
  {
   "label": "desktop",
   "section": "flagship",
+  "text": "Production · enterprise · private client cod",
+  "size": 11,
+  "large": false,
+  "ratio": 9.14,
+  "need": 4.5,
+  "fg": [
+   183,
+   183,
+   186
+  ],
+  "bg": [
+   17,
+   21,
+   27
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
   "text": "transactions every day.",
   "size": 24,
   "large": true,
-  "ratio": 14.13,
+  "ratio": 14.15,
   "need": 3,
   "fg": [
    217,
    218,
-   219
+   218
   ],
   "bg": [
    7,
@@ -993,7 +1031,7 @@
   "text": "And every one of them had to stay traceable.",
   "size": 15,
   "large": false,
-  "ratio": 7.64,
+  "ratio": 7.65,
   "need": 4.5,
   "fg": [
    160,
@@ -1002,8 +1040,8 @@
   ],
   "bg": [
    7,
-   11,
-   18
+   10,
+   17
   ]
  },
  {
@@ -1012,7 +1050,7 @@
   "text": "The problem",
   "size": 11,
   "large": false,
-  "ratio": 6.19,
+  "ratio": 6.18,
   "need": 4.5,
   "fg": [
    143,
@@ -1022,7 +1060,7 @@
   "bg": [
    7,
    8,
-   15
+   14
   ]
  },
  {
@@ -1031,7 +1069,7 @@
   "text": "Multi-format files from dozens of institutio",
   "size": 15,
   "large": false,
-  "ratio": 9.08,
+  "ratio": 9.09,
   "need": 4.5,
   "fg": [
    174,
@@ -1040,8 +1078,8 @@
   ],
   "bg": [
    7,
-   9,
-   16
+   8,
+   15
   ]
  },
  {
@@ -1054,38 +1092,19 @@
   "need": 4.5,
   "fg": [
    174,
-   175,
+   174,
    177
   ],
   "bg": [
    7,
    8,
-   15
+   14
   ]
  },
  {
   "label": "desktop",
   "section": "flagship",
   "text": "Failures that must never double-count money",
-  "size": 15,
-  "large": false,
-  "ratio": 9.09,
-  "need": 4.5,
-  "fg": [
-   174,
-   175,
-   177
-  ],
-  "bg": [
-   7,
-   8,
-   15
-  ]
- },
- {
-  "label": "desktop",
-  "section": "flagship",
-  "text": "Every decision provable to an auditor months",
   "size": 15,
   "large": false,
   "ratio": 9.1,
@@ -1104,13 +1123,32 @@
  {
   "label": "desktop",
   "section": "flagship",
-  "text": "What changed",
+  "text": "Every decision provable to an auditor months",
+  "size": 15,
+  "large": false,
+  "ratio": 9.11,
+  "need": 4.5,
+  "fg": [
+   174,
+   175,
+   177
+  ],
+  "bg": [
+   7,
+   8,
+   14
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "flagship",
+  "text": "What I owned",
   "size": 11,
   "large": false,
   "ratio": 6.2,
   "need": 4.5,
   "fg": [
-   142,
+   143,
    143,
    146
   ],
@@ -1123,134 +1161,96 @@
  {
   "label": "desktop",
   "section": "flagship",
-  "text": "Chunking",
-  "size": 14,
+  "text": "Solution design",
+  "size": 13,
   "large": false,
-  "ratio": 15.91,
+  "ratio": 9.33,
   "need": 4.5,
   "fg": [
-   229,
-   228,
-   230
+   183,
+   182,
+   185
   ],
   "bg": [
-   7,
-   7,
-   13
+   17,
+   17,
+   23
   ]
  },
  {
   "label": "desktop",
   "section": "flagship",
-  "text": "peak memory becomes a function of chunk size",
-  "size": 14,
+  "text": "ETL optimisation",
+  "size": 13,
   "large": false,
-  "ratio": 6.84,
+  "ratio": 9.34,
   "need": 4.5,
   "fg": [
-   150,
-   150,
-   153
+   183,
+   182,
+   185
   ],
   "bg": [
-   7,
-   7,
-   13
+   17,
+   17,
+   23
   ]
  },
  {
   "label": "desktop",
   "section": "flagship",
-  "text": "Idempotency",
-  "size": 14,
+  "text": "Celery orchestration",
+  "size": 13,
   "large": false,
-  "ratio": 15.93,
+  "ratio": 9.27,
   "need": 4.5,
   "fg": [
-   229,
-   228,
-   230
+   183,
+   182,
+   185
   ],
   "bg": [
-   6,
-   6,
-   13
+   17,
+   18,
+   24
   ]
  },
  {
   "label": "desktop",
   "section": "flagship",
-  "text": "a deterministic business key, so replay conv",
-  "size": 14,
+  "text": "Audit-scale database strategy",
+  "size": 13,
   "large": false,
-  "ratio": 6.85,
+  "ratio": 9.34,
   "need": 4.5,
   "fg": [
-   150,
-   150,
-   153
+   183,
+   182,
+   185
   ],
   "bg": [
-   7,
-   7,
-   13
+   17,
+   17,
+   23
   ]
  },
  {
   "label": "desktop",
   "section": "flagship",
-  "text": "Schema validation",
-  "size": 14,
+  "text": "Release reliability",
+  "size": 13,
   "large": false,
-  "ratio": 15.92,
+  "ratio": 9.33,
   "need": 4.5,
   "fg": [
-   229,
-   228,
-   230
+   183,
+   182,
+   185
   ],
   "bg": [
-   7,
-   6,
-   13
-  ]
- },
- {
-  "label": "desktop",
-  "section": "flagship",
-  "text": "an unexpected column fails at the edge, loud",
-  "size": 14,
-  "large": false,
-  "ratio": 6.85,
-  "need": 4.5,
-  "fg": [
-   150,
-   150,
-   153
-  ],
-  "bg": [
-   7,
-   7,
-   13
-  ]
- },
- {
-  "label": "desktop",
-  "section": "flagship",
-  "text": "Index strategy",
-  "size": 14,
-  "large": false,
-  "ratio": 15.92,
-  "need": 4.5,
-  "fg": [
-   229,
-   228,
-   230
-  ],
-  "bg": [
-   7,
-   7,
-   13
+   17,
+   17,
+   23
   ]
  },
  {
@@ -1259,55 +1259,17 @@
   "text": "The system",
   "size": 11,
   "large": false,
-  "ratio": 6.15,
-  "need": 4.5,
-  "fg": [
-   143,
-   147,
-   150
-  ],
-  "bg": [
-   8,
-   16,
-   23
-  ]
- },
- {
-  "label": "desktop",
-  "section": "flagship",
-  "text": "txns / day",
-  "size": 10,
-  "large": false,
   "ratio": 6.16,
   "need": 4.5,
   "fg": [
-   144,
    143,
-   147
+   146,
+   149
   ],
   "bg": [
-   9,
-   9,
-   15
-  ]
- },
- {
-  "label": "desktop",
-  "section": "flagship",
-  "text": "throughput",
-  "size": 10,
-  "large": false,
-  "ratio": 6.15,
-  "need": 4.5,
-  "fg": [
-   144,
-   143,
-   147
-  ],
-  "bg": [
-   9,
-   9,
-   15
+   8,
+   14,
+   21
   ]
  },
  {
@@ -1332,10 +1294,10 @@
  {
   "label": "desktop",
   "section": "expansion",
-  "text": "Systems that test, systems that build",
+  "text": "Systems that test systems — then systems tha",
   "size": 48,
   "large": true,
-  "ratio": 20.04,
+  "ratio": 20.03,
   "need": 3,
   "fg": [
    254,
@@ -1351,7 +1313,7 @@
  {
   "label": "desktop",
   "section": "expansion",
-  "text": "Systems that test systems. Then systems that",
+  "text": "After scaling backend systems, I applied the",
   "size": 13,
   "large": false,
   "ratio": 8.18,
@@ -1370,7 +1332,7 @@
  {
   "label": "desktop",
   "section": "expansion",
-  "text": "Backend at scale was the foundation. These t",
+  "text": "First QA automation, then agentic developmen",
   "size": 18,
   "large": false,
   "ratio": 6.21,
@@ -1389,10 +1351,10 @@
  {
   "label": "desktop",
   "section": "expansion",
-  "text": "Then I started building systems that test sy",
+  "text": "Test intent written by an analyst, executed ",
   "size": 20,
   "large": false,
-  "ratio": 13.87,
+  "ratio": 13.89,
   "need": 4.5,
   "fg": [
    219,
@@ -1430,7 +1392,7 @@
   "text": "Platform",
   "size": 11,
   "large": false,
-  "ratio": 10.33,
+  "ratio": 10.34,
   "need": 4.5,
   "fg": [
    196,
@@ -1457,9 +1419,28 @@
    156
   ],
   "bg": [
-   14,
-   14,
+   13,
+   13,
    20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Internal platform · in use",
+  "size": 11,
+  "large": false,
+  "ratio": 9.03,
+  "need": 4.5,
+  "fg": [
+   185,
+   185,
+   187
+  ],
+  "bg": [
+   24,
+   24,
+   29
   ]
  },
  {
@@ -1479,6 +1460,101 @@
    14,
    14,
    20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "What I owned",
+  "size": 10,
+  "large": false,
+  "ratio": 6.16,
+  "need": 4.5,
+  "fg": [
+   145,
+   145,
+   148
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Platform architecture",
+  "size": 12,
+  "large": false,
+  "ratio": 9.05,
+  "need": 4.5,
+  "fg": [
+   185,
+   185,
+   187
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Excel → JSON test compiler",
+  "size": 12,
+  "large": false,
+  "ratio": 9.03,
+  "need": 4.5,
+  "fg": [
+   185,
+   185,
+   187
+  ],
+  "bg": [
+   24,
+   24,
+   28
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Plugin execution engine",
+  "size": 12,
+  "large": false,
+  "ratio": 9.01,
+  "need": 4.5,
+  "fg": [
+   185,
+   185,
+   187
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "expansion",
+  "text": "Evidence and release gating",
+  "size": 12,
+  "large": false,
+  "ratio": 9.02,
+  "need": 4.5,
+  "fg": [
+   185,
+   185,
+   187
+  ],
+  "bg": [
+   24,
+   24,
+   29
   ]
  },
  {
@@ -1533,9 +1609,9 @@
    148
   ],
   "bg": [
-   11,
    10,
-   17
+   10,
+   16
   ]
  },
  {
@@ -1566,14 +1642,14 @@
   "ratio": 6.56,
   "need": 4.5,
   "fg": [
-   158,
    157,
+   158,
    160
   ],
   "bg": [
    24,
    24,
-   28
+   29
   ]
  },
  {
@@ -1586,50 +1662,12 @@
   "need": 4.5,
   "fg": [
    158,
-   157,
-   159
+   158,
+   160
   ],
   "bg": [
-   24,
-   24,
-   29
-  ]
- },
- {
-  "label": "desktop",
-  "section": "expansion",
-  "text": "Architecture",
-  "size": 11,
-  "large": false,
-  "ratio": 7.31,
-  "need": 4.5,
-  "fg": [
-   166,
-   166,
-   169
-  ],
-  "bg": [
-   24,
-   24,
-   29
-  ]
- },
- {
-  "label": "desktop",
-  "section": "expansion",
-  "text": "Deep-dive case study",
-  "size": 11,
-  "large": false,
-  "ratio": 7.31,
-  "need": 4.5,
-  "fg": [
-   166,
-   166,
-   169
-  ],
-  "bg": [
-   24,
-   24,
+   25,
+   25,
    29
   ]
  },
@@ -1696,7 +1734,7 @@
   "text": "AuditReady HRMS",
   "size": 20,
   "large": false,
-  "ratio": 19.05,
+  "ratio": 19.09,
   "need": 4.5,
   "fg": [
    254,
@@ -1706,7 +1744,7 @@
   "bg": [
    14,
    14,
-   22
+   21
   ]
  },
  {
@@ -1715,7 +1753,7 @@
   "text": "Payroll-first HRMS for regulated fintech",
   "size": 13,
   "large": false,
-  "ratio": 6.77,
+  "ratio": 6.78,
   "need": 4.5,
   "fg": [
    154,
@@ -1726,6 +1764,25 @@
    15,
    14,
    22
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Product build · private repository",
+  "size": 11,
+  "large": false,
+  "ratio": 6.74,
+  "need": 4.5,
+  "fg": [
+   154,
+   153,
+   157
+  ],
+  "bg": [
+   16,
+   15,
+   23
   ]
  },
  {
@@ -1753,7 +1810,7 @@
   "text": "tenant scoped",
   "size": 13,
   "large": false,
-  "ratio": 10.24,
+  "ratio": 10.22,
   "need": 4.5,
   "fg": [
    121,
@@ -1772,7 +1829,7 @@
   "text": "statutory traces",
   "size": 13,
   "large": false,
-  "ratio": 8.31,
+  "ratio": 8.32,
   "need": 4.5,
   "fg": [
    149,
@@ -1799,7 +1856,7 @@
    154
   ],
   "bg": [
-   25,
+   26,
    25,
    32
   ]
@@ -1810,11 +1867,11 @@
   "text": "Read the teardown",
   "size": 12,
   "large": false,
-  "ratio": 10.22,
+  "ratio": 10.34,
   "need": 4.5,
   "fg": [
-   196,
-   181,
+   197,
+   182,
    252
   ],
   "bg": [
@@ -1826,29 +1883,29 @@
  {
   "label": "desktop",
   "section": "systems",
-  "text": "GitHub ↗",
-  "size": 12,
+  "text": "Evidence-led business intelligence",
+  "size": 13,
   "large": false,
-  "ratio": 6.76,
+  "ratio": 6.81,
   "need": 4.5,
   "fg": [
-   154,
    153,
-   158
+   153,
+   156
   ],
   "bg": [
-   16,
-   15,
-   24
+   14,
+   14,
+   20
   ]
  },
  {
   "label": "desktop",
   "section": "systems",
-  "text": "Evidence-led business intelligence",
-  "size": 13,
+  "text": "Product build · private repository",
+  "size": 11,
   "large": false,
-  "ratio": 6.8,
+  "ratio": 6.78,
   "need": 4.5,
   "fg": [
    153,
@@ -1867,12 +1924,12 @@
   "text": "observations",
   "size": 13,
   "large": false,
-  "ratio": 11.42,
+  "ratio": 11.19,
   "need": 4.5,
   "fg": [
-   229,
-   197,
-   80
+   226,
+   195,
+   85
   ],
   "bg": [
    14,
@@ -1886,12 +1943,31 @@
   "text": "deduplicated",
   "size": 13,
   "large": false,
-  "ratio": 10.51,
+  "ratio": 9.3,
   "need": 4.5,
   "fg": [
-   217,
-   191,
-   96
+   203,
+   184,
+   119
+  ],
+  "bg": [
+   21,
+   19,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "exact radius",
+  "size": 13,
+  "large": false,
+  "ratio": 12.03,
+  "need": 4.5,
+  "fg": [
+   239,
+   202,
+   68
   ],
   "bg": [
    15,
@@ -1902,29 +1978,10 @@
  {
   "label": "desktop",
   "section": "systems",
-  "text": "exact radius",
-  "size": 13,
-  "large": false,
-  "ratio": 12.34,
-  "need": 4.5,
-  "fg": [
-   242,
-   204,
-   64
-  ],
-  "bg": [
-   14,
-   14,
-   20
-  ]
- },
- {
-  "label": "desktop",
-  "section": "systems",
   "text": "SQLAlchemy",
   "size": 11,
   "large": false,
-  "ratio": 5.98,
+  "ratio": 5.99,
   "need": 4.5,
   "fg": [
    150,
@@ -1932,9 +1989,9 @@
    153
   ],
   "bg": [
-   25,
-   25,
-   30
+   24,
+   24,
+   29
   ]
  },
  {
@@ -1943,17 +2000,17 @@
   "text": "PostgreSQL",
   "size": 11,
   "large": false,
-  "ratio": 5.7,
+  "ratio": 5.77,
   "need": 4.5,
   "fg": [
    155,
-   154,
+   153,
    159
   ],
   "bg": [
-   35,
-   32,
-   43
+   34,
+   30,
+   44
   ]
  },
  {
@@ -1962,17 +2019,17 @@
   "text": "Read the teardown",
   "size": 12,
   "large": false,
-  "ratio": 10.42,
+  "ratio": 10.3,
   "need": 4.5,
   "fg": [
-   196,
+   195,
    181,
    252
   ],
   "bg": [
-   14,
-   14,
-   20
+   15,
+   15,
+   21
   ]
  },
  {
@@ -1981,31 +2038,12 @@
   "text": "TradeSage AI",
   "size": 20,
   "large": false,
-  "ratio": 18.78,
+  "ratio": 18.79,
   "need": 4.5,
   "fg": [
    254,
    254,
    254
-  ],
-  "bg": [
-   17,
-   16,
-   25
-  ]
- },
- {
-  "label": "desktop",
-  "section": "systems",
-  "text": "AI-assisted paper-trading workflow",
-  "size": 13,
-  "large": false,
-  "ratio": 6.76,
-  "need": 4.5,
-  "fg": [
-   155,
-   154,
-   158
   ],
   "bg": [
    17,
@@ -2016,10 +2054,48 @@
  {
   "label": "desktop",
   "section": "systems",
+  "text": "AI-assisted paper-trading workflow",
+  "size": 13,
+  "large": false,
+  "ratio": 6.77,
+  "need": 4.5,
+  "fg": [
+   155,
+   154,
+   158
+  ],
+  "bg": [
+   16,
+   15,
+   25
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
+  "text": "Prototype · paper trading",
+  "size": 11,
+  "large": false,
+  "ratio": 6.72,
+  "need": 4.5,
+  "fg": [
+   155,
+   154,
+   158
+  ],
+  "bg": [
+   18,
+   16,
+   26
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
   "text": "signal engine",
   "size": 13,
   "large": false,
-  "ratio": 9.75,
+  "ratio": 9.77,
   "need": 4.5,
   "fg": [
    254,
@@ -2028,8 +2104,8 @@
   ],
   "bg": [
    18,
-   17,
-   27
+   16,
+   26
   ]
  },
  {
@@ -2038,7 +2114,7 @@
   "text": "sentiment",
   "size": 13,
   "large": false,
-  "ratio": 9.94,
+  "ratio": 9.95,
   "need": 4.5,
   "fg": [
    254,
@@ -2066,7 +2142,7 @@
   ],
   "bg": [
    15,
-   14,
+   15,
    21
   ]
  },
@@ -2081,12 +2157,12 @@
   "fg": [
    151,
    150,
-   154
+   153
   ],
   "bg": [
-   26,
    25,
-   32
+   25,
+   31
   ]
  },
  {
@@ -2095,12 +2171,12 @@
   "text": "Supabase",
   "size": 11,
   "large": false,
-  "ratio": 5.93,
+  "ratio": 5.94,
   "need": 4.5,
   "fg": [
    150,
    150,
-   153
+   152
   ],
   "bg": [
    25,
@@ -2114,7 +2190,7 @@
   "text": "Read the teardown",
   "size": 12,
   "large": false,
-  "ratio": 10.28,
+  "ratio": 10.3,
   "need": 4.5,
   "fg": [
    196,
@@ -2152,16 +2228,16 @@
   "text": "Platform",
   "size": 10,
   "large": false,
-  "ratio": 11.46,
+  "ratio": 11.47,
   "need": 4.5,
   "fg": [
    117,
-   211,
-   253
+   212,
+   254
   ],
   "bg": [
-   14,
-   14,
+   15,
+   15,
    20
   ]
  },
@@ -2187,10 +2263,29 @@
  {
   "label": "desktop",
   "section": "systems",
+  "text": "Production · internal tooling",
+  "size": 11,
+  "large": false,
+  "ratio": 6.77,
+  "need": 4.5,
+  "fg": [
+   153,
+   153,
+   155
+  ],
+  "bg": [
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "systems",
   "text": "audit effort",
   "size": 13,
   "large": false,
-  "ratio": 10.53,
+  "ratio": 10.52,
   "need": 4.5,
   "fg": [
    120,
@@ -2228,7 +2323,7 @@
   "text": "critical shipped",
   "size": 13,
   "large": false,
-  "ratio": 8.35,
+  "ratio": 8.3,
   "need": 4.5,
   "fg": [
    150,
@@ -2236,9 +2331,9 @@
    187
   ],
   "bg": [
-   14,
-   14,
-   20
+   15,
+   15,
+   21
   ]
  },
  {
@@ -2247,12 +2342,12 @@
   "text": "SonarQube",
   "size": 11,
   "large": false,
-  "ratio": 6,
+  "ratio": 5.99,
   "need": 4.5,
   "fg": [
-   151,
    150,
-   153
+   150,
+   152
   ],
   "bg": [
    25,
@@ -2304,16 +2399,16 @@
   "text": "Labs · personal builds",
   "size": 10,
   "large": false,
-  "ratio": 6.8,
+  "ratio": 6.82,
   "need": 4.5,
   "fg": [
    150,
    150,
-   154
+   153
   ],
   "bg": [
    8,
-   8,
+   7,
    15
   ]
  },
@@ -2323,7 +2418,7 @@
   "text": "AI Backend Roadmap Tracker",
   "size": 14,
   "large": false,
-  "ratio": 14.29,
+  "ratio": 14.33,
   "need": 4.5,
   "fg": [
    217,
@@ -2332,7 +2427,7 @@
   ],
   "bg": [
    7,
-   7,
+   6,
    14
   ]
  },
@@ -2342,7 +2437,7 @@
   "text": "150-day gated learning system",
   "size": 14,
   "large": false,
-  "ratio": 7.3,
+  "ratio": 7.29,
   "need": 4.5,
   "fg": [
    156,
@@ -2380,8 +2475,27 @@
   "text": "Engineering decisions",
   "size": 12,
   "large": false,
-  "ratio": 20.03,
+  "ratio": 8.41,
   "need": 4.5,
+  "fg": [
+   167,
+   167,
+   169
+  ],
+  "bg": [
+   7,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Not what I built. Why I built it that way.",
+  "size": 48,
+  "large": true,
+  "ratio": 20.03,
+  "need": 3,
   "fg": [
    254,
    254,
@@ -2396,38 +2510,19 @@
  {
   "label": "desktop",
   "section": "writing",
-  "text": "Not what I built. Why I built it that way.",
-  "size": 48,
-  "large": true,
-  "ratio": 19.99,
-  "need": 3,
-  "fg": [
-   254,
-   254,
-   254
-  ],
-  "bg": [
-   6,
-   6,
-   13
-  ]
- },
- {
-  "label": "desktop",
-  "section": "writing",
   "text": "Architecture teardowns \\u2014 what the measu",
   "size": 13,
   "large": false,
-  "ratio": 6.2,
+  "ratio": 11.99,
   "need": 4.5,
   "fg": [
-   142,
-   142,
-   146
+   250,
+   191,
+   38
   ],
   "bg": [
    7,
-   6,
+   7,
    13
   ]
  },
@@ -2437,7 +2532,7 @@
   "text": "Three problems worth writing down — what I t",
   "size": 18,
   "large": false,
-  "ratio": 6.2,
+  "ratio": 6.21,
   "need": 4.5,
   "fg": [
    142,
@@ -2445,8 +2540,8 @@
    146
   ],
   "bg": [
-   6,
-   6,
+   7,
+   7,
    13
   ]
  },
@@ -2456,16 +2551,16 @@
   "text": "PostgreSQL · indexing",
   "size": 10,
   "large": false,
-  "ratio": 19.19,
+  "ratio": 13.22,
   "need": 4.5,
   "fg": [
-   254,
-   254,
-   254
+   85,
+   233,
+   252
   ],
   "bg": [
-   13,
-   13,
+   14,
+   14,
    20
   ]
  },
@@ -2475,12 +2570,31 @@
   "text": "BRIN-First: Keeping 60M-Row Audit Trails Ins",
   "size": 20,
   "large": false,
-  "ratio": 19.12,
+  "ratio": 19.18,
   "need": 4.5,
   "fg": [
    254,
    254,
    254
+  ],
+  "bg": [
+   13,
+   13,
+   19
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "We built table partitioning for our heaviest",
+  "size": 15,
+  "large": false,
+  "ratio": 5.38,
+  "need": 4.5,
+  "fg": [
+   135,
+   135,
+   138
   ],
   "bg": [
    14,
@@ -2491,29 +2605,48 @@
  {
   "label": "desktop",
   "section": "writing",
-  "text": "We built table partitioning for our heaviest",
-  "size": 15,
+  "text": "PostgreSQL",
+  "size": 11,
   "large": false,
-  "ratio": 5.62,
+  "ratio": 7.29,
   "need": 4.5,
   "fg": [
-   139,
-   139,
-   142
+   166,
+   166,
+   169
   ],
   "bg": [
-   15,
-   15,
-   21
+   24,
+   24,
+   29
   ]
  },
  {
   "label": "desktop",
   "section": "writing",
-  "text": "PostgreSQL",
+  "text": "Query planning",
   "size": 11,
   "large": false,
-  "ratio": 13.22,
+  "ratio": 7.32,
+  "need": 4.5,
+  "fg": [
+   166,
+   166,
+   169
+  ],
+  "bg": [
+   24,
+   24,
+   29
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Read teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 13.23,
   "need": 4.5,
   "fg": [
    85,
@@ -2532,17 +2665,17 @@
   "text": "Celery · concurrency",
   "size": 10,
   "large": false,
-  "ratio": 19.15,
+  "ratio": 10.31,
   "need": 4.5,
   "fg": [
-   254,
-   254,
+   196,
+   180,
    254
   ],
   "bg": [
    14,
    14,
-   19
+   20
   ]
  },
  {
@@ -2551,7 +2684,7 @@
   "text": "Token-Guarded Invalidation: When Idempotent ",
   "size": 20,
   "large": false,
-  "ratio": 19.06,
+  "ratio": 19.15,
   "need": 4.5,
   "fg": [
    254,
@@ -2570,17 +2703,36 @@
   "text": "Four independent triggers, one shared cache,",
   "size": 15,
   "large": false,
-  "ratio": 5.5,
+  "ratio": 5.28,
   "need": 4.5,
   "fg": [
-   137,
-   137,
-   140
+   134,
+   134,
+   137
   ],
   "bg": [
-   15,
-   15,
-   21
+   14,
+   14,
+   20
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Read teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 10.32,
+  "need": 4.5,
+  "fg": [
+   196,
+   180,
+   254
+  ],
+  "bg": [
+   14,
+   14,
+   20
   ]
  },
  {
@@ -2589,17 +2741,17 @@
   "text": "ETL · Python",
   "size": 10,
   "large": false,
-  "ratio": 18.42,
+  "ratio": 10.76,
   "need": 4.5,
   "fg": [
-   254,
-   254,
+   243,
+   168,
    254
   ],
   "bg": [
-   19,
-   18,
-   26
+   16,
+   15,
+   22
   ]
  },
  {
@@ -2608,7 +2760,7 @@
   "text": "Idempotent Ingestion Without Blowing the Hea",
   "size": 20,
   "large": false,
-  "ratio": 18.36,
+  "ratio": 18.85,
   "need": 4.5,
   "fg": [
    254,
@@ -2616,9 +2768,9 @@
    254
   ],
   "bg": [
-   20,
-   18,
-   27
+   17,
+   15,
+   23
   ]
  },
  {
@@ -2627,17 +2779,55 @@
   "text": "Multi-format financial files, workers with a",
   "size": 15,
   "large": false,
-  "ratio": 5.44,
+  "ratio": 5.25,
   "need": 4.5,
   "fg": [
-   138,
-   137,
-   141
+   135,
+   134,
+   138
   ],
   "bg": [
-   18,
-   16,
-   24
+   17,
+   15,
+   23
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "PostgreSQL",
+  "size": 11,
+  "large": false,
+  "ratio": 7.24,
+  "need": 4.5,
+  "fg": [
+   167,
+   166,
+   169
+  ],
+  "bg": [
+   26,
+   24,
+   31
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Read teardown",
+  "size": 12,
+  "large": false,
+  "ratio": 10.83,
+  "need": 4.5,
+  "fg": [
+   243,
+   168,
+   254
+  ],
+  "bg": [
+   15,
+   14,
+   21
   ]
  },
  {
@@ -2657,6 +2847,25 @@
    7,
    7,
    13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "See the toolkit",
+  "size": 12,
+  "large": false,
+  "ratio": 11.98,
+  "need": 4.5,
+  "fg": [
+   250,
+   191,
+   38
+  ],
+  "bg": [
+   8,
+   7,
+   14
   ]
  },
  {
@@ -2700,14 +2909,14 @@
  {
   "label": "desktop",
   "section": "skills",
-  "text": "Every one of these was earned on the systems",
+  "text": "Hover, focus or tap any tile to see what I a",
   "size": 18,
   "large": false,
-  "ratio": 6.21,
+  "ratio": 6.2,
   "need": 4.5,
   "fg": [
    142,
-   143,
+   142,
    146
   ],
   "bg": [
@@ -2760,7 +2969,7 @@
   "text": "Data & Scale",
   "size": 18,
   "large": false,
-  "ratio": 19.04,
+  "ratio": 19.06,
   "need": 4.5,
   "fg": [
    254,
@@ -2798,7 +3007,7 @@
   "text": "AI Engineering",
   "size": 18,
   "large": false,
-  "ratio": 19.08,
+  "ratio": 19.12,
   "need": 4.5,
   "fg": [
    254,
@@ -2817,7 +3026,7 @@
   "text": "LangGraph",
   "size": 11,
   "large": false,
-  "ratio": 6.87,
+  "ratio": 6.86,
   "need": 4.5,
   "fg": [
    161,
@@ -2840,12 +3049,12 @@
   "need": 4.5,
   "fg": [
    161,
-   161,
+   162,
    164
   ],
   "bg": [
    24,
-   24,
+   25,
    29
   ]
  },
@@ -3045,7 +3254,7 @@
   "text": "R9W0JVDWR9WS",
   "size": 11,
   "large": false,
-  "ratio": 6.16,
+  "ratio": 6.15,
   "need": 4.5,
   "fg": [
    146,
@@ -3064,7 +3273,7 @@
   "text": "certificates",
   "size": 10,
   "large": false,
-  "ratio": 6.47,
+  "ratio": 6.46,
   "need": 4.5,
   "fg": [
    157,
@@ -3216,12 +3425,31 @@
   "text": "Let's build something solid",
   "size": 48,
   "large": true,
-  "ratio": 19.87,
+  "ratio": 19.95,
   "need": 3,
   "fg": [
    254,
    254,
    254
+  ],
+  "bg": [
+   6,
+   7,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "Everything back into one place — and an open",
+  "size": 13,
+  "large": false,
+  "ratio": 11.04,
+  "need": 4.5,
+  "fg": [
+   36,
+   211,
+   237
   ],
   "bg": [
    7,
@@ -3232,8 +3460,8 @@
  {
   "label": "desktop",
   "section": "contact",
-  "text": "Everything back into one place — and an open",
-  "size": 13,
+  "text": "Open to backend, applied-AI and technical-le",
+  "size": 18,
   "large": false,
   "ratio": 6.18,
   "need": 4.5,
@@ -3244,27 +3472,8 @@
   ],
   "bg": [
    7,
-   9,
-   16
-  ]
- },
- {
-  "label": "desktop",
-  "section": "contact",
-  "text": "Open to backend, AI engineering and technica",
-  "size": 18,
-  "large": false,
-  "ratio": 6.19,
-  "need": 4.5,
-  "fg": [
-   142,
-   143,
-   146
-  ],
-  "bg": [
-   7,
-   7,
-   14
+   8,
+   15
   ]
  },
  {
@@ -3283,7 +3492,7 @@
   "bg": [
    14,
    16,
-   22
+   23
   ]
  },
  {
@@ -3292,7 +3501,7 @@
   "text": "+91 79744 65705",
   "size": 15,
   "large": false,
-  "ratio": 13.73,
+  "ratio": 13.69,
   "need": 4.5,
   "fg": [
    218,
@@ -3301,7 +3510,7 @@
   ],
   "bg": [
    14,
-   15,
+   16,
    22
   ]
  },
@@ -3330,7 +3539,7 @@
   "text": "keshav-sharma",
   "size": 15,
   "large": false,
-  "ratio": 13.77,
+  "ratio": 13.76,
   "need": 4.5,
   "fg": [
    218,
@@ -3338,7 +3547,7 @@
    219
   ],
   "bg": [
-   14,
+   13,
    15,
    21
   ]
@@ -3353,22 +3562,22 @@
   "need": 4.5,
   "fg": [
    218,
-   219,
+   218,
    219
   ],
   "bg": [
    14,
    14,
-   21
+   20
   ]
  },
  {
   "label": "desktop",
   "section": "contact",
-  "text": "Send a message",
+  "text": "Compose a message",
   "size": 20,
   "large": false,
-  "ratio": 14.79,
+  "ratio": 15.09,
   "need": 4.5,
   "fg": [
    254,
@@ -3376,37 +3585,37 @@
    254
   ],
   "bg": [
-   14,
-   42,
-   57
+   15,
+   40,
+   54
   ]
  },
  {
   "label": "desktop",
   "section": "contact",
-  "text": "This opens your mail client with the message",
+  "text": "This opens your own mail client with the mes",
   "size": 13,
   "large": false,
-  "ratio": 6.41,
+  "ratio": 6.74,
   "need": 4.5,
   "fg": [
    163,
-   175,
-   180
+   171,
+   176
   ],
   "bg": [
-   14,
-   44,
-   61
+   15,
+   38,
+   51
   ]
  },
  {
   "label": "desktop",
   "section": "contact",
-  "text": "Send message",
+  "text": "Open email draft",
   "size": 14,
   "large": false,
-  "ratio": 7.64,
+  "ratio": 7.7,
   "need": 4.5,
   "fg": [
    7,
@@ -3414,9 +3623,28 @@
    13
   ],
   "bg": [
-   114,
-   159,
+   113,
+   160,
    243
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "Copy email address",
+  "size": 14,
+  "large": false,
+  "ratio": 12.12,
+  "need": 4.5,
+  "fg": [
+   206,
+   206,
+   207
+  ],
+  "bg": [
+   14,
+   15,
+   22
   ]
  },
  {
@@ -3428,14 +3656,14 @@
   "ratio": 6.19,
   "need": 4.5,
   "fg": [
-   92,
-   158,
-   170
+   93,
+   157,
+   168
   ],
   "bg": [
    15,
-   18,
-   24
+   16,
+   22
   ]
  },
  {
@@ -3444,7 +3672,7 @@
   "text": "keshav4118@gmail.com",
   "size": 12,
   "large": false,
-  "ratio": 6.96,
+  "ratio": 6.98,
   "need": 4.5,
   "fg": [
    32,
@@ -3453,17 +3681,17 @@
   ],
   "bg": [
    14,
-   16,
-   22
+   15,
+   21
   ]
  },
  {
   "label": "mobile",
   "section": "home",
-  "text": "Based in Gurgaon · open to relocation & remo",
+  "text": "Gurgaon, India · open to relocation & remote",
   "size": 11,
   "large": false,
-  "ratio": 7.98,
+  "ratio": 7.97,
   "need": 4.5,
   "fg": [
    172,
@@ -3479,10 +3707,10 @@
  {
   "label": "mobile",
   "section": "home",
-  "text": "Python B",
+  "text": "Python Backend",
   "size": 16,
   "large": false,
-  "ratio": 10.89,
+  "ratio": 10.88,
   "need": 4.5,
   "fg": [
    193,
@@ -3501,12 +3729,31 @@
   "text": "I build backend systems that survive scale, ",
   "size": 15,
   "large": false,
-  "ratio": 8.67,
+  "ratio": 8.71,
   "need": 4.5,
   "fg": [
    178,
    181,
    187
+  ],
+  "bg": [
+   12,
+   24,
+   41
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "10M+ transactions a day",
+  "size": 15,
+  "large": false,
+  "ratio": 11.84,
+  "need": 4.5,
+  "fg": [
+   209,
+   211,
+   214
   ],
   "bg": [
    12,
@@ -3517,29 +3764,10 @@
  {
   "label": "mobile",
   "section": "home",
-  "text": "10M+ transactions a day",
-  "size": 15,
-  "large": false,
-  "ratio": 11.75,
-  "need": 4.5,
-  "fg": [
-   209,
-   211,
-   214
-  ],
-  "bg": [
-   14,
-   25,
-   43
-  ]
- },
- {
-  "label": "mobile",
-  "section": "home",
   "text": "Explore the flagship",
   "size": 14,
   "large": false,
-  "ratio": 8.38,
+  "ratio": 8.3,
   "need": 4.5,
   "fg": [
    7,
@@ -3547,8 +3775,8 @@
    13
   ],
   "bg": [
-   102,
-   172,
+   103,
+   171,
    241
   ]
  },
@@ -3558,7 +3786,7 @@
   "text": "Talk to me",
   "size": 14,
   "large": false,
-  "ratio": 12.49,
+  "ratio": 12.55,
   "need": 4.5,
   "fg": [
    218,
@@ -3566,7 +3794,7 @@
    223
   ],
   "bg": [
-   9,
+   8,
    29,
    47
   ]
@@ -3577,17 +3805,17 @@
   "text": "transactions / day",
   "size": 11,
   "large": false,
-  "ratio": 6.79,
+  "ratio": 6.77,
   "need": 4.5,
   "fg": [
    150,
-   152,
+   151,
    154
   ],
   "bg": [
    8,
-   12,
-   18
+   11,
+   17
   ]
  },
  {
@@ -3596,12 +3824,107 @@
   "text": "ETL throughput",
   "size": 11,
   "large": false,
-  "ratio": 6.78,
+  "ratio": 6.8,
+  "need": 4.5,
+  "fg": [
+   151,
+   152,
+   154
+  ],
+  "bg": [
+   7,
+   11,
+   16
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "memory use",
+  "size": 11,
+  "large": false,
+  "ratio": 6.81,
   "need": 4.5,
   "fg": [
    151,
    152,
    155
+  ],
+  "bg": [
+   7,
+   12,
+   17
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "engineers led",
+  "size": 11,
+  "large": false,
+  "ratio": 6.81,
+  "need": 4.5,
+  "fg": [
+   151,
+   152,
+   155
+  ],
+  "bg": [
+   7,
+   12,
+   18
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "Recruiter summary",
+  "size": 13,
+  "large": false,
+  "ratio": 8.65,
+  "need": 4.5,
+  "fg": [
+   7,
+   7,
+   13
+  ],
+  "bg": [
+   96,
+   177,
+   241
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "60 seconds",
+  "size": 13,
+  "large": false,
+  "ratio": 5.35,
+  "need": 4.5,
+  "fg": [
+   25,
+   26,
+   47
+  ],
+  "bg": [
+   128,
+   133,
+   244
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "home",
+  "text": "Engineering depth",
+  "size": 13,
+  "large": false,
+  "ratio": 9.1,
+  "need": 4.5,
+  "fg": [
+   175,
+   177,
+   179
   ],
   "bg": [
    8,
@@ -3612,134 +3935,20 @@
  {
   "label": "mobile",
   "section": "home",
-  "text": "memory use",
-  "size": 11,
-  "large": false,
-  "ratio": 6.82,
-  "need": 4.5,
-  "fg": [
-   151,
-   153,
-   155
-  ],
-  "bg": [
-   7,
-   12,
-   18
-  ]
- },
- {
-  "label": "mobile",
-  "section": "home",
-  "text": "engineers led",
-  "size": 11,
-  "large": false,
-  "ratio": 6.82,
-  "need": 4.5,
-  "fg": [
-   151,
-   153,
-   155
-  ],
-  "bg": [
-   7,
-   12,
-   18
-  ]
- },
- {
-  "label": "mobile",
-  "section": "home",
-  "text": "Choose your depth",
-  "size": 10,
-  "large": false,
-  "ratio": 5.46,
-  "need": 4.5,
-  "fg": [
-   134,
-   140,
-   144
-  ],
-  "bg": [
-   9,
-   20,
-   27
-  ]
- },
- {
-  "label": "mobile",
-  "section": "home",
-  "text": "Recruiter",
+  "text": "architecture & trade-offs",
   "size": 13,
   "large": false,
-  "ratio": 8.73,
+  "ratio": 7.12,
   "need": 4.5,
   "fg": [
-   10,
+   154,
+   156,
+   158
+  ],
+  "bg": [
+   7,
    11,
-   19
-  ],
-  "bg": [
-   92,
-   181,
-   240
-  ]
- },
- {
-  "label": "mobile",
-  "section": "home",
-  "text": "60 seconds",
-  "size": 13,
-  "large": false,
-  "ratio": 5.77,
-  "need": 4.5,
-  "fg": [
-   24,
-   27,
-   47
-  ],
-  "bg": [
-   123,
-   144,
-   243
-  ]
- },
- {
-  "label": "mobile",
-  "section": "home",
-  "text": "Engineer",
-  "size": 13,
-  "large": false,
-  "ratio": 8.96,
-  "need": 4.5,
-  "fg": [
-   181,
-   181,
-   183
-  ],
-  "bg": [
-   17,
-   21,
-   26
-  ]
- },
- {
-  "label": "mobile",
-  "section": "home",
-  "text": "deep dive",
-  "size": 13,
-  "large": false,
-  "ratio": 6.95,
-  "need": 4.5,
-  "fg": [
-   159,
-   159,
-   160
-  ],
-  "bg": [
-   17,
-   20,
-   25
+   17
   ]
  },
  {
@@ -3824,17 +4033,17 @@
   "text": "reconciled, and auditable",
   "size": 12,
   "large": false,
-  "ratio": 6.2,
+  "ratio": 6.19,
   "need": 4.5,
   "fg": [
    144,
    145,
-   149
+   148
   ],
   "bg": [
    10,
    12,
-   20
+   19
   ]
  },
  {
@@ -3866,13 +4075,13 @@
   "need": 4.5,
   "fg": [
    145,
-   146,
+   145,
    149
   ],
   "bg": [
    10,
    13,
-   22
+   21
   ]
  },
  {
@@ -3919,7 +4128,7 @@
   "text": "engineers led",
   "size": 13,
   "large": false,
-  "ratio": 14.04,
+  "ratio": 14.02,
   "need": 4.5,
   "fg": [
    217,
@@ -3928,7 +4137,7 @@
   ],
   "bg": [
    9,
-   10,
+   11,
    17
   ]
  },
@@ -4062,7 +4271,7 @@
   "bg": [
    6,
    6,
-   13
+   12
   ]
  },
  {
@@ -4109,7 +4318,7 @@
   "text": "Team Lead",
   "size": 24,
   "large": true,
-  "ratio": 19.85,
+  "ratio": 19.88,
   "need": 3,
   "fg": [
    254,
@@ -4128,17 +4337,17 @@
   "text": "BancApp Automation Pvt Ltd",
   "size": 14,
   "large": false,
-  "ratio": 10.76,
+  "ratio": 10.7,
   "need": 4.5,
   "fg": [
    193,
    193,
-   196
+   197
   ],
   "bg": [
-   11,
-   12,
-   25
+   13,
+   14,
+   28
   ]
  },
  {
@@ -4147,17 +4356,17 @@
   "text": "Gurgaon, India",
   "size": 14,
   "large": false,
-  "ratio": 10.13,
+  "ratio": 10.07,
   "need": 4.5,
   "fg": [
+   191,
    190,
-   190,
-   195
+   196
   ],
   "bg": [
-   16,
-   16,
-   35
+   18,
+   17,
+   36
   ]
  },
  {
@@ -4166,17 +4375,17 @@
   "text": "Jan 2023 — Present",
   "size": 13,
   "large": false,
-  "ratio": 5.19,
+  "ratio": 5.2,
   "need": 4.5,
   "fg": [
    135,
-   135,
-   148
+   134,
+   146
   ],
   "bg": [
+   16,
    17,
-   18,
-   41
+   38
   ]
  },
  {
@@ -4242,16 +4451,16 @@
   "text": "The flagship",
   "size": 12,
   "large": false,
-  "ratio": 18.8,
+  "ratio": 8.17,
   "need": 4.5,
   "fg": [
-   254,
-   254,
-   254
+   167,
+   170,
+   173
   ],
   "bg": [
    8,
-   18,
+   17,
    25
   ]
  },
@@ -4261,11 +4470,30 @@
   "text": "ReconSyde",
   "size": 36,
   "large": true,
-  "ratio": 13.31,
+  "ratio": 18.76,
   "need": 3,
   "fg": [
-   124,
-   234,
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   8,
+   18,
+   24
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "Ten million transactions a day, every one of",
+  "size": 13,
+  "large": false,
+  "ratio": 12.75,
+  "need": 4.5,
+  "fg": [
+   104,
+   231,
    248
   ],
   "bg": [
@@ -4277,20 +4505,58 @@
  {
   "label": "mobile",
   "section": "flagship",
+  "text": "Production · enterprise · private client cod",
+  "size": 11,
+  "large": false,
+  "ratio": 8.75,
+  "need": 4.5,
+  "fg": [
+   184,
+   186,
+   189
+  ],
+  "bg": [
+   19,
+   29,
+   35
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
   "text": "transactions every day.",
   "size": 20,
   "large": false,
-  "ratio": 7.42,
+  "ratio": 13.08,
+  "need": 4.5,
+  "fg": [
+   217,
+   219,
+   220
+  ],
+  "bg": [
+   11,
+   23,
+   32
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "And every one of them had to stay traceable.",
+  "size": 15,
+  "large": false,
+  "ratio": 7.33,
   "need": 4.5,
   "fg": [
    160,
    164,
-   167
+   168
   ],
   "bg": [
    10,
-   20,
-   27
+   22,
+   29
   ]
  },
  {
@@ -4299,17 +4565,17 @@
   "text": "The problem",
   "size": 11,
   "large": false,
-  "ratio": 8.8,
+  "ratio": 6.19,
   "need": 4.5,
   "fg": [
-   174,
-   177,
-   179
+   143,
+   147,
+   149
   ],
   "bg": [
-   9,
-   17,
-   24
+   8,
+   15,
+   22
   ]
  },
  {
@@ -4318,11 +4584,11 @@
   "text": "Multi-format files from dozens of institutio",
   "size": 15,
   "large": false,
-  "ratio": 8.95,
+  "ratio": 8.94,
   "need": 4.5,
   "fg": [
    174,
-   177,
+   176,
    179
   ],
   "bg": [
@@ -4347,7 +4613,7 @@
   "bg": [
    8,
    13,
-   20
+   19
   ]
  },
  {
@@ -4366,21 +4632,40 @@
   "bg": [
    8,
    12,
-   19
+   18
   ]
  },
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "What changed",
+  "text": "Every decision provable to an auditor months",
+  "size": 15,
+  "large": false,
+  "ratio": 9.04,
+  "need": 4.5,
+  "fg": [
+   174,
+   175,
+   177
+  ],
+  "bg": [
+   7,
+   10,
+   17
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "flagship",
+  "text": "What I owned",
   "size": 11,
   "large": false,
-  "ratio": 15.73,
+  "ratio": 6.2,
   "need": 4.5,
   "fg": [
-   229,
-   228,
-   230
+   143,
+   144,
+   146
   ],
   "bg": [
    7,
@@ -4391,96 +4676,77 @@
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "Chunking",
-  "size": 14,
+  "text": "Solution design",
+  "size": 13,
   "large": false,
-  "ratio": 6.87,
+  "ratio": 9.25,
   "need": 4.5,
   "fg": [
-   151,
-   152,
-   154
+   183,
+   182,
+   185
   ],
   "bg": [
-   7,
-   9,
-   15
+   17,
+   18,
+   24
   ]
  },
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "peak memory becomes a function of chunk size",
-  "size": 14,
+  "text": "ETL optimisation",
+  "size": 13,
   "large": false,
-  "ratio": 15.8,
+  "ratio": 9.26,
   "need": 4.5,
   "fg": [
-   229,
-   228,
-   230
+   183,
+   182,
+   185
   ],
   "bg": [
-   7,
-   8,
-   14
+   17,
+   18,
+   24
   ]
  },
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "Idempotency",
-  "size": 14,
+  "text": "Celery orchestration",
+  "size": 13,
   "large": false,
-  "ratio": 6.83,
+  "ratio": 9.26,
   "need": 4.5,
   "fg": [
-   151,
-   151,
-   153
+   183,
+   182,
+   185
   ],
   "bg": [
-   7,
-   8,
-   14
+   17,
+   18,
+   24
   ]
  },
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "a deterministic business key, so replay conv",
-  "size": 14,
+  "text": "Release reliability",
+  "size": 13,
   "large": false,
-  "ratio": 15.89,
+  "ratio": 9.26,
   "need": 4.5,
   "fg": [
-   229,
-   228,
-   230
+   183,
+   182,
+   185
   ],
   "bg": [
-   7,
-   7,
-   13
-  ]
- },
- {
-  "label": "mobile",
-  "section": "flagship",
-  "text": "Schema validation",
-  "size": 14,
-  "large": false,
-  "ratio": 6.87,
-  "need": 4.5,
-  "fg": [
-   151,
-   151,
-   153
-  ],
-  "bg": [
-   7,
-   7,
-   13
+   17,
+   18,
+   24
   ]
  },
  {
@@ -4505,7 +4771,7 @@
  {
   "label": "mobile",
   "section": "expansion",
-  "text": "Systems that test, systems that build",
+  "text": "Systems that test systems — then systems tha",
   "size": 36,
   "large": true,
   "ratio": 20.01,
@@ -4524,7 +4790,7 @@
  {
   "label": "mobile",
   "section": "expansion",
-  "text": "Systems that test systems. Then systems that",
+  "text": "After scaling backend systems, I applied the",
   "size": 13,
   "large": false,
   "ratio": 8.17,
@@ -4543,7 +4809,7 @@
  {
   "label": "mobile",
   "section": "expansion",
-  "text": "Backend at scale was the foundation. These t",
+  "text": "First QA automation, then agentic developmen",
   "size": 16,
   "large": false,
   "ratio": 6.21,
@@ -4562,10 +4828,10 @@
  {
   "label": "mobile",
   "section": "expansion",
-  "text": "Then I started building systems that test sy",
+  "text": "Test intent written by an analyst, executed ",
   "size": 18,
   "large": false,
-  "ratio": 13.7,
+  "ratio": 13.75,
   "need": 4.5,
   "fg": [
    219,
@@ -4573,9 +4839,9 @@
    219
   ],
   "bg": [
-   17,
+   16,
    15,
-   23
+   22
   ]
  },
  {
@@ -4584,7 +4850,7 @@
   "text": "QA Automation Platform",
   "size": 24,
   "large": true,
-  "ratio": 18.79,
+  "ratio": 18.85,
   "need": 3,
   "fg": [
    254,
@@ -4603,7 +4869,7 @@
   "text": "Platform",
   "size": 11,
   "large": false,
-  "ratio": 10.15,
+  "ratio": 10.18,
   "need": 4.5,
   "fg": [
    196,
@@ -4611,8 +4877,8 @@
    254
   ],
   "bg": [
-   19,
-   16,
+   18,
+   15,
    25
   ]
  },
@@ -4632,7 +4898,26 @@
   "bg": [
    20,
    16,
-   26
+   25
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "expansion",
+  "text": "Internal platform · in use",
+  "size": 11,
+  "large": false,
+  "ratio": 8.84,
+  "need": 4.5,
+  "fg": [
+   187,
+   186,
+   189
+  ],
+  "bg": [
+   30,
+   26,
+   35
   ]
  },
  {
@@ -4736,7 +5021,7 @@
   "text": "Payroll-first HRMS for regulated fintech",
   "size": 13,
   "large": false,
-  "ratio": 6.81,
+  "ratio": 6.82,
   "need": 4.5,
   "fg": [
    154,
@@ -4752,33 +5037,33 @@
  {
   "label": "mobile",
   "section": "systems",
-  "text": "passing tests",
-  "size": 13,
+  "text": "Product build · private repository",
+  "size": 11,
   "large": false,
-  "ratio": 9.36,
+  "ratio": 6.75,
   "need": 4.5,
   "fg": [
-   133,
-   193,
-   172
+   153,
+   153,
+   156
   ],
   "bg": [
-   14,
-   14,
-   20
+   15,
+   15,
+   21
   ]
  },
  {
   "label": "mobile",
   "section": "systems",
-  "text": "tenant scoped",
+  "text": "passing tests",
   "size": 13,
   "large": false,
-  "ratio": 8.88,
+  "ratio": 8.86,
   "need": 4.5,
   "fg": [
    139,
-   186,
+   187,
    171
   ],
   "bg": [
@@ -4790,10 +5075,29 @@
  {
   "label": "mobile",
   "section": "systems",
+  "text": "tenant scoped",
+  "size": 13,
+  "large": false,
+  "ratio": 9.4,
+  "need": 4.5,
+  "fg": [
+   127,
+   201,
+   174
+  ],
+  "bg": [
+   22,
+   19,
+   32
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
   "text": "statutory traces",
   "size": 13,
   "large": false,
-  "ratio": 8.35,
+  "ratio": 8.3,
   "need": 4.5,
   "fg": [
    148,
@@ -4801,9 +5105,9 @@
    168
   ],
   "bg": [
-   14,
-   14,
-   20
+   15,
+   15,
+   21
   ]
  },
  {
@@ -4816,7 +5120,7 @@
   "need": 4.5,
   "fg": [
    155,
-   153,
+   154,
    160
   ],
   "bg": [
@@ -4831,7 +5135,7 @@
   "text": "Read the teardown",
   "size": 12,
   "large": false,
-  "ratio": 10.33,
+  "ratio": 10.36,
   "need": 4.5,
   "fg": [
    196,
@@ -4847,34 +5151,15 @@
  {
   "label": "mobile",
   "section": "systems",
-  "text": "GitHub ↗",
-  "size": 12,
-  "large": false,
-  "ratio": 6.54,
-  "need": 4.5,
-  "fg": [
-   159,
-   156,
-   163
-  ],
-  "bg": [
-   26,
-   21,
-   38
-  ]
- },
- {
-  "label": "mobile",
-  "section": "systems",
   "text": "Evidence-led business intelligence",
   "size": 13,
   "large": false,
-  "ratio": 6.77,
+  "ratio": 6.78,
   "need": 4.5,
   "fg": [
    155,
    154,
-   158
+   157
   ],
   "bg": [
    16,
@@ -4885,34 +5170,15 @@
  {
   "label": "mobile",
   "section": "systems",
-  "text": "observations",
-  "size": 13,
+  "text": "Product build · private repository",
+  "size": 11,
   "large": false,
-  "ratio": 11.33,
+  "ratio": 6.76,
   "need": 4.5,
   "fg": [
-   231,
-   198,
-   79
-  ],
-  "bg": [
-   17,
-   16,
-   24
-  ]
- },
- {
-  "label": "mobile",
-  "section": "systems",
-  "text": "deduplicated",
-  "size": 13,
-  "large": false,
-  "ratio": 10.62,
-  "need": 4.5,
-  "fg": [
-   221,
-   192,
-   92
+   154,
+   154,
+   157
   ],
   "bg": [
    17,
@@ -4923,15 +5189,53 @@
  {
   "label": "mobile",
   "section": "systems",
+  "text": "observations",
+  "size": 13,
+  "large": false,
+  "ratio": 11.3,
+  "need": 4.5,
+  "fg": [
+   231,
+   198,
+   80
+  ],
+  "bg": [
+   17,
+   16,
+   25
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
+  "text": "deduplicated",
+  "size": 13,
+  "large": false,
+  "ratio": 10.61,
+  "need": 4.5,
+  "fg": [
+   220,
+   192,
+   93
+  ],
+  "bg": [
+   17,
+   16,
+   24
+  ]
+ },
+ {
+  "label": "mobile",
+  "section": "systems",
   "text": "exact radius",
   "size": 13,
   "large": false,
-  "ratio": 12.24,
+  "ratio": 12.04,
   "need": 4.5,
   "fg": [
-   244,
-   205,
-   62
+   242,
+   203,
+   65
   ],
   "bg": [
    17,
@@ -4945,16 +5249,16 @@
   "text": "SQLAlchemy",
   "size": 11,
   "large": false,
-  "ratio": 5.95,
+  "ratio": 5.92,
   "need": 4.5,
   "fg": [
+   153,
    152,
-   152,
-   155
+   156
   ],
   "bg": [
    28,
-   26,
+   27,
    35
   ]
  },
@@ -5040,7 +5344,7 @@
   "text": "Architecture teardowns \\u2014 what the measu",
   "size": 13,
   "large": false,
-  "ratio": 11.98,
+  "ratio": 11.99,
   "need": 4.5,
   "fg": [
    250,
@@ -5078,7 +5382,7 @@
   "text": "PostgreSQL · indexing",
   "size": 10,
   "large": false,
-  "ratio": 12.21,
+  "ratio": 12.22,
   "need": 4.5,
   "fg": [
    84,
@@ -5097,7 +5401,7 @@
   "text": "BRIN-First: Keeping 60M-Row Audit Trails Ins",
   "size": 20,
   "large": false,
-  "ratio": 18.7,
+  "ratio": 18.71,
   "need": 4.5,
   "fg": [
    254,
@@ -5106,7 +5410,7 @@
   ],
   "bg": [
    19,
-   16,
+   15,
    25
   ]
  },
@@ -5143,7 +5447,7 @@
    170
   ],
   "bg": [
-   29,
+   30,
    26,
    35
   ]
@@ -5227,7 +5531,7 @@
  {
   "label": "mobile",
   "section": "skills",
-  "text": "Every one of these was earned on the systems",
+  "text": "Hover, focus or tap any tile to see what I a",
   "size": 16,
   "large": false,
   "ratio": 6.21,
@@ -5249,7 +5553,7 @@
   "text": "Backend Engineering",
   "size": 18,
   "large": false,
-  "ratio": 19.07,
+  "ratio": 19.03,
   "need": 4.5,
   "fg": [
    254,
@@ -5268,7 +5572,7 @@
   "text": "SQLAlchemy",
   "size": 11,
   "large": false,
-  "ratio": 6.88,
+  "ratio": 6.87,
   "need": 4.5,
   "fg": [
    161,
@@ -5287,7 +5591,7 @@
   "text": "Data & Scale",
   "size": 18,
   "large": false,
-  "ratio": 19.14,
+  "ratio": 19.15,
   "need": 4.5,
   "fg": [
    254,
@@ -5306,7 +5610,7 @@
   "text": "PostgreSQL",
   "size": 11,
   "large": false,
-  "ratio": 6.87,
+  "ratio": 6.88,
   "need": 4.5,
   "fg": [
    161,
@@ -5353,7 +5657,7 @@
   ],
   "bg": [
    6,
-   6,
+   7,
    13
   ]
  },
@@ -5401,7 +5705,7 @@
   "text": "Professional Certificate",
   "size": 10,
   "large": false,
-  "ratio": 9.38,
+  "ratio": 9.37,
   "need": 4.5,
   "fg": [
    36,
@@ -5439,7 +5743,7 @@
   "text": "IBM RAG and Agentic AI",
   "size": 30,
   "large": true,
-  "ratio": 18.36,
+  "ratio": 18.34,
   "need": 3,
   "fg": [
    254,
@@ -5572,7 +5876,7 @@
   "text": "Let's build something solid",
   "size": 36,
   "large": true,
-  "ratio": 19.91,
+  "ratio": 19.92,
   "need": 3,
   "fg": [
    254,
@@ -5582,7 +5886,7 @@
   "bg": [
    6,
    7,
-   14
+   13
   ]
  },
  {
@@ -5591,36 +5895,36 @@
   "text": "Everything back into one place — and an open",
   "size": 13,
   "large": false,
-  "ratio": 9.93,
+  "ratio": 9.65,
   "need": 4.5,
   "fg": [
-   35,
-   204,
-   229
+   36,
+   209,
+   234
   ],
   "bg": [
-   9,
-   14,
-   22
+   8,
+   25,
+   37
   ]
  },
  {
   "label": "mobile",
   "section": "contact",
-  "text": "Open to backend, AI engineering and technica",
+  "text": "Open to backend, applied-AI and technical-le",
   "size": 16,
   "large": false,
-  "ratio": 5.45,
+  "ratio": 5.48,
   "need": 4.5,
   "fg": [
    142,
    158,
-   167
+   166
   ],
   "bg": [
    7,
    41,
-   61
+   60
   ]
  },
  {
@@ -5629,7 +5933,7 @@
   "text": "keshav4118@gmail.com",
   "size": 15,
   "large": false,
-  "ratio": 9.65,
+  "ratio": 9.76,
   "need": 4.5,
   "fg": [
    218,
@@ -5638,8 +5942,8 @@
   ],
   "bg": [
    14,
-   53,
-   73
+   52,
+   72
   ]
  },
  {
@@ -5648,7 +5952,7 @@
   "text": "+91 79744 65705",
   "size": 15,
   "large": false,
-  "ratio": 9.46,
+  "ratio": 9.4,
   "need": 4.5,
   "fg": [
    218,
@@ -5656,9 +5960,9 @@
    227
   ],
   "bg": [
-   15,
+   16,
    55,
-   74
+   75
   ]
  },
  {
@@ -5667,17 +5971,17 @@
   "text": "LinkedIn",
   "size": 10,
   "large": false,
-  "ratio": 5.37,
+  "ratio": 5.33,
   "need": 4.5,
   "fg": [
    154,
    170,
-   178
+   179
   ],
   "bg": [
    15,
-   53,
-   73
+   54,
+   74
   ]
  },
  {
@@ -5686,17 +5990,17 @@
   "text": "keshav-sharma",
   "size": 15,
   "large": false,
-  "ratio": 12.12,
+  "ratio": 9.52,
   "need": 4.5,
   "fg": [
-   217,
-   219,
-   221
+   218,
+   223,
+   227
   ],
   "bg": [
-   16,
-   31,
-   41
+   15,
+   54,
+   74
   ]
  },
  {
@@ -5705,12 +6009,12 @@
   "text": "keshav4118",
   "size": 15,
   "large": false,
-  "ratio": 13.2,
+  "ratio": 13.23,
   "need": 4.5,
   "fg": [
-   218,
    219,
-   219
+   220,
+   220
   ],
   "bg": [
    15,

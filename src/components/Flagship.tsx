@@ -45,6 +45,14 @@ export default function Flagship() {
           beat="Ten million transactions a day, every one of them traceable."
         />
 
+        {project.status && (
+          <Reveal delay={0.05}>
+            <p className="mt-5 inline-flex rounded-full border border-white/12 bg-white/4 px-3 py-1 font-mono text-[11px] text-white/70">
+              {project.status}
+            </p>
+          </Reveal>
+        )}
+
         {/* the moment — the number gets a whole line to itself */}
         <Reveal delay={0.1}>
           <div className="mt-14 border-l-2 pl-6 sm:pl-8" style={{ borderColor: "rgb(var(--chapter-rgb) / 0.4)" }}>
@@ -84,6 +92,24 @@ export default function Flagship() {
                 ))}
               </ul>
             </Reveal>
+
+            {project.ownership && (
+              <Reveal delay={0.06}>
+                <h3 className="mt-10 font-mono text-[11px] uppercase tracking-[0.2em] text-white/55">
+                  What I owned
+                </h3>
+                <ul className="mt-4 flex flex-wrap gap-1.5">
+                  {project.ownership.map((o) => (
+                    <li
+                      key={o}
+                      className="rounded-md border border-white/10 bg-white/4 px-2.5 py-1 text-[12.5px] text-white/70"
+                    >
+                      {o}
+                    </li>
+                  ))}
+                </ul>
+              </Reveal>
+            )}
 
             <Reveal delay={0.1}>
               <h3 className="mt-10 font-mono text-[11px] uppercase tracking-[0.2em] text-white/55">

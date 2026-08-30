@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { motion } from "framer-motion";
 import { certifications, alsoCompleted, education, profile } from "@/data/site";
 import { useDepth } from "./depth/DepthContext";
 import SectionHeading from "./ui/SectionHeading";
@@ -146,15 +146,17 @@ export default function Certifications() {
           </button>
         </Reveal>
 
-        <AnimatePresence initial={false}>
-          {open && (
-            <motion.div
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: "auto", opacity: 1 }}
-              exit={{ height: 0, opacity: 0 }}
-              transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-              className="overflow-hidden"
-            >
+        {/* Always mounted, height-animated rather than conditionally rendered:
+            an unmounted accordion means eight verifiable credential links that
+            no crawler and no link checker can see. `inert` keeps keyboard focus
+            out while it is closed. */}
+        <motion.div
+          initial={false}
+          animate={{ height: open ? "auto" : 0, opacity: open ? 1 : 0 }}
+          transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+          className="overflow-hidden"
+          inert={!open}
+        >
         <div className="mt-4 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
           {rest.map((c, i) => (
             <Reveal key={c.credentialId} delay={i * 0.04}>
@@ -197,9 +199,7 @@ export default function Certifications() {
           ))}
         </div>
 
-            </motion.div>
-          )}
-        </AnimatePresence>
+        </motion.div>
 
         <Reveal delay={0.2}>
           <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13px] text-white/58">

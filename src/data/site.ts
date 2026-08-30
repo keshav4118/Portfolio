@@ -8,8 +8,10 @@ export const profile = {
   identity: "Python Backend Engineer · Applied AI · Technical Lead",
   /** cycled by the hero typewriter — the three parts of `identity` */
   roles: ["Python Backend Engineer", "Applied AI", "Technical Lead"],
+  /** one truth, used in the hero, the contact block, the footer and the OG card */
   location: "Gurgaon, India",
-  openTo: "Based in Gurgaon · open to relocation & remote",
+  openTo: "Open to relocation & remote",
+  availability: "Gurgaon, India · open to relocation & remote",
   email: "keshav4118@gmail.com",
   phone: "+91 79744 65705",
   phoneHref: "+917974465705",
@@ -237,6 +239,10 @@ export type Project = {
   category: "Enterprise" | "AI" | "Platform" | "Product";
   accent: string;
   featured?: boolean;
+  /** Production / Internal / Prototype — precise claims read as more senior */
+  status?: string;
+  /** what was mine, so individual contribution is impossible to misread */
+  ownership?: string[];
   /** the beat this project plays in the three-step arc */
   arc?: string;
   /** architecture diagram rendered inline inside the card */
@@ -256,6 +262,8 @@ export const projects: Project[] = [
   {
     tier: "flagship",
     name: "ReconSyde",
+    status: "Production · enterprise · private client code",
+    ownership: ["Solution design", "ETL optimisation", "Celery orchestration", "Audit-scale database strategy", "Release reliability"],
     tagline: "Financial Reconciliation & ETL Platform",
     description:
       "Adapter-driven ingestion for multi-format files (Excel, CSV, PDF) with dtype enforcement, normalization and error handling, feeding secure loaders with staging tables, idempotent upserts, deduplication and balance validation. Celery/Redis orchestration keeps 10M+ transactions a day auditable and failure-aware.",
@@ -303,6 +311,8 @@ export const projects: Project[] = [
   {
     tier: "expansion",
     name: "QA Automation Platform",
+    status: "Internal platform · in use",
+    ownership: ["Platform architecture", "Excel → JSON test compiler", "Plugin execution engine", "Evidence and release gating"],
     tagline: "Configuration-driven black-box QA",
     description:
       "Clients onboard any web or API product with just URLs, roles and an Excel template of test cases — no source code. The platform compiles that template into a normalized JSON test model and runs it through a plugin-based engine (Playwright for UI, httpx for API, k6/Locust for performance, ZAP/sqlmap for security), producing evidence-rich reports and a release-readiness verdict.",
@@ -316,7 +326,7 @@ export const projects: Project[] = [
     accent: "violet",
     featured: true,
     /** the beat this project plays in the arc */
-    arc: "Then I started building systems that test systems.",
+    arc: "Test intent written by an analyst, executed without ever reading the source.",
     diagram: "qa-platform",
     demo: "qa-terminal",
     caseStudy: {
@@ -352,6 +362,8 @@ export const projects: Project[] = [
   {
     tier: "expansion",
     name: "Autonomous Dev Pipeline",
+    status: "Prototype · applied AI",
+    ownership: ["Graph design", "Agent contracts", "File-ownership protection", "Self-healing fix loop"],
     tagline: "Multi-agent software factory",
     description:
       "Turns a natural-language product description into a generated Django + React application. Eight specialized agents — planner, task splitter, backend, frontend, scaffold, testing, fixing and documentation — are orchestrated through LangGraph with confidence routing, plan validation, cross-agent file-ownership protection, self-healing fix loops, ChromaDB project memory and Git checkpoints.",
@@ -364,7 +376,7 @@ export const projects: Project[] = [
     category: "AI",
     accent: "fuchsia",
     featured: true,
-    arc: "Then I started building systems that build systems.",
+    arc: "Automating the workflow was not enough — this automates parts of the engineering.",
     diagram: "agents",
     caseStudy: {
       context:
@@ -399,6 +411,7 @@ export const projects: Project[] = [
   {
     tier: "more",
     name: "AuditReady HRMS",
+    status: "Product build · private repository",
     tagline: "Payroll-first HRMS for regulated fintech",
     description:
       "Tenant-scoped modular monolith implementing payroll state machines, maker-checker approvals, PF/ESI/PT/TDS traces, RBAC, immutable audit logs, document workflows and SLA automation — built so every payroll figure can be traced back to the rule that produced it.",
@@ -411,7 +424,6 @@ export const projects: Project[] = [
     category: "Product",
     accent: "emerald",
     diagram: "hrms",
-    links: { github: "https://github.com/keshav4118/HRMS_System" },
     caseStudy: {
       context:
         "Payroll for regulated fintech teams, where an auditor can ask why a specific deduction on a specific payslip has the value it does — and expects a traceable answer.",
@@ -445,6 +457,7 @@ export const projects: Project[] = [
   {
     tier: "more",
     name: "LeadOS",
+    status: "Product build · private repository",
     tagline: "Evidence-led business intelligence",
     description:
       "Discovers local businesses across overlapping geographic cells, applies an exact Haversine radius check, audits each listed homepage and produces an evidence-led opportunity report. Resumable collection, multi-key deduplication, scoring, verification and audit workflows keep every claim traceable to an observation.",
@@ -491,6 +504,7 @@ export const projects: Project[] = [
   {
     tier: "more",
     name: "TradeSage AI",
+    status: "Prototype · paper trading",
     tagline: "AI-assisted paper-trading workflow",
     description:
       "End-to-end trade lifecycle combining EMA/RSI technical signals with FinBERT news sentiment, candidate ranking, adaptive rules, SL/TP automation, risk limits, journaling and Telegram controls — every recommendation passing a quality gate before it reaches the trader.",
@@ -536,6 +550,7 @@ export const projects: Project[] = [
   {
     tier: "more",
     name: "DevSecOps Pipeline",
+    status: "Production · internal tooling",
     tagline: "Single gated CI/CD security lane",
     description:
       "Consolidated dependency extraction, static analysis, container scanning and compliance reporting into one Jenkins pipeline with fail-on-critical release gates, Azure ACR publishing and post-deployment verification.",
@@ -577,6 +592,7 @@ export const projects: Project[] = [
   {
     tier: "lab",
     name: "AI Backend Roadmap Tracker",
+    status: "Personal build",
     tagline: "150-day gated learning system",
     description:
       "A self-built preparation platform with a day-unlock roadmap, 366 answered interview questions across 28 sections, a JD analyzer, and a LeetCode-style Code Lab running Python in WASM via Pyodide with visible and hidden test cases across 99 problems.",

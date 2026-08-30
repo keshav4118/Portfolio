@@ -51,9 +51,33 @@ function ExpansionCard({
         </div>
         <p className="mt-1.5 text-sm text-white/58">{project.tagline}</p>
 
+        {project.status && (
+          <p className="mt-3 inline-flex rounded-full border border-white/12 bg-white/4 px-3 py-1 font-mono text-[11px] text-white/70">
+            {project.status}
+          </p>
+        )}
+
         <p className="mt-5 max-w-3xl text-[15px] leading-relaxed text-white/62">
           {project.description}
         </p>
+
+        {project.ownership && (
+          <div className="mt-5">
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">
+              What I owned
+            </p>
+            <ul className="mt-2 flex flex-wrap gap-1.5">
+              {project.ownership.map((o) => (
+                <li
+                  key={o}
+                  className="rounded-md border border-white/10 bg-white/4 px-2 py-0.5 text-[12px] text-white/70"
+                >
+                  {o}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         <div className="mt-7 grid grid-cols-3 gap-px overflow-hidden rounded-xl border border-white/8 bg-white/6">
           {project.metrics.map((m) => (
@@ -148,9 +172,9 @@ export default function Expansion() {
         <SectionHeading
           index="04"
           eyebrow="The expansion"
-          title="Systems that test, systems that build"
-          beat="Systems that test systems. Then systems that build systems."
-          description="Backend at scale was the foundation. These two are what I pointed it at next — first the software delivery process, then parts of the engineering itself."
+          title="Systems that test systems — then systems that help build them"
+          beat="After scaling backend systems, I applied the same discipline to software delivery."
+          description="First QA automation, then agentic development workflows. Same instinct as the reconciliation work: make it measurable, make it auditable, prove it with tests."
         />
 
         <div className="mt-14 space-y-6">

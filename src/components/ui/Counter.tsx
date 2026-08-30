@@ -4,31 +4,43 @@ import { useEffect, useRef, useState } from "react";
 import { useInView, useReducedMotion } from "framer-motion";
 
 /**
- * The real number is always in the HTML.
+ * One number, one element, no duplicate.
  *
- * A crawler, a reader-mode parser, a screen reader or anyone with JS disabled
- * gets "5+" — not the "0+" that a naive count-up leaves in the served markup.
- * JavaScript only drives the visual tick, and that layer is aria-hidden so a
- * screen reader is never read a number that is still counting.
+ * The markup renders the real value, so a crawler, a reader-mode parser or a
+ * visitor with JS disabled reads "10M+" — never "0M+", and never "10M+0M+"
+ * from a screen-reader copy sitting beside an animated one. `aria-label` keeps
+ * the accessible name pinned to the final value while the visible text ticks,
+ * so assistive tech is never read a number mid-count.
+ *
+ * JavaScript rewinds to zero only after hydration, and only for an element
+ * that has not been seen yet — so nothing ever flashes backwards on screen.
  */
 export default function Counter({
   to,
   suffix = "",
+  prefix = "",
   duration = 1600,
 }: {
   to: number;
   suffix?: string;
+  prefix?: string;
   duration?: number;
 }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, amount: 0.6 });
   const reduced = useReducedMotion();
-  const [value, setValue] = useState(0);
-  // no count-up under reduced motion — the number is simply the number
-  const display = reduced ? to : value;
+  const [value, setValue] = useState(to);
+  const rewound = useRef(false);
+
+  // after hydration, drop to zero so there is something to count up from
+  useEffect(() => {
+    if (reduced || rewound.current || inView) return;
+    rewound.current = true;
+    setValue(0);
+  }, [reduced, inView]);
 
   useEffect(() => {
-    if (!inView || reduced) return;
+    if (!inView || reduced || !rewound.current) return;
 
     let frame = 0;
     const start = performance.now();
@@ -42,14 +54,13 @@ export default function Counter({
     return () => cancelAnimationFrame(frame);
   }, [inView, reduced, to, duration]);
 
+  const final = `${prefix}${to}${suffix}`;
+
   return (
-    <span ref={ref} className="tabular-nums">
-      <span className="sr-only" data-print-real>
-        {to}
-        {suffix}
-      </span>
-      <span aria-hidden data-print-anim>
-        {display}
+    <span ref={ref} className="tabular-nums" aria-label={final} role="text">
+      <span aria-hidden="true">
+        {prefix}
+        {value}
         {suffix}
       </span>
     </span>

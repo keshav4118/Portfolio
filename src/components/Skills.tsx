@@ -71,7 +71,7 @@ export default function Skills() {
           index="07"
           eyebrow="Toolkit"
           title="What I build with"
-          description="Every one of these was earned on the systems above. Hover any tile to see what I actually used it for."
+          description="Hover, focus or tap any tile to see what I actually used it for."
           beat="Earned through the systems above, not collected."
         />
 
@@ -126,7 +126,11 @@ export default function Skills() {
                                 onMouseLeave={() => setOpen(null)}
                                 onFocus={() => setOpen(key)}
                                 onBlur={() => setOpen(null)}
-                                onClick={() => setOpen(isOpen ? null : key)}
+                                // A tap fires focus *then* click; toggling here
+                                // would close what focus just opened. Opening is
+                                // idempotent — blur, leaving, or another tile closes it.
+                                onClick={() => setOpen(key)}
+                                onTouchStart={() => setOpen(key)}
                                 aria-describedby={isOpen ? `tip-${uid}-${key}` : undefined}
                                 className={`flex w-full items-center gap-2 rounded-lg border px-2 py-1.5 text-left transition-colors ${
                                   isOpen
@@ -194,7 +198,8 @@ export default function Skills() {
                   ))}
                 </dl>
               </div>
-              <div className="marquee-mask relative -mx-6 mt-6 h-7 overflow-hidden">
+              {/* purely decorative repetition — the real list is the tiles above */}
+              <div aria-hidden="true" className="marquee-mask relative -mx-6 mt-6 h-7 overflow-hidden">
                 <div className="marquee-track absolute inset-y-0 left-0 flex gap-2">
                   {[...techSphere, ...techSphere].map((t, i) => (
                     <span

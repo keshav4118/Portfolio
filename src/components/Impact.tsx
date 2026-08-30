@@ -27,8 +27,11 @@ export default function Impact() {
             <Reveal key={s.label} delay={i * 0.07}>
               <div className="h-full bg-ink-950/85 px-5 py-8 transition-colors hover:bg-ink-900 sm:px-7 sm:py-10">
                 <div className="font-display text-4xl font-semibold text-gradient sm:text-5xl">
-                  {"prefix" in s && s.prefix ? s.prefix : null}
-                  <Counter to={s.value} suffix={s.suffix} />
+                  <Counter
+                    to={s.value}
+                    suffix={s.suffix}
+                    prefix={"prefix" in s && s.prefix ? s.prefix : ""}
+                  />
                 </div>
                 <div className="mt-3 text-[13px] font-medium text-white/85">{s.label}</div>
                 <div className="mt-1 text-[12px] leading-snug text-white/55">{s.note}</div>

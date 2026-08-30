@@ -44,6 +44,9 @@ export default function MoreSystems() {
                     </span>
                   </div>
                   <p className="mt-1 text-[13px] text-white/58">{p.tagline}</p>
+                  {p.status && (
+                    <p className="mt-2 font-mono text-[10.5px] text-white/58">{p.status}</p>
+                  )}
 
                   <ul className="mt-4 flex flex-1 flex-wrap gap-x-4 gap-y-1.5">
                     {p.metrics.map((m) => (

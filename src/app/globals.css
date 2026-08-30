@@ -307,3 +307,17 @@ body {
     opacity: 0.6;
   }
 }
+
+/* The typewriter caret is decoration, so it lives in CSS rather than the DOM —
+   otherwise an underscore ends up in the page's extracted text. */
+.typing::after {
+  content: "_";
+  margin-left: 0.1em;
+  color: var(--color-glow-cyan, #22d3ee);
+  animation: blink 1s step-end infinite;
+}
+@media print {
+  .typing::after {
+    content: "";
+  }
+}

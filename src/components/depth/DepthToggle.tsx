@@ -4,33 +4,38 @@ import { motion } from "framer-motion";
 import { useDepth, type Depth } from "./DepthContext";
 
 const OPTIONS: { id: Depth; label: string; hint: string }[] = [
-  { id: "brief", label: "Recruiter", hint: "60 seconds" },
-  { id: "deep", label: "Engineer", hint: "deep dive" },
+  { id: "brief", label: "Recruiter summary", hint: "60 seconds" },
+  { id: "deep", label: "Engineering depth", hint: "architecture & trade-offs" },
 ];
 
+/**
+ * A two-state segmented control. Real <button>s with aria-pressed rather than a
+ * radiogroup, so it is announced as a pressed/unpressed toggle by every screen
+ * reader and exposed as a control — not as loose text — to anything crawling the
+ * accessibility tree.
+ */
 export default function DepthToggle({ className = "" }: { className?: string }) {
   const { depth, setDepth } = useDepth();
 
   return (
     <div data-print-hide className={className}>
-      <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">
-        Choose your depth
-      </p>
       <div
-        role="radiogroup"
+        role="group"
         aria-label="Reading depth"
-        className="inline-flex rounded-full border border-white/12 bg-white/4 p-1"
+        className="inline-flex flex-wrap gap-2"
       >
         {OPTIONS.map((o) => {
           const active = depth === o.id;
           return (
             <button
               key={o.id}
-              role="radio"
-              aria-checked={active}
+              type="button"
+              aria-pressed={active}
               onClick={() => setDepth(o.id)}
-              className={`relative rounded-full px-4 py-1.5 text-[13px] font-medium transition-colors ${
-                active ? "text-ink-950" : "text-white/70 hover:text-white/95"
+              className={`relative rounded-full border px-4 py-2 text-[13px] font-medium transition-colors ${
+                active
+                  ? "border-transparent text-ink-950"
+                  : "border-white/14 text-white/70 hover:border-white/30 hover:text-white"
               }`}
             >
               {active && (
@@ -48,6 +53,10 @@ export default function DepthToggle({ className = "" }: { className?: string }) 
           );
         })}
       </div>
+      <p className="mt-2 font-mono text-[11px] text-white/58">
+        Showing the recruiter summary by default — engineering depth expands the
+        architecture, the full toolkit and every credential.
+      </p>
     </div>
   );
 }

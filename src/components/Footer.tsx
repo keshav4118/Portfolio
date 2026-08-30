@@ -19,7 +19,7 @@ export default function Footer() {
             <p className="mt-3 max-w-sm text-[13px] leading-relaxed text-white/58">
               {profile.identity}
               <br />
-              {profile.location} — {profile.openTo}
+              {profile.availability}
             </p>
           </div>
 

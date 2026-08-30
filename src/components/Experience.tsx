@@ -97,7 +97,7 @@ export default function Experience() {
           </div>
         </div>
         <ChapterOutro
-          line="Three promotions is a summary. One system is the evidence."
+          line="Three levels are the résumé. One system is the evidence."
           href="#flagship"
           cta="See the flagship"
         />
