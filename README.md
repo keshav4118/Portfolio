@@ -52,11 +52,21 @@ always clears its contrast bar.
 ## Local development
 
 ```bash
-npm install
-npm run dev        # http://localhost:3000
-npm run build      # production build
-npm run start      # serve the production build
+./start.sh              # install if needed, then dev server with hot reload
+./start.sh prod         # production build, then serve it
+./start.sh build        # production build only
+./start.sh check        # lint + typecheck + build
+./start.sh clean        # remove .next and node_modules
+./start.sh deploy       # deploy to Vercel (production)
+./start.sh help
+
+PORT=4000 ./start.sh    # pin a port
 ```
+
+The launcher installs dependencies on first run, reinstalls when
+`package-lock.json` has changed, checks the Node version (Next.js 16 needs v20+), and
+steps to the next free port if the one it wants is taken. The underlying npm scripts
+(`npm run dev` / `build` / `start` / `lint`) all still work directly.
 
 ## Editing content
 
