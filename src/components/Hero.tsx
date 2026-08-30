@@ -130,16 +130,18 @@ export default function Hero() {
             className="mt-6 flex min-h-[2.2rem] items-center gap-3"
           >
             <span className="hidden h-px w-8 bg-glow-cyan/60 sm:block" />
-            <p className="font-mono text-base text-white/75 sm:text-lg">
-              {/* The roles live in the markup, not in the animation. A crawler
-                  or a screen reader gets the full list; the typewriter is a
-                  presentation layer on top of it. */}
-              <span className="sr-only" data-print-real>{profile.roles.join(" \u00b7 ")}</span>
+            {/* The identity is a real heading with real text. The typewriter is
+                a presentation layer on top of it, so a crawler, a screen reader
+                or a printed page gets the canonical line rather than a caret. */}
+            <h2 className="font-mono text-base font-normal text-white/75 sm:text-lg">
+              <span className="sr-only" data-print-real>
+                {profile.identity}
+              </span>
               <span aria-hidden data-print-anim>
                 {typed}
                 <span className="caret ml-0.5 text-glow-cyan">_</span>
               </span>
-            </p>
+            </h2>
           </motion.div>
 
           <motion.p

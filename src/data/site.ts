@@ -6,11 +6,8 @@ export const profile = {
   subtitle: "Applied AI · Technical Lead",
   /** the full identity line, used in the hero and social card */
   identity: "Python Backend Engineer · Applied AI · Technical Lead",
-  roles: [
-    "Python Backend Engineer",
-    "Applied AI Engineer",
-    "Technical Lead",
-  ],
+  /** cycled by the hero typewriter — the three parts of `identity` */
+  roles: ["Python Backend Engineer", "Applied AI", "Technical Lead"],
   location: "Gurgaon, India",
   openTo: "Based in Gurgaon · open to relocation & remote",
   email: "keshav4118@gmail.com",
