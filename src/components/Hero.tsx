@@ -134,8 +134,8 @@ export default function Hero() {
               {/* The roles live in the markup, not in the animation. A crawler
                   or a screen reader gets the full list; the typewriter is a
                   presentation layer on top of it. */}
-              <span className="sr-only">{profile.roles.join(" \u00b7 ")}</span>
-              <span aria-hidden>
+              <span className="sr-only" data-print-real>{profile.roles.join(" \u00b7 ")}</span>
+              <span aria-hidden data-print-anim>
                 {typed}
                 <span className="caret ml-0.5 text-glow-cyan">_</span>
               </span>
@@ -166,7 +166,7 @@ export default function Hero() {
             >
               <span className="relative z-10">Explore the flagship</span>
               <span className="absolute inset-0 translate-y-full bg-white transition-transform duration-300 group-hover:translate-y-0" />
-              <span className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+              <span data-print-hide className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                 Explore the flagship
               </span>
             </a>

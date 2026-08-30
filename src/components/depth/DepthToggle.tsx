@@ -12,7 +12,7 @@ export default function DepthToggle({ className = "" }: { className?: string }) 
   const { depth, setDepth } = useDepth();
 
   return (
-    <div className={className}>
+    <div data-print-hide className={className}>
       <p className="mb-2 font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">
         Choose your depth
       </p>

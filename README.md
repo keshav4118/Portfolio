@@ -230,6 +230,23 @@ a reader-mode parser or a visitor with JS disabled sees `10M+`, `3×`, `−40%`,
 bare underscore. `./start.sh contrast` and a curl of the served HTML both check
 this.
 
+## Printing / PDF export
+
+Scroll-triggered reveals never fire when a page is printed — the whole document
+renders at once, so anything still in its `initial` state prints at `opacity: 0`.
+That is what turned page 1 of the exported PDF into the 3D orb and nothing else.
+
+`@media print` in [`globals.css`](src/app/globals.css) forces every animated
+element to its final state, drops the screen-only chrome (the WebGL stage, its
+scrim, the chapter rail, the scroll bar, the depth control), and avoids breaking
+a card or a diagram across pages.
+
+It also swaps which layer of a two-layer element shows. Nothing animates in
+print, so a count-up would render `0`; `[data-print-anim]` is hidden and the
+`[data-print-real]` value that already exists for screen readers is un-hidden.
+Page 1 of the PDF now opens with the name, the identity line, the headline and
+all four metrics.
+
 ## Contrast, and how it is checked
 
 Putting a live particle field behind text is the obvious way to make a portfolio

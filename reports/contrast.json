@@ -21,25 +21,6 @@
  {
   "label": "desktop",
   "section": "home",
-  "text": "Python Backe",
-  "size": 18,
-  "large": false,
-  "ratio": 11.09,
-  "need": 4.5,
-  "fg": [
-   192,
-   192,
-   194
-  ],
-  "bg": [
-   6,
-   6,
-   13
-  ]
- },
- {
-  "label": "desktop",
-  "section": "home",
   "text": "I build backend systems that survive scale, ",
   "size": 16,
   "large": false,
@@ -423,7 +404,7 @@
   "text": "memory use",
   "size": 13,
   "large": false,
-  "ratio": 14.05,
+  "ratio": 14.07,
   "need": 4.5,
   "fg": [
    217,
@@ -451,8 +432,8 @@
   ],
   "bg": [
    9,
-   9,
-   16
+   10,
+   17
   ]
  },
  {
@@ -461,7 +442,7 @@
   "text": "engineers led",
   "size": 13,
   "large": false,
-  "ratio": 14.03,
+  "ratio": 14.05,
   "need": 4.5,
   "fg": [
    217,
@@ -488,9 +469,9 @@
    147
   ],
   "bg": [
-   9,
-   9,
-   16
+   10,
+   10,
+   17
   ]
  },
  {
@@ -537,17 +518,17 @@
   "text": "80% less security-audit effort",
   "size": 13,
   "large": false,
-  "ratio": 6.78,
+  "ratio": 6.72,
   "need": 4.5,
   "fg": [
    150,
-   150,
-   153
+   151,
+   155
   ],
   "bg": [
-   8,
-   8,
-   14
+   10,
+   11,
+   20
   ]
  },
  {
@@ -556,17 +537,17 @@
   "text": "50–60M-row audit tables inside a 7-second bu",
   "size": 13,
   "large": false,
-  "ratio": 6.73,
+  "ratio": 6.67,
   "need": 4.5,
   "fg": [
-   151,
    152,
-   157
+   154,
+   160
   ],
   "bg": [
-   10,
-   13,
-   25
+   12,
+   17,
+   33
   ]
  },
  {
@@ -803,7 +784,7 @@
   "text": "Sustained delivery across a 6-engineer Pytho",
   "size": 15,
   "large": false,
-  "ratio": 7.3,
+  "ratio": 7.29,
   "need": 4.5,
   "fg": [
    156,
@@ -1278,7 +1259,7 @@
   "text": "The system",
   "size": 11,
   "large": false,
-  "ratio": 6.16,
+  "ratio": 6.15,
   "need": 4.5,
   "fg": [
    143,
@@ -1886,12 +1867,12 @@
   "text": "observations",
   "size": 13,
   "large": false,
-  "ratio": 11.51,
+  "ratio": 11.42,
   "need": 4.5,
   "fg": [
-   231,
-   198,
-   79
+   229,
+   197,
+   80
   ],
   "bg": [
    14,
@@ -1905,12 +1886,12 @@
   "text": "deduplicated",
   "size": 13,
   "large": false,
-  "ratio": 10.38,
+  "ratio": 10.51,
   "need": 4.5,
   "fg": [
-   215,
-   190,
-   98
+   217,
+   191,
+   96
   ],
   "bg": [
    15,
@@ -1924,12 +1905,12 @@
   "text": "exact radius",
   "size": 13,
   "large": false,
-  "ratio": 12.28,
+  "ratio": 12.34,
   "need": 4.5,
   "fg": [
    242,
-   203,
-   65
+   204,
+   64
   ],
   "bg": [
    14,
@@ -1943,7 +1924,7 @@
   "text": "SQLAlchemy",
   "size": 11,
   "large": false,
-  "ratio": 5.99,
+  "ratio": 5.98,
   "need": 4.5,
   "fg": [
    150,
@@ -1951,9 +1932,9 @@
    153
   ],
   "bg": [
-   24,
-   24,
-   29
+   25,
+   25,
+   30
   ]
  },
  {
@@ -1962,7 +1943,7 @@
   "text": "PostgreSQL",
   "size": 11,
   "large": false,
-  "ratio": 5.72,
+  "ratio": 5.7,
   "need": 4.5,
   "fg": [
    155,
@@ -1970,7 +1951,7 @@
    159
   ],
   "bg": [
-   34,
+   35,
    32,
    43
   ]
@@ -1981,7 +1962,7 @@
   "text": "Read the teardown",
   "size": 12,
   "large": false,
-  "ratio": 10.41,
+  "ratio": 10.42,
   "need": 4.5,
   "fg": [
    196,
@@ -2152,7 +2133,7 @@
   "text": "DevSecOps Pipeline",
   "size": 20,
   "large": false,
-  "ratio": 19.17,
+  "ratio": 19.16,
   "need": 4.5,
   "fg": [
    254,
@@ -2171,12 +2152,12 @@
   "text": "Platform",
   "size": 10,
   "large": false,
-  "ratio": 11.5,
+  "ratio": 11.46,
   "need": 4.5,
   "fg": [
    117,
-   212,
-   254
+   211,
+   253
   ],
   "bg": [
    14,
@@ -2209,7 +2190,7 @@
   "text": "audit effort",
   "size": 13,
   "large": false,
-  "ratio": 10.52,
+  "ratio": 10.53,
   "need": 4.5,
   "fg": [
    120,
@@ -2228,7 +2209,7 @@
   "text": "scanners gated",
   "size": 13,
   "large": false,
-  "ratio": 8.09,
+  "ratio": 8.1,
   "need": 4.5,
   "fg": [
    154,
@@ -2247,7 +2228,7 @@
   "text": "critical shipped",
   "size": 13,
   "large": false,
-  "ratio": 8.33,
+  "ratio": 8.35,
   "need": 4.5,
   "fg": [
    150,
@@ -2270,7 +2251,7 @@
   "need": 4.5,
   "fg": [
    151,
-   151,
+   150,
    153
   ],
   "bg": [
@@ -2288,7 +2269,7 @@
   "ratio": 6.02,
   "need": 4.5,
   "fg": [
-   150,
+   151,
    151,
    153
   ],
@@ -2399,27 +2380,8 @@
   "text": "Engineering decisions",
   "size": 12,
   "large": false,
-  "ratio": 8.41,
-  "need": 4.5,
-  "fg": [
-   167,
-   167,
-   169
-  ],
-  "bg": [
-   7,
-   7,
-   13
-  ]
- },
- {
-  "label": "desktop",
-  "section": "writing",
-  "text": "Not what I built. Why I built it that way.",
-  "size": 48,
-  "large": true,
   "ratio": 20.03,
-  "need": 3,
+  "need": 4.5,
   "fg": [
    254,
    254,
@@ -2434,19 +2396,38 @@
  {
   "label": "desktop",
   "section": "writing",
+  "text": "Not what I built. Why I built it that way.",
+  "size": 48,
+  "large": true,
+  "ratio": 19.99,
+  "need": 3,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   6,
+   6,
+   13
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
   "text": "Architecture teardowns \\u2014 what the measu",
   "size": 13,
   "large": false,
-  "ratio": 11.99,
+  "ratio": 6.2,
   "need": 4.5,
   "fg": [
-   250,
-   191,
-   38
+   142,
+   142,
+   146
   ],
   "bg": [
    7,
-   7,
+   6,
    13
   ]
  },
@@ -2464,8 +2445,8 @@
    146
   ],
   "bg": [
-   7,
-   7,
+   6,
+   6,
    13
   ]
  },
@@ -2474,25 +2455,6 @@
   "section": "writing",
   "text": "PostgreSQL · indexing",
   "size": 10,
-  "large": false,
-  "ratio": 13.21,
-  "need": 4.5,
-  "fg": [
-   85,
-   233,
-   252
-  ],
-  "bg": [
-   14,
-   14,
-   20
-  ]
- },
- {
-  "label": "desktop",
-  "section": "writing",
-  "text": "BRIN-First: Keeping 60M-Row Audit Trails Ins",
-  "size": 20,
   "large": false,
   "ratio": 19.19,
   "need": 4.5,
@@ -2504,21 +2466,21 @@
   "bg": [
    13,
    13,
-   19
+   20
   ]
  },
  {
   "label": "desktop",
   "section": "writing",
-  "text": "We built table partitioning for our heaviest",
-  "size": 15,
+  "text": "BRIN-First: Keeping 60M-Row Audit Trails Ins",
+  "size": 20,
   "large": false,
-  "ratio": 5.38,
+  "ratio": 19.12,
   "need": 4.5,
   "fg": [
-   135,
-   135,
-   138
+   254,
+   254,
+   254
   ],
   "bg": [
    14,
@@ -2529,48 +2491,29 @@
  {
   "label": "desktop",
   "section": "writing",
+  "text": "We built table partitioning for our heaviest",
+  "size": 15,
+  "large": false,
+  "ratio": 5.62,
+  "need": 4.5,
+  "fg": [
+   139,
+   139,
+   142
+  ],
+  "bg": [
+   15,
+   15,
+   21
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
   "text": "PostgreSQL",
   "size": 11,
   "large": false,
-  "ratio": 7.28,
-  "need": 4.5,
-  "fg": [
-   166,
-   166,
-   169
-  ],
-  "bg": [
-   24,
-   24,
-   29
-  ]
- },
- {
-  "label": "desktop",
-  "section": "writing",
-  "text": "Query planning",
-  "size": 11,
-  "large": false,
-  "ratio": 7.31,
-  "need": 4.5,
-  "fg": [
-   166,
-   166,
-   169
-  ],
-  "bg": [
-   24,
-   24,
-   29
-  ]
- },
- {
-  "label": "desktop",
-  "section": "writing",
-  "text": "Read teardown",
-  "size": 12,
-  "large": false,
-  "ratio": 13.23,
+  "ratio": 13.22,
   "need": 4.5,
   "fg": [
    85,
@@ -2589,25 +2532,6 @@
   "text": "Celery · concurrency",
   "size": 10,
   "large": false,
-  "ratio": 10.31,
-  "need": 4.5,
-  "fg": [
-   196,
-   180,
-   254
-  ],
-  "bg": [
-   14,
-   14,
-   20
-  ]
- },
- {
-  "label": "desktop",
-  "section": "writing",
-  "text": "Token-Guarded Invalidation: When Idempotent ",
-  "size": 20,
-  "large": false,
   "ratio": 19.15,
   "need": 4.5,
   "fg": [
@@ -2616,7 +2540,26 @@
    254
   ],
   "bg": [
-   13,
+   14,
+   14,
+   19
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "writing",
+  "text": "Token-Guarded Invalidation: When Idempotent ",
+  "size": 20,
+  "large": false,
+  "ratio": 19.06,
+  "need": 4.5,
+  "fg": [
+   254,
+   254,
+   254
+  ],
+  "bg": [
+   14,
    14,
    20
   ]
@@ -2627,36 +2570,17 @@
   "text": "Four independent triggers, one shared cache,",
   "size": 15,
   "large": false,
-  "ratio": 5.28,
+  "ratio": 5.5,
   "need": 4.5,
   "fg": [
-   134,
-   134,
-   137
+   137,
+   137,
+   140
   ],
   "bg": [
-   14,
-   14,
-   20
-  ]
- },
- {
-  "label": "desktop",
-  "section": "writing",
-  "text": "Read teardown",
-  "size": 12,
-  "large": false,
-  "ratio": 10.32,
-  "need": 4.5,
-  "fg": [
-   196,
-   180,
-   254
-  ],
-  "bg": [
-   14,
-   14,
-   20
+   15,
+   15,
+   21
   ]
  },
  {
@@ -2665,17 +2589,17 @@
   "text": "ETL · Python",
   "size": 10,
   "large": false,
-  "ratio": 10.75,
+  "ratio": 18.42,
   "need": 4.5,
   "fg": [
-   243,
-   168,
+   254,
+   254,
    254
   ],
   "bg": [
-   16,
-   15,
-   22
+   19,
+   18,
+   26
   ]
  },
  {
@@ -2684,7 +2608,7 @@
   "text": "Idempotent Ingestion Without Blowing the Hea",
   "size": 20,
   "large": false,
-  "ratio": 18.87,
+  "ratio": 18.36,
   "need": 4.5,
   "fg": [
    254,
@@ -2692,9 +2616,9 @@
    254
   ],
   "bg": [
-   17,
-   15,
-   23
+   20,
+   18,
+   27
   ]
  },
  {
@@ -2703,55 +2627,17 @@
   "text": "Multi-format financial files, workers with a",
   "size": 15,
   "large": false,
-  "ratio": 5.25,
+  "ratio": 5.44,
   "need": 4.5,
   "fg": [
-   135,
-   134,
-   138
+   138,
+   137,
+   141
   ],
   "bg": [
-   17,
-   15,
-   23
-  ]
- },
- {
-  "label": "desktop",
-  "section": "writing",
-  "text": "PostgreSQL",
-  "size": 11,
-  "large": false,
-  "ratio": 7.24,
-  "need": 4.5,
-  "fg": [
-   167,
-   166,
-   169
-  ],
-  "bg": [
-   26,
-   25,
-   31
-  ]
- },
- {
-  "label": "desktop",
-  "section": "writing",
-  "text": "Read teardown",
-  "size": 12,
-  "large": false,
-  "ratio": 10.83,
-  "need": 4.5,
-  "fg": [
-   243,
-   168,
-   254
-  ],
-  "bg": [
-   15,
-   14,
-   21
+   18,
+   16,
+   24
   ]
  },
  {
@@ -2771,25 +2657,6 @@
    7,
    7,
    13
-  ]
- },
- {
-  "label": "desktop",
-  "section": "writing",
-  "text": "See the toolkit",
-  "size": 12,
-  "large": false,
-  "ratio": 11.98,
-  "need": 4.5,
-  "fg": [
-   250,
-   191,
-   38
-  ],
-  "bg": [
-   8,
-   7,
-   14
   ]
  },
  {
@@ -2836,7 +2703,7 @@
   "text": "Every one of these was earned on the systems",
   "size": 18,
   "large": false,
-  "ratio": 6.2,
+  "ratio": 6.21,
   "need": 4.5,
   "fg": [
    142,
@@ -2931,7 +2798,7 @@
   "text": "AI Engineering",
   "size": 18,
   "large": false,
-  "ratio": 19.09,
+  "ratio": 19.08,
   "need": 4.5,
   "fg": [
    254,
@@ -2950,7 +2817,7 @@
   "text": "LangGraph",
   "size": 11,
   "large": false,
-  "ratio": 6.78,
+  "ratio": 6.87,
   "need": 4.5,
   "fg": [
    161,
@@ -2958,9 +2825,9 @@
    164
   ],
   "bg": [
-   26,
    24,
-   31
+   24,
+   29
   ]
  },
  {
@@ -3216,7 +3083,7 @@
   "text": "completed",
   "size": 10,
   "large": false,
-  "ratio": 6.55,
+  "ratio": 6.56,
   "need": 4.5,
   "fg": [
    157,
@@ -3349,7 +3216,7 @@
   "text": "Let's build something solid",
   "size": 48,
   "large": true,
-  "ratio": 19.93,
+  "ratio": 19.87,
   "need": 3,
   "fg": [
    254,
@@ -3357,8 +3224,8 @@
    254
   ],
   "bg": [
-   6,
    7,
+   8,
    14
   ]
  },
@@ -3367,25 +3234,6 @@
   "section": "contact",
   "text": "Everything back into one place — and an open",
   "size": 13,
-  "large": false,
-  "ratio": 11.04,
-  "need": 4.5,
-  "fg": [
-   36,
-   211,
-   237
-  ],
-  "bg": [
-   7,
-   8,
-   15
-  ]
- },
- {
-  "label": "desktop",
-  "section": "contact",
-  "text": "Open to backend, AI engineering and technica",
-  "size": 18,
   "large": false,
   "ratio": 6.18,
   "need": 4.5,
@@ -3396,8 +3244,27 @@
   ],
   "bg": [
    7,
-   8,
-   15
+   9,
+   16
+  ]
+ },
+ {
+  "label": "desktop",
+  "section": "contact",
+  "text": "Open to backend, AI engineering and technica",
+  "size": 18,
+  "large": false,
+  "ratio": 6.19,
+  "need": 4.5,
+  "fg": [
+   142,
+   143,
+   146
+  ],
+  "bg": [
+   7,
+   7,
+   14
   ]
  },
  {
@@ -3406,7 +3273,7 @@
   "text": "keshav4118@gmail.com",
   "size": 15,
   "large": false,
-  "ratio": 13.67,
+  "ratio": 13.68,
   "need": 4.5,
   "fg": [
    218,
@@ -3416,7 +3283,7 @@
   "bg": [
    14,
    16,
-   23
+   22
   ]
  },
  {
@@ -3425,7 +3292,7 @@
   "text": "+91 79744 65705",
   "size": 15,
   "large": false,
-  "ratio": 13.7,
+  "ratio": 13.73,
   "need": 4.5,
   "fg": [
    218,
@@ -3444,7 +3311,7 @@
   "text": "LinkedIn",
   "size": 10,
   "large": false,
-  "ratio": 6.77,
+  "ratio": 6.76,
   "need": 4.5,
   "fg": [
    153,
@@ -3463,7 +3330,7 @@
   "text": "keshav-sharma",
   "size": 15,
   "large": false,
-  "ratio": 13.76,
+  "ratio": 13.77,
   "need": 4.5,
   "fg": [
    218,
@@ -3471,7 +3338,7 @@
    219
   ],
   "bg": [
-   13,
+   14,
    15,
    21
   ]
@@ -3482,11 +3349,11 @@
   "text": "keshav4118",
   "size": 15,
   "large": false,
-  "ratio": 13.83,
+  "ratio": 13.85,
   "need": 4.5,
   "fg": [
    218,
-   218,
+   219,
    219
   ],
   "bg": [
@@ -3501,7 +3368,7 @@
   "text": "Send a message",
   "size": 20,
   "large": false,
-  "ratio": 15.02,
+  "ratio": 14.79,
   "need": 4.5,
   "fg": [
    254,
@@ -3509,9 +3376,9 @@
    254
   ],
   "bg": [
-   15,
-   40,
-   55
+   14,
+   42,
+   57
   ]
  },
  {
@@ -3520,17 +3387,17 @@
   "text": "This opens your mail client with the message",
   "size": 13,
   "large": false,
-  "ratio": 6.44,
+  "ratio": 6.41,
   "need": 4.5,
   "fg": [
    163,
-   174,
+   175,
    180
   ],
   "bg": [
-   15,
+   14,
    44,
-   60
+   61
   ]
  },
  {
@@ -3558,16 +3425,16 @@
   "text": "Prefer direct?",
   "size": 12,
   "large": false,
-  "ratio": 6.18,
+  "ratio": 6.19,
   "need": 4.5,
   "fg": [
-   93,
+   92,
    158,
-   169
+   170
   ],
   "bg": [
    15,
-   17,
+   18,
    24
   ]
  },
@@ -3577,7 +3444,7 @@
   "text": "keshav4118@gmail.com",
   "size": 12,
   "large": false,
-  "ratio": 6.95,
+  "ratio": 6.96,
   "need": 4.5,
   "fg": [
    32,
@@ -3596,7 +3463,7 @@
   "text": "Based in Gurgaon · open to relocation & remo",
   "size": 11,
   "large": false,
-  "ratio": 7.97,
+  "ratio": 7.98,
   "need": 4.5,
   "fg": [
    172,
@@ -3612,10 +3479,10 @@
  {
   "label": "mobile",
   "section": "home",
-  "text": "Python Backen",
+  "text": "Python B",
   "size": 16,
   "large": false,
-  "ratio": 10.86,
+  "ratio": 10.89,
   "need": 4.5,
   "fg": [
    193,
@@ -3623,7 +3490,7 @@
    196
   ],
   "bg": [
-   13,
+   12,
    11,
    22
   ]
@@ -3634,17 +3501,17 @@
   "text": "I build backend systems that survive scale, ",
   "size": 15,
   "large": false,
-  "ratio": 8.6,
+  "ratio": 8.67,
   "need": 4.5,
   "fg": [
    178,
-   182,
-   188
+   181,
+   187
   ],
   "bg": [
    12,
-   26,
-   44
+   24,
+   42
   ]
  },
  {
@@ -3653,17 +3520,17 @@
   "text": "10M+ transactions a day",
   "size": 15,
   "large": false,
-  "ratio": 11.59,
+  "ratio": 11.75,
   "need": 4.5,
   "fg": [
-   210,
+   209,
    211,
-   215
+   214
   ],
   "bg": [
    14,
-   27,
-   46
+   25,
+   43
   ]
  },
  {
@@ -3691,7 +3558,7 @@
   "text": "Talk to me",
   "size": 14,
   "large": false,
-  "ratio": 12.51,
+  "ratio": 12.49,
   "need": 4.5,
   "fg": [
    218,
@@ -3710,7 +3577,7 @@
   "text": "transactions / day",
   "size": 11,
   "large": false,
-  "ratio": 6.78,
+  "ratio": 6.79,
   "need": 4.5,
   "fg": [
    150,
@@ -3729,7 +3596,7 @@
   "text": "ETL throughput",
   "size": 11,
   "large": false,
-  "ratio": 6.8,
+  "ratio": 6.78,
   "need": 4.5,
   "fg": [
    151,
@@ -3738,8 +3605,8 @@
   ],
   "bg": [
    8,
-   11,
-   17
+   12,
+   18
   ]
  },
  {
@@ -3786,17 +3653,17 @@
   "text": "Choose your depth",
   "size": 10,
   "large": false,
-  "ratio": 6.51,
+  "ratio": 5.46,
   "need": 4.5,
   "fg": [
-   123,
-   154,
-   161
+   134,
+   140,
+   144
   ],
   "bg": [
-   7,
-   12,
-   18
+   9,
+   20,
+   27
   ]
  },
  {
@@ -3938,7 +3805,7 @@
   "text": "transactions / day",
   "size": 13,
   "large": false,
-  "ratio": 13.92,
+  "ratio": 13.93,
   "need": 4.5,
   "fg": [
    217,
@@ -3948,7 +3815,7 @@
   "bg": [
    9,
    12,
-   21
+   20
   ]
  },
  {
@@ -3960,14 +3827,14 @@
   "ratio": 6.2,
   "need": 4.5,
   "fg": [
-   145,
+   144,
    145,
    149
   ],
   "bg": [
    10,
-   13,
-   22
+   12,
+   20
   ]
  },
  {
@@ -3976,7 +3843,7 @@
   "text": "ETL throughput",
   "size": 13,
   "large": false,
-  "ratio": 13.84,
+  "ratio": 13.85,
   "need": 4.5,
   "fg": [
    217,
@@ -4052,7 +3919,7 @@
   "text": "engineers led",
   "size": 13,
   "large": false,
-  "ratio": 14,
+  "ratio": 14.04,
   "need": 4.5,
   "fg": [
    217,
@@ -4061,8 +3928,8 @@
   ],
   "bg": [
    9,
-   11,
-   18
+   10,
+   17
   ]
  },
  {
@@ -4137,7 +4004,7 @@
   ],
   "bg": [
    8,
-   14,
+   13,
    20
   ]
  },
@@ -4242,7 +4109,7 @@
   "text": "Team Lead",
   "size": 24,
   "large": true,
-  "ratio": 19.84,
+  "ratio": 19.85,
   "need": 3,
   "fg": [
    254,
@@ -4261,17 +4128,17 @@
   "text": "BancApp Automation Pvt Ltd",
   "size": 14,
   "large": false,
-  "ratio": 10.63,
+  "ratio": 10.76,
   "need": 4.5,
   "fg": [
-   194,
-   194,
-   198
+   193,
+   193,
+   196
   ],
   "bg": [
-   14,
-   15,
-   31
+   11,
+   12,
+   25
   ]
  },
  {
@@ -4280,17 +4147,17 @@
   "text": "Gurgaon, India",
   "size": 14,
   "large": false,
-  "ratio": 10.03,
+  "ratio": 10.13,
   "need": 4.5,
   "fg": [
-   191,
-   191,
-   196
+   190,
+   190,
+   195
   ],
   "bg": [
-   18,
-   18,
-   38
+   16,
+   16,
+   35
   ]
  },
  {
@@ -4375,16 +4242,16 @@
   "text": "The flagship",
   "size": 12,
   "large": false,
-  "ratio": 8.17,
+  "ratio": 18.8,
   "need": 4.5,
   "fg": [
-   167,
-   170,
-   173
+   254,
+   254,
+   254
   ],
   "bg": [
    8,
-   17,
+   18,
    25
   ]
  },
@@ -4394,30 +4261,11 @@
   "text": "ReconSyde",
   "size": 36,
   "large": true,
-  "ratio": 18.76,
+  "ratio": 13.31,
   "need": 3,
   "fg": [
-   254,
-   254,
-   254
-  ],
-  "bg": [
-   8,
-   18,
-   24
-  ]
- },
- {
-  "label": "mobile",
-  "section": "flagship",
-  "text": "Ten million transactions a day, every one of",
-  "size": 13,
-  "large": false,
-  "ratio": 12.75,
-  "need": 4.5,
-  "fg": [
-   104,
-   231,
+   124,
+   234,
    248
   ],
   "bg": [
@@ -4432,26 +4280,7 @@
   "text": "transactions every day.",
   "size": 20,
   "large": false,
-  "ratio": 13.5,
-  "need": 4.5,
-  "fg": [
-   218,
-   220,
-   220
-  ],
-  "bg": [
-   9,
-   20,
-   27
-  ]
- },
- {
-  "label": "mobile",
-  "section": "flagship",
-  "text": "And every one of them had to stay traceable.",
-  "size": 15,
-  "large": false,
-  "ratio": 7.44,
+  "ratio": 7.42,
   "need": 4.5,
   "fg": [
    160,
@@ -4470,26 +4299,7 @@
   "text": "The problem",
   "size": 11,
   "large": false,
-  "ratio": 6.16,
-  "need": 4.5,
-  "fg": [
-   143,
-   148,
-   150
-  ],
-  "bg": [
-   8,
-   17,
-   25
-  ]
- },
- {
-  "label": "mobile",
-  "section": "flagship",
-  "text": "Multi-format files from dozens of institutio",
-  "size": 15,
-  "large": false,
-  "ratio": 8.84,
+  "ratio": 8.8,
   "need": 4.5,
   "fg": [
    174,
@@ -4505,7 +4315,7 @@
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "Millions of transactions a day",
+  "text": "Multi-format files from dozens of institutio",
   "size": 15,
   "large": false,
   "ratio": 8.95,
@@ -4524,7 +4334,7 @@
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "Failures that must never double-count money",
+  "text": "Millions of transactions a day",
   "size": 15,
   "large": false,
   "ratio": 8.99,
@@ -4543,10 +4353,10 @@
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "Every decision provable to an auditor months",
+  "text": "Failures that must never double-count money",
   "size": 15,
   "large": false,
-  "ratio": 9.04,
+  "ratio": 9.03,
   "need": 4.5,
   "fg": [
    174,
@@ -4556,7 +4366,7 @@
   "bg": [
    8,
    12,
-   18
+   19
   ]
  },
  {
@@ -4565,26 +4375,7 @@
   "text": "What changed",
   "size": 11,
   "large": false,
-  "ratio": 6.18,
-  "need": 4.5,
-  "fg": [
-   143,
-   144,
-   146
-  ],
-  "bg": [
-   7,
-   10,
-   16
-  ]
- },
- {
-  "label": "mobile",
-  "section": "flagship",
-  "text": "Chunking",
-  "size": 14,
-  "large": false,
-  "ratio": 15.74,
+  "ratio": 15.73,
   "need": 4.5,
   "fg": [
    229,
@@ -4600,7 +4391,7 @@
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "peak memory becomes a function of chunk size",
+  "text": "Chunking",
   "size": 14,
   "large": false,
   "ratio": 6.87,
@@ -4619,7 +4410,7 @@
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "Idempotency",
+  "text": "peak memory becomes a function of chunk size",
   "size": 14,
   "large": false,
   "ratio": 15.8,
@@ -4638,7 +4429,7 @@
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "a deterministic business key, so replay conv",
+  "text": "Idempotency",
   "size": 14,
   "large": false,
   "ratio": 6.83,
@@ -4657,7 +4448,7 @@
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "Schema validation",
+  "text": "a deterministic business key, so replay conv",
   "size": 14,
   "large": false,
   "ratio": 15.89,
@@ -4676,7 +4467,7 @@
  {
   "label": "mobile",
   "section": "flagship",
-  "text": "an unexpected column fails at the edge, loud",
+  "text": "Schema validation",
   "size": 14,
   "large": false,
   "ratio": 6.87,
@@ -4774,7 +4565,7 @@
   "text": "Then I started building systems that test sy",
   "size": 18,
   "large": false,
-  "ratio": 13.71,
+  "ratio": 13.7,
   "need": 4.5,
   "fg": [
    219,
@@ -4945,7 +4736,7 @@
   "text": "Payroll-first HRMS for regulated fintech",
   "size": 13,
   "large": false,
-  "ratio": 6.82,
+  "ratio": 6.81,
   "need": 4.5,
   "fg": [
    154,
@@ -4964,12 +4755,12 @@
   "text": "passing tests",
   "size": 13,
   "large": false,
-  "ratio": 9.62,
+  "ratio": 9.36,
   "need": 4.5,
   "fg": [
-   129,
-   197,
-   173
+   133,
+   193,
+   172
   ],
   "bg": [
    14,
@@ -4983,12 +4774,12 @@
   "text": "tenant scoped",
   "size": 13,
   "large": false,
-  "ratio": 9.28,
+  "ratio": 8.88,
   "need": 4.5,
   "fg": [
-   133,
-   193,
-   172
+   139,
+   186,
+   171
   ],
   "bg": [
    15,
@@ -5007,7 +4798,7 @@
   "fg": [
    148,
    177,
-   169
+   168
   ],
   "bg": [
    14,
@@ -5021,17 +4812,17 @@
   "text": "PostgreSQL",
   "size": 11,
   "large": false,
-  "ratio": 5.77,
+  "ratio": 5.79,
   "need": 4.5,
   "fg": [
    155,
-   154,
+   153,
    160
   ],
   "bg": [
-   35,
+   34,
    30,
-   48
+   47
   ]
  },
  {
@@ -5040,17 +4831,17 @@
   "text": "Read the teardown",
   "size": 12,
   "large": false,
-  "ratio": 10.3,
+  "ratio": 10.33,
   "need": 4.5,
   "fg": [
    196,
    181,
-   251
+   252
   ],
   "bg": [
-   16,
    15,
-   22
+   14,
+   21
   ]
  },
  {
@@ -5069,7 +4860,7 @@
   "bg": [
    26,
    21,
-   39
+   38
   ]
  },
  {
@@ -5192,7 +4983,7 @@
   "text": "Read the teardown",
   "size": 12,
   "large": false,
-  "ratio": 10.14,
+  "ratio": 10.13,
   "need": 4.5,
   "fg": [
    196,
@@ -5238,7 +5029,7 @@
    254
   ],
   "bg": [
-   7,
+   6,
    7,
    13
   ]
@@ -5287,7 +5078,7 @@
   "text": "PostgreSQL · indexing",
   "size": 10,
   "large": false,
-  "ratio": 12.19,
+  "ratio": 12.21,
   "need": 4.5,
   "fg": [
    84,
@@ -5306,7 +5097,7 @@
   "text": "BRIN-First: Keeping 60M-Row Audit Trails Ins",
   "size": 20,
   "large": false,
-  "ratio": 18.71,
+  "ratio": 18.7,
   "need": 4.5,
   "fg": [
    254,
@@ -5315,7 +5106,7 @@
   ],
   "bg": [
    19,
-   15,
+   16,
    25
   ]
  },
@@ -5344,7 +5135,7 @@
   "text": "PostgreSQL",
   "size": 11,
   "large": false,
-  "ratio": 7.16,
+  "ratio": 7.15,
   "need": 4.5,
   "fg": [
    168,
@@ -5458,7 +5249,7 @@
   "text": "Backend Engineering",
   "size": 18,
   "large": false,
-  "ratio": 19.08,
+  "ratio": 19.07,
   "need": 4.5,
   "fg": [
    254,
@@ -5610,7 +5401,7 @@
   "text": "Professional Certificate",
   "size": 10,
   "large": false,
-  "ratio": 9.36,
+  "ratio": 9.38,
   "need": 4.5,
   "fg": [
    36,
@@ -5648,7 +5439,7 @@
   "text": "IBM RAG and Agentic AI",
   "size": 30,
   "large": true,
-  "ratio": 18.33,
+  "ratio": 18.36,
   "need": 3,
   "fg": [
    254,
@@ -5705,7 +5496,7 @@
   "text": "View certificate",
   "size": 13,
   "large": false,
-  "ratio": 9.5,
+  "ratio": 9.51,
   "need": 4.5,
   "fg": [
    182,
@@ -5724,7 +5515,7 @@
   "text": "R9W0JVDWR9WS",
   "size": 11,
   "large": false,
-  "ratio": 6.16,
+  "ratio": 6.15,
   "need": 4.5,
   "fg": [
    146,
@@ -5800,17 +5591,17 @@
   "text": "Everything back into one place — and an open",
   "size": 13,
   "large": false,
-  "ratio": 10.52,
+  "ratio": 9.93,
   "need": 4.5,
   "fg": [
-   36,
-   208,
-   234
+   35,
+   204,
+   229
   ],
   "bg": [
-   8,
-   12,
-   18
+   9,
+   14,
+   22
   ]
  },
  {
@@ -5819,17 +5610,17 @@
   "text": "Open to backend, AI engineering and technica",
   "size": 16,
   "large": false,
-  "ratio": 5.51,
+  "ratio": 5.45,
   "need": 4.5,
   "fg": [
    142,
    158,
-   166
+   167
   ],
   "bg": [
    7,
-   40,
-   59
+   41,
+   61
   ]
  },
  {
@@ -5838,7 +5629,7 @@
   "text": "keshav4118@gmail.com",
   "size": 15,
   "large": false,
-  "ratio": 9.64,
+  "ratio": 9.65,
   "need": 4.5,
   "fg": [
    218,
@@ -5866,7 +5657,7 @@
   ],
   "bg": [
    15,
-   54,
+   55,
    74
   ]
  },
@@ -5876,17 +5667,17 @@
   "text": "LinkedIn",
   "size": 10,
   "large": false,
-  "ratio": 6.39,
+  "ratio": 5.37,
   "need": 4.5,
   "fg": [
    154,
-   158,
-   161
+   170,
+   178
   ],
   "bg": [
-   18,
-   28,
-   35
+   15,
+   53,
+   73
   ]
  },
  {
@@ -5895,17 +5686,17 @@
   "text": "keshav-sharma",
   "size": 15,
   "large": false,
-  "ratio": 12.96,
+  "ratio": 12.12,
   "need": 4.5,
   "fg": [
+   217,
    219,
-   220,
    221
   ],
   "bg": [
    16,
-   24,
-   31
+   31,
+   41
   ]
  },
  {
@@ -5914,16 +5705,16 @@
   "text": "keshav4118",
   "size": 15,
   "large": false,
-  "ratio": 13.28,
+  "ratio": 13.2,
   "need": 4.5,
   "fg": [
+   218,
    219,
-   220,
-   220
+   219
   ],
   "bg": [
    15,
-   21,
+   22,
    28
   ]
  }

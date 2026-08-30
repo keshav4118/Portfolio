@@ -44,11 +44,11 @@ export default function Counter({
 
   return (
     <span ref={ref} className="tabular-nums">
-      <span className="sr-only">
+      <span className="sr-only" data-print-real>
         {to}
         {suffix}
       </span>
-      <span aria-hidden>
+      <span aria-hidden data-print-anim>
         {display}
         {suffix}
       </span>
