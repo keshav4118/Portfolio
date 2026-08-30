@@ -44,7 +44,7 @@ export default function About() {
                     <div className="font-display text-3xl font-semibold text-gradient sm:text-4xl">
                       <Counter to={s.value} suffix={s.suffix} />
                     </div>
-                    <div className="mt-2 text-[11px] uppercase leading-snug tracking-wider text-white/40">
+                    <div className="mt-2 text-[11px] uppercase leading-snug tracking-wider text-white/62">
                       {s.label}
                     </div>
                   </div>
@@ -79,7 +79,7 @@ export default function About() {
                   {education.map((e) => (
                     <li key={e.degree}>
                       <p className="text-sm font-medium text-white">{e.degree}</p>
-                      <p className="mt-0.5 text-[13px] text-white/45">
+                      <p className="mt-0.5 text-[13px] text-white/65">
                         {e.school} · {e.period}
                       </p>
                     </li>
@@ -94,7 +94,7 @@ export default function About() {
                   Based in
                 </h3>
                 <p className="mt-4 text-sm text-white">{profile.location}</p>
-                <p className="mt-1 text-[13px] text-white/45">{profile.openTo}</p>
+                <p className="mt-1 text-[13px] text-white/65">{profile.openTo}</p>
                 <div className="mt-5 flex gap-2">
                   {["Gurgaon", "Pune", "Indore", "Remote"].map((c, i) => (
                     <motion.span

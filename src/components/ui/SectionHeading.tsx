@@ -29,7 +29,7 @@ export default function SectionHeading({
           {index && (
             <span
               className="font-mono text-xs tracking-[0.24em]"
-              style={{ color: "var(--chapter)" }}
+              style={{ color: "var(--chapter-text)" }}
             >
               {index}
             </span>
@@ -41,7 +41,7 @@ export default function SectionHeading({
                 "linear-gradient(to right, var(--chapter), transparent)",
             }}
           />
-          <span className="font-mono text-xs uppercase tracking-[0.24em] text-white/45">
+          <span className="font-mono text-xs uppercase tracking-[0.24em] text-white/65">
             {eyebrow}
           </span>
         </div>
@@ -60,7 +60,7 @@ export default function SectionHeading({
               centered ? "" : "border-l-2 pl-4"
             }`}
             style={{
-              color: "rgb(var(--chapter-rgb) / 0.85)",
+              color: "var(--chapter-text)",
               borderColor: "rgb(var(--chapter-rgb) / 0.35)",
             }}
           >

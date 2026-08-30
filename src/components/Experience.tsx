@@ -66,9 +66,9 @@ export default function Experience() {
 
                   <p className="mt-1.5 text-sm text-white/50">
                     <span className="text-white/75">{job.company}</span>
-                    <span className="mx-2 text-white/20">·</span>
+                    <span className="mx-2 text-white/30">·</span>
                     {job.location}
-                    <span className="mx-2 text-white/20">·</span>
+                    <span className="mx-2 text-white/30">·</span>
                     <span className="font-mono text-[13px]">{job.period}</span>
                   </p>
 
@@ -85,7 +85,7 @@ export default function Experience() {
                     {job.tags.map((t) => (
                       <span
                         key={t}
-                        className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/45"
+                        className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/65"
                       >
                         {t}
                       </span>

@@ -20,6 +20,9 @@ export default function StoryProvider() {
     const root = document.documentElement;
     root.style.setProperty("--chapter", chapter.accent);
     root.style.setProperty("--chapter-rgb", chapter.accentRgb);
+    // text uses a lighter sibling so the chapter colour still clears 4.5:1
+    root.style.setProperty("--chapter-text", chapter.accentText);
+    root.style.setProperty("--chapter-text-rgb", chapter.accentTextRgb);
     root.dataset.chapter = chapter.id;
   }, [active]);
 

@@ -46,7 +46,7 @@ export default function Certifications() {
                     <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-glow-cyan">
                       Professional Certificate
                     </p>
-                    <p className="text-xs text-white/40">
+                    <p className="text-xs text-white/62">
                       {featured.issuer} · {featured.date}
                     </p>
                   </div>
@@ -79,7 +79,7 @@ export default function Certifications() {
                   >
                     View certificate
                   </a>
-                  <span className="font-mono text-[11px] text-white/30">
+                  <span className="font-mono text-[11px] text-white/55">
                     ID {featured.credentialId}
                   </span>
                 </div>
@@ -102,7 +102,7 @@ export default function Certifications() {
                     <div className="font-display text-2xl font-semibold text-gradient">
                       {s.v}
                     </div>
-                    <div className="text-[10px] uppercase tracking-wider text-white/35">
+                    <div className="text-[10px] uppercase tracking-wider text-white/58">
                       {s.l}
                     </div>
                   </motion.div>
@@ -127,7 +127,7 @@ export default function Certifications() {
                   <h3 className="text-[13px] font-medium leading-snug text-white/90">
                     {c.title}
                   </h3>
-                  <p className="mt-1 font-mono text-[10px] text-white/30">
+                  <p className="mt-1 font-mono text-[10px] text-white/55">
                     {c.date} · {c.credentialId}
                   </p>
                   <div className="mt-1.5 flex items-center gap-2.5 text-[11px]">
@@ -139,12 +139,12 @@ export default function Certifications() {
                     >
                       Verify
                     </a>
-                    <span className="text-white/15">·</span>
+                    <span className="text-white/25">·</span>
                     <a
                       href={c.file}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-white/40 transition hover:text-white/80"
+                      className="text-white/62 transition hover:text-white/80"
                     >
                       PDF
                     </a>
@@ -156,8 +156,8 @@ export default function Certifications() {
         </div>
 
         <Reveal delay={0.2}>
-          <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13px] text-white/35">
-            <span className="font-mono text-[11px] uppercase tracking-wider text-white/25">
+          <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-[13px] text-white/58">
+            <span className="font-mono text-[11px] uppercase tracking-wider text-white/55">
               Also completed
             </span>
             {alsoCompleted.map((c) => (

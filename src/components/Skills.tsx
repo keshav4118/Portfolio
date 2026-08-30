@@ -160,7 +160,7 @@ export default function Skills() {
           <Reveal delay={0.35}>
             <div className="glass relative flex h-full min-h-[180px] flex-col justify-between overflow-hidden rounded-2xl p-6">
               <div>
-                <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/35">
+                <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/58">
                   How I use it
                 </p>
                 <p className="mt-4 font-display text-lg leading-snug text-white/85">
@@ -188,7 +188,7 @@ export default function Skills() {
                   {[...techSphere, ...techSphere].map((t, i) => (
                     <span
                       key={`${t}-${i}`}
-                      className="whitespace-nowrap rounded-md bg-white/5 px-2.5 py-1 font-mono text-[11px] text-white/45"
+                      className="whitespace-nowrap rounded-md bg-white/5 px-2.5 py-1 font-mono text-[11px] text-white/65"
                     >
                       {t}
                     </span>

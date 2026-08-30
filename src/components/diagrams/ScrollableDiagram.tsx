@@ -49,7 +49,7 @@ export default function ScrollableDiagram({
       </div>
 
       {pannable && (
-        <p className="mt-2 font-mono text-[10px] text-white/25">
+        <p className="mt-2 font-mono text-[10px] text-white/55">
           Scroll to pan — the case study has it full width.
         </p>
       )}

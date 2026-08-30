@@ -72,7 +72,7 @@ function ProjectCard({
                     {project.category}
                   </span>
                   {project.featured && (
-                    <span className="rounded-full border border-white/12 px-2 py-0.5 font-mono text-[9px] uppercase tracking-wider text-white/45">
+                    <span className="rounded-full border border-white/12 px-2 py-0.5 font-mono text-[9px] uppercase tracking-wider text-white/65">
                       Featured
                     </span>
                   )}
@@ -80,7 +80,7 @@ function ProjectCard({
                 <h3 className="mt-2.5 font-display text-2xl font-semibold text-white">
                   {project.name}
                 </h3>
-                <p className="mt-1 text-sm text-white/45">{project.tagline}</p>
+                <p className="mt-1 text-sm text-white/65">{project.tagline}</p>
               </div>
             </div>
 
@@ -129,7 +129,7 @@ function ProjectCard({
               {project.metrics.map((m) => (
                 <div key={m.label} className="bg-ink-950/85 px-3 py-3.5 text-center">
                   <div className={`font-display text-lg font-semibold ${text}`}>{m.value}</div>
-                  <div className="mt-0.5 text-[10px] uppercase tracking-wider text-white/35">
+                  <div className="mt-0.5 text-[10px] uppercase tracking-wider text-white/58">
                     {m.label}
                   </div>
                 </div>
@@ -140,7 +140,7 @@ function ProjectCard({
               {project.stack.map((s) => (
                 <span
                   key={s}
-                  className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/45 transition-colors group-hover:border-white/14"
+                  className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/65 transition-colors group-hover:border-white/14"
                 >
                   {s}
                 </span>
@@ -168,7 +168,7 @@ function ProjectCard({
                 </a>
               )}
               {!project.links?.github && !project.links?.demo && (
-                <span className="font-mono text-[10.5px] text-white/25">
+                <span className="font-mono text-[10.5px] text-white/55">
                   {project.category === "Enterprise" || project.name === "AuditReady HRMS"
                     ? "Client codebase — private"
                     : "Private repository"}
@@ -195,14 +195,14 @@ function CaseStudyModal({ project, onClose }: { project: Project | null; onClose
             {project.category} · case study
           </span>
           <h3 className="mt-3 font-display text-3xl font-semibold text-white">{project.name}</h3>
-          <p className="mt-1.5 text-sm text-white/45">{project.tagline}</p>
+          <p className="mt-1.5 text-sm text-white/65">{project.tagline}</p>
 
           <p className="mt-6 text-[15px] leading-relaxed text-white/65">
             {project.caseStudy.context}
           </p>
 
           <div className="mt-8">
-            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/35">
+            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/58">
               The problem
             </h4>
             <p className="mt-3 text-[15px] leading-relaxed text-white/65">
@@ -212,7 +212,7 @@ function CaseStudyModal({ project, onClose }: { project: Project | null; onClose
 
           {project.diagram && (
             <div className="mt-8">
-              <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/35">
+              <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/58">
                 Architecture
               </h4>
               <div className="mt-3 rounded-xl border border-white/8 bg-ink-950/60 p-4">
@@ -222,7 +222,7 @@ function CaseStudyModal({ project, onClose }: { project: Project | null; onClose
           )}
 
           <div className="mt-8">
-            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/35">
+            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/58">
               Approach
             </h4>
             <ol className="mt-4 space-y-5">
@@ -244,10 +244,10 @@ function CaseStudyModal({ project, onClose }: { project: Project | null; onClose
 
           {project.demo && (
             <div className="mt-8">
-              <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/35">
+              <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/58">
                 Try it
               </h4>
-              <p className="mt-2 mb-3 text-[13px] text-white/35">
+              <p className="mt-2 mb-3 text-[13px] text-white/58">
                 A simulation of the real payload shapes — illustrative, not a live service.
               </p>
               <Demo demo={project.demo} />
@@ -255,7 +255,7 @@ function CaseStudyModal({ project, onClose }: { project: Project | null; onClose
           )}
 
           <div className="mt-8">
-            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/35">
+            <h4 className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/58">
               Outcome
             </h4>
             <ul className="mt-3 space-y-2.5">
@@ -272,7 +272,7 @@ function CaseStudyModal({ project, onClose }: { project: Project | null; onClose
 
           <div className="mt-8 flex flex-wrap gap-1.5 border-t border-white/8 pt-6">
             {project.stack.map((s) => (
-              <span key={s} className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/45">
+              <span key={s} className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/65">
                 {s}
               </span>
             ))}

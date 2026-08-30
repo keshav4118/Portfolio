@@ -20,6 +20,8 @@
   /* the live chapter accent — StoryProvider rewrites these as you scroll */
   --chapter: #22d3ee;
   --chapter-rgb: 34 211 238;
+  --chapter-text: #22d3ee;
+  --chapter-text-rgb: 34 211 238;
 
   --bg: #04040a;
   --fg: #e8e8f2;

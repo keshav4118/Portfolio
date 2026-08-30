@@ -142,7 +142,7 @@ export default function FlowDiagram({ flow, title }: { flow: Flow; title: string
             key={lane.row}
             x={4}
             y={y(lane.row) - 8}
-            fill="rgba(255,255,255,0.26)"
+            fill="rgba(255,255,255,0.55)"
             fontSize="9"
             fontFamily="var(--font-mono, monospace)"
             letterSpacing="1.4"
@@ -185,7 +185,7 @@ export default function FlowDiagram({ flow, title }: { flow: Flow; title: string
               x={(sx + ex) / 2}
               y={(sy + ey) / 2 - 6}
               textAnchor="middle"
-              fill="rgba(255,255,255,0.38)"
+              fill="rgba(255,255,255,0.62)"
               fontSize="8.5"
               fontFamily="var(--font-mono, monospace)"
             >
@@ -243,7 +243,7 @@ export default function FlowDiagram({ flow, title }: { flow: Flow; title: string
                   x={x(n.col) + nw / 2}
                   y={y(n.row) + 37}
                   textAnchor="middle"
-                  fill="rgba(255,255,255,0.38)"
+                  fill="rgba(255,255,255,0.62)"
                   fontSize="8.5"
                   fontFamily="var(--font-mono, monospace)"
                 >

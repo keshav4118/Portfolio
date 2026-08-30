@@ -15,7 +15,7 @@ const TONE: Record<NonNullable<TerminalLine["kind"]>, string> = {
   ok: "text-emerald-300",
   warn: "text-amber-300",
   err: "text-rose-300",
-  dim: "text-white/30",
+  dim: "text-white/55",
 };
 
 export default function Terminal({
@@ -57,10 +57,10 @@ export default function Terminal({
           <span className="h-2.5 w-2.5 rounded-full bg-amber-400/50" />
           <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/50" />
         </span>
-        <span className="ml-1.5 font-mono text-[11px] text-white/40">{title}</span>
+        <span className="ml-1.5 font-mono text-[11px] text-white/62">{title}</span>
         <button
           onClick={replay}
-          className="ml-auto rounded-md border border-white/10 px-2 py-1 font-mono text-[10px] text-white/45 transition hover:border-white/25 hover:text-white/80"
+          className="ml-auto rounded-md border border-white/10 px-2 py-1 font-mono text-[10px] text-white/65 transition hover:border-white/25 hover:text-white/80"
         >
           {done ? "Replay" : "Running…"}
         </button>

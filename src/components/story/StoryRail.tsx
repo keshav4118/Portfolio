@@ -54,7 +54,7 @@ export default function StoryRail({ active }: { active: number }) {
                 >
                   <span
                     className="font-mono text-[10px] tracking-[0.18em]"
-                    style={{ color: isActive ? c.accent : "rgba(255,255,255,0.4)" }}
+                    style={{ color: isActive ? c.accent : "rgba(255,255,255,0.62)" }}
                   >
                     {c.index}
                   </span>

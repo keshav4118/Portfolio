@@ -22,10 +22,10 @@ function Reader({ article, onClose }: { article: Article | null; onClose: () => 
         <article className="max-h-[82vh] overflow-y-auto px-7 py-8 sm:px-10 sm:py-10">
           <div className="flex flex-wrap items-center gap-2.5 font-mono text-[10.5px] uppercase tracking-[0.16em]">
             <span className={a.text}>{article.kicker}</span>
-            <span className="text-white/20">·</span>
-            <span className="text-white/35">{article.date}</span>
-            <span className="text-white/20">·</span>
-            <span className="text-white/35">{article.readingTime}</span>
+            <span className="text-white/30">·</span>
+            <span className="text-white/58">{article.date}</span>
+            <span className="text-white/30">·</span>
+            <span className="text-white/58">{article.readingTime}</span>
           </div>
 
           <h3 className="mt-4 font-display text-3xl font-semibold leading-tight text-white sm:text-[2.1rem]">
@@ -49,7 +49,7 @@ function Reader({ article, onClose }: { article: Article | null; onClose: () => 
                 ))}
                 {section.code && (
                   <div className="mt-4 overflow-hidden rounded-xl border border-white/10 bg-[#07070f]">
-                    <div className="border-b border-white/8 bg-white/[0.03] px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-wider text-white/30">
+                    <div className="border-b border-white/8 bg-white/[0.03] px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-wider text-white/55">
                       {section.code.lang}
                     </div>
                     <pre className="overflow-x-auto px-4 py-3.5 font-mono text-[12px] leading-[1.7] text-white/70">
@@ -65,7 +65,7 @@ function Reader({ article, onClose }: { article: Article | null; onClose: () => 
             {article.tags.map((t) => (
               <span
                 key={t}
-                className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/45"
+                className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[11px] text-white/65"
               >
                 {t}
               </span>
@@ -106,8 +106,8 @@ export default function Articles() {
 
                   <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em]">
                     <span className={a.text}>{article.kicker}</span>
-                    <span className="text-white/20">·</span>
-                    <span className="text-white/30">{article.readingTime}</span>
+                    <span className="text-white/30">·</span>
+                    <span className="text-white/55">{article.readingTime}</span>
                   </div>
 
                   <h3 className="mt-4 font-display text-xl font-semibold leading-snug text-white">
@@ -122,7 +122,7 @@ export default function Articles() {
                     {article.tags.slice(0, 3).map((t) => (
                       <span
                         key={t}
-                        className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[10.5px] text-white/40"
+                        className="rounded-md border border-white/8 bg-white/4 px-2 py-1 font-mono text-[10.5px] text-white/62"
                       >
                         {t}
                       </span>

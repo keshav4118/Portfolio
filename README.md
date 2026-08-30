@@ -56,6 +56,7 @@ always clears its contrast bar.
 ./start.sh prod         # production build, then serve it
 ./start.sh build        # production build only
 ./start.sh check        # lint + typecheck + build
+./start.sh contrast     # WCAG AA audit of text over the live 3D backdrop
 ./start.sh clean        # remove .next and node_modules
 ./start.sh deploy       # deploy to Vercel (production)
 ./start.sh help
@@ -198,6 +199,38 @@ Three.js rules taken from the same skill and enforced here:
 
 The full extracted constraint list, including what was rejected and why, is in the commit
 that introduced the story.
+
+## Contrast, and how it is checked
+
+Putting a live particle field behind text is the obvious way to make a portfolio
+unreadable, so contrast here is measured rather than eyeballed. A static colour check
+cannot do it — what sits behind a line of text is a moving scene composited under a
+scrim — so [`tools/contrast-audit.mjs`](tools/contrast-audit.mjs) measures the pixels a
+person actually sees:
+
+1. scroll to a section, let the chapter settle;
+2. freeze `requestAnimationFrame` so two captures are pixel-comparable;
+3. screenshot, then screenshot again with every glyph made transparent;
+4. the pixels that changed between the two **are** the glyphs — the strongest-delta
+   quarter are glyph cores rather than antialiased edges;
+5. contrast = the rendered glyph colour against the backdrop at those same pixels.
+
+```bash
+./start.sh contrast     # exits non-zero if anything is below AA
+```
+
+It reports 214 text runs across 8 sections × 2 viewports, and writes
+`reports/contrast.json`. The current state is **0 below AA**.
+
+The first run of this found 48 failures — and none of them were caused by the 3D. Every
+failing backdrop measured at luminance 0.002–0.024, essentially the base ink, so the
+per-chapter `presence` work had already done its job. The real cause was ordinary dim
+typography: `text-white/25` through `/45` on 10–13px text, where this near-black ground
+needs at least 50% white for 4.5:1. Raising that floor fixed 44 of them. The last four
+were the chapter beat line — `violet-500` and `fuchsia-500` are too dark for 13px text —
+so chapters now carry a lighter `accentText` sibling, published as `--chapter-text`, used
+wherever the accent becomes type while `--chapter` keeps the 500-level for borders,
+dots and gradients.
 
 ## Accessibility
 

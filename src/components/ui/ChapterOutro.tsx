@@ -19,13 +19,13 @@ export default function ChapterOutro({
   return (
     <Reveal delay={0.05}>
       <div className="mt-16 flex flex-col gap-4 border-t border-white/8 pt-8 sm:flex-row sm:items-center sm:justify-between">
-        <p className="max-w-xl text-[15px] leading-relaxed text-white/45">{line}</p>
+        <p className="max-w-xl text-[15px] leading-relaxed text-white/65">{line}</p>
         <a
           href={href}
           className="group inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2 font-mono text-[12px] transition-colors"
           style={{
             borderColor: "rgb(var(--chapter-rgb) / 0.32)",
-            color: "var(--chapter)",
+            color: "var(--chapter-text)",
           }}
         >
           {cta}

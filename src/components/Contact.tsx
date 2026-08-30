@@ -62,7 +62,7 @@ export default function Contact() {
   }
 
   const field =
-    "w-full rounded-xl border border-white/10 bg-white/4 px-4 py-3 text-sm text-white placeholder:text-white/28 outline-none transition focus:border-glow-cyan/50 focus:bg-white/6 focus:ring-2 focus:ring-glow-cyan/12";
+    "w-full rounded-xl border border-white/10 bg-white/4 px-4 py-3 text-sm text-white placeholder:text-white/55 outline-none transition focus:border-glow-cyan/50 focus:bg-white/6 focus:ring-2 focus:ring-glow-cyan/12";
 
   return (
     <section id="contact" className="relative overflow-hidden py-28 sm:py-36">
@@ -102,7 +102,7 @@ export default function Contact() {
                     </svg>
                   </span>
                   <span className="min-w-0">
-                    <span className="block font-mono text-[10px] uppercase tracking-[0.18em] text-white/35">
+                    <span className="block font-mono text-[10px] uppercase tracking-[0.18em] text-white/58">
                       {c.label}
                     </span>
                     <span className="block truncate text-[15px] text-white/85">
@@ -110,7 +110,7 @@ export default function Contact() {
                     </span>
                   </span>
                   <svg
-                    className="ml-auto h-4 w-4 shrink-0 text-white/20 transition-all group-hover:translate-x-0.5 group-hover:text-white/60"
+                    className="ml-auto h-4 w-4 shrink-0 text-white/30 transition-all group-hover:translate-x-0.5 group-hover:text-white/60"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="currentColor"
@@ -135,7 +135,7 @@ export default function Contact() {
               <h3 className="font-display text-xl font-semibold text-white">
                 Send a message
               </h3>
-              <p className="mt-1.5 text-[13px] text-white/40">
+              <p className="mt-1.5 text-[13px] text-white/62">
                 This opens your mail client with the message pre-filled.
               </p>
 
@@ -175,7 +175,7 @@ export default function Contact() {
                 {sent ? "Opening your mail client…" : "Send message"}
               </motion.button>
 
-              <p className="mt-4 text-center text-[12px] text-white/30">
+              <p className="mt-4 text-center text-[12px] text-white/55">
                 Prefer direct?{" "}
                 <a
                   href={`mailto:${profile.email}`}

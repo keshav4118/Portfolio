@@ -6,6 +6,7 @@
 #   ./start.sh prod         production build, then serve
 #   ./start.sh build        production build only
 #   ./start.sh check        lint + typecheck + build
+#   ./start.sh contrast     WCAG AA audit of text over the live 3D backdrop
 #   ./start.sh clean        remove .next and node_modules
 #   ./start.sh deploy       deploy to Vercel (production)
 #
@@ -104,6 +105,24 @@ case "$MODE" in
     ok "Lint, types and build all clean"
     ;;
 
+  contrast)
+    install_deps
+    if [[ ! -d node_modules/playwright ]]; then
+      die "The contrast audit needs Playwright:
+    npm i -D playwright && npx playwright install chromium"
+    fi
+    install_deps
+    say "Building"
+    npm run build
+    PORT_TO_USE="$(pick_port)"
+    npm run start -- --port "$PORT_TO_USE" >/dev/null 2>&1 &
+    SERVER_PID=$!
+    trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+    sleep 5
+    say "Auditing text contrast over the live WebGL backdrop"
+    node tools/contrast-audit.mjs "http://localhost:${PORT_TO_USE}"
+    ;;
+
   clean)
     say "Removing .next and node_modules"
     rm -rf .next node_modules
@@ -122,6 +141,6 @@ case "$MODE" in
     ;;
 
   *)
-    die "Unknown mode '$MODE'. Try: dev | prod | build | check | clean | deploy | help"
+    die "Unknown mode '$MODE'. Try: dev | prod | build | check | contrast | clean | deploy | help"
     ;;
 esac

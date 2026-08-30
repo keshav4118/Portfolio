@@ -41,7 +41,7 @@ export default function Testimonials() {
 
                 <figcaption className="mt-6 border-t border-white/8 pt-4">
                   <p className="text-sm font-medium text-white">{t.name}</p>
-                  <p className="mt-0.5 text-[13px] text-white/45">
+                  <p className="mt-0.5 text-[13px] text-white/65">
                     {t.role} · {t.company}
                   </p>
                   {t.source && (
