@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { navLinks, profile } from "@/data/site";
 
@@ -55,14 +56,14 @@ export default function Nav() {
         }`}
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8">
-          <a href="#home" className="group flex min-h-11 items-center gap-2.5">
+          <Link href="/" aria-label="Back to portfolio" className="group flex min-h-11 items-center gap-2.5">
             <span className="relative flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-glow-cyan to-glow-violet font-display text-sm font-bold text-ink-950">
               KS
             </span>
-            <span className="hidden font-display text-sm font-medium tracking-wide text-white/80 sm:block">
-              keshav<span className="text-glow-cyan">.</span>dev
+            <span className="font-display text-sm font-medium tracking-wide text-white/80">
+              ← Portfolio
             </span>
-          </a>
+          </Link>
 
           <ul className="hidden items-center gap-1 lg:flex">
             {navLinks.map((link) => {

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { projects, type Project } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
@@ -24,17 +25,16 @@ export default function MoreSystems() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           index="05"
-          eyebrow="More systems"
-          title="The rest of the work"
-          beat="The rest of the work, without the ceremony."
+          eyebrow="Portfolio"
+          title="Other projects"
         />
 
         <div className="mt-12 grid gap-4 sm:grid-cols-2">
           {more.map((p, i) => {
             const a = ACCENT[p.accent] ?? ACCENT.cyan;
             return (
-              <Reveal key={p.name} delay={i * 0.06}>
-                <div className="glass edge-glow relative flex h-full flex-col overflow-hidden rounded-2xl p-6">
+              <Reveal key={p.name} delay={(i % 2) * 0.05} className={i === more.length - 1 && i % 2 === 0 ? "sm:col-span-2" : undefined}>
+                <div id={p.diagram} className="glass edge-glow relative flex h-full scroll-mt-24 flex-col overflow-hidden rounded-2xl p-6">
                   <div className={`absolute inset-x-0 top-0 h-px bg-gradient-to-r ${a.line}`} />
 
                   <div className="flex items-baseline justify-between gap-3">
@@ -48,14 +48,18 @@ export default function MoreSystems() {
                     <p className="mt-2 font-mono text-[11.5px] fine:text-[10.5px] text-white/58">{p.status}</p>
                   )}
 
-                  <ul className="mt-4 flex flex-1 flex-wrap gap-x-4 gap-y-1.5">
-                    {p.metrics.map((m) => (
-                      <li key={m.label} className="text-[14px] fine:text-[13px] text-white/62">
-                        <span className={`font-display font-semibold ${a.text}`}>{m.value}</span>{" "}
-                        {m.label}
-                      </li>
-                    ))}
-                  </ul>
+                  {p.metrics.length === 0 ? (
+                    <p className="mt-4 flex-1 text-sm leading-relaxed text-white/75">{p.description}</p>
+                  ) : (
+                    <ul className="mt-4 flex flex-1 flex-wrap gap-x-4 gap-y-1.5">
+                      {p.metrics.map((m) => (
+                        <li key={m.label} className="text-[14px] fine:text-[13px] text-white/62">
+                          <span className={`font-display font-semibold ${a.text}`}>{m.value}</span>{" "}
+                          {m.label}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
 
                   <div className="mt-4 flex flex-wrap gap-1.5">
                     {p.stack.slice(0, 5).map((t) => (
@@ -69,13 +73,27 @@ export default function MoreSystems() {
                   </div>
 
                   <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-white/8 pt-4 text-[13px] fine:text-[12px]">
+                    {p.links?.writeup && (
+                      <Link href={p.links.writeup} className="inline-flex min-h-11 items-center text-amber-300 hover:underline">
+                        Read the case study
+                      </Link>
+                    )}
+                    {p.links?.demo === "/" ? (
+                      <Link href="/" className="inline-flex min-h-11 items-center text-white/75 hover:underline">
+                        Back to my homepage
+                      </Link>
+                    ) : p.links?.demo && (
+                      <a href={p.links.demo} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-white/75 hover:underline">
+                        Visit live site ↗
+                      </a>
+                    )}
                     {p.caseStudy && (
                       <button
                         onClick={() => setActive(p)}
                         className="inline-flex min-h-11 items-center font-medium transition hover:opacity-80 fine:min-h-0"
                         style={{ color: "var(--chapter-text)" }}
                       >
-                        Read the teardown
+                        Read the case study
                       </button>
                     )}
                     {p.links?.github && (
@@ -117,9 +135,8 @@ export default function MoreSystems() {
         )}
 
         <ChapterOutro
-          line="Shipping is one half. Knowing why it worked is the other."
           href="#writing"
-          cta="How I think"
+          cta="Engineering notes"
         />
       </div>
 

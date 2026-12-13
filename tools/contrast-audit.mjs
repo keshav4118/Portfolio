@@ -18,7 +18,7 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 
-const URL = process.argv[2] || 'http://localhost:3000';
+const auditUrl = new URL('/engineering', process.argv[2] || 'http://localhost:3000').href;
 
 const lin = (c) => { c /= 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
 const lum = ([r, g, b]) => 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
@@ -122,7 +122,7 @@ async function auditSection(page, scratch, label, sectionId, dpr) {
     const p = await ctx.newPage();
     const scratch = await ctx.newPage();
     await scratch.setContent('<body></body>');
-    await p.goto(URL, { waitUntil: 'load' });
+    await p.goto(auditUrl, { waitUntil: 'load' });
     await p.waitForTimeout(3500);
     for (const id of ['home', 'impact', 'experience', 'flagship', 'expansion', 'systems', 'writing', 'skills', 'certifications', 'contact']) {
       results.push(...(await auditSection(p, scratch, label, id, 2)));

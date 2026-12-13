@@ -171,10 +171,8 @@ export default function Expansion() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           index="04"
-          eyebrow="The expansion"
-          title="Systems that test systems — then systems that help build them"
-          beat="After scaling backend systems, I applied the same discipline to software delivery."
-          description="First QA automation, then agentic development workflows. Same instinct as the reconciliation work: make it measurable, make it auditable, prove it with tests."
+          eyebrow="Developer tools"
+          title="Testing and automation"
         />
 
         <div className="mt-14 space-y-6">
@@ -184,9 +182,8 @@ export default function Expansion() {
         </div>
 
         <ChapterOutro
-          line="Those three are the arc. The rest is the work that filled in around it."
           href="#systems"
-          cta="More systems"
+          cta="Other projects"
         />
       </div>
 

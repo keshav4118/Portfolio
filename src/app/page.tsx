@@ -1,21 +1,9 @@
-import Nav from "@/components/Nav";
-import Hero from "@/components/Hero";
-import Impact from "@/components/Impact";
-import Skills from "@/components/Skills";
-import Experience from "@/components/Experience";
-import Flagship from "@/components/Flagship";
-import Expansion from "@/components/Expansion";
-import MoreSystems from "@/components/MoreSystems";
-import Articles from "@/components/Articles";
-import Testimonials from "@/components/Testimonials";
-import Certifications from "@/components/Certifications";
-import Contact from "@/components/Contact";
-import Footer from "@/components/Footer";
-import StoryProvider from "@/components/story/StoryProvider";
-import { DepthProvider } from "@/components/depth/DepthContext";
-import SmoothScroll from "@/components/ui/SmoothScroll";
-import ScrollProgress from "@/components/ui/ScrollProgress";
-import { profile, certifications, education } from "@/data/site";
+import Image from "next/image";
+import Link from "next/link";
+import Introduction from "@/components/Introduction";
+import { Portfolio, StoreLink, StorePhoto } from "@/components/Portfolio";
+import styles from "@/components/portfolio.module.css";
+import { bancapp, certifications, education, himandi, portfolioSites, profile, reconsydeLinks, siteUrl } from "@/data/site";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -24,21 +12,10 @@ const jsonLd = {
   jobTitle: profile.title,
   email: `mailto:${profile.email}`,
   telephone: profile.phone,
-  url: "https://keshavsharma.vercel.app",
+  url: siteUrl,
   sameAs: [profile.linkedin, profile.github],
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Gurgaon",
-    addressCountry: "IN",
-  },
-  worksFor: {
-    "@type": "Organization",
-    name: "BancApp Automation Pvt Ltd",
-  },
-  alumniOf: education.map((e) => ({
-    "@type": "EducationalOrganization",
-    name: e.school,
-  })),
+  address: { "@type": "PostalAddress", addressLocality: "Gurgaon", addressCountry: "IN" },
+  alumniOf: education.map((e) => ({ "@type": "EducationalOrganization", name: e.school })),
   hasCredential: certifications.map((c) => ({
     "@type": "EducationalOccupationalCredential",
     name: c.title,
@@ -46,53 +23,121 @@ const jsonLd = {
     recognizedBy: { "@type": "Organization", name: "IBM" },
     identifier: c.credentialId,
   })),
-  knowsAbout: [
-    "Python",
-    "Django",
-    "FastAPI",
-    "Celery",
-    "PostgreSQL",
-    "ETL",
-    "LangGraph",
-    "RAG",
-    "DevSecOps",
-  ],
+  knowsAbout: ["E-commerce", "Python", "Django", "FastAPI", "Celery", "PostgreSQL", "ETL", "LangGraph", "RAG", "DevSecOps"],
 };
 
 export default function Home() {
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <a
-        href="#impact"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[90] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink-950"
-      >
-        Skip to content
-      </a>
-
-      <DepthProvider>
-      <SmoothScroll />
-      <ScrollProgress />
-      <StoryProvider />
-      <Nav />
-      <main className="relative z-10">
-        <Hero />
-        <Impact />
-        <Experience />
-        <Testimonials />
-        <Flagship />
-        <Expansion />
-        <MoreSystems />
-        <Articles />
-        <Skills />
-        <Certifications />
-        <Contact />
-      </main>
-      <Footer />
-      </DepthProvider>
-    </>
+    <Portfolio>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <Introduction />
+      <section id="work" aria-labelledby="work-title">
+        <h2 id="work-title" className={styles.rule}>Selected work</h2>
+        <article className={styles.feature}>
+          <Link href={himandi.links.writeup} aria-label="Read the HIM&I case study">
+            <StorePhoto />
+          </Link>
+          <div>
+            <p className={styles.label}>Online store · India</p>
+            <h3>{himandi.name}</h3>
+            <p>{himandi.description}</p>
+            <div className={styles.actions}>
+              <Link className={styles.button} href={himandi.links.writeup}>
+                Read the case study <span aria-hidden="true">→</span>
+              </Link>
+              <StoreLink />
+            </div>
+          </div>
+        </article>
+        <div className={styles.pair} id="portfolios">
+          {portfolioSites.map(({ preview, name, tagline, description, links }) => (
+            <article key={preview}>
+              <fieldset className={styles.preview}>
+                <legend className="sr-only">{name} portfolio preview</legend>
+                <div className={styles.screens}>
+                  <Image className={styles.desktop} src={`/${preview}-desktop.jpg`} alt={`${name}’s portfolio on desktop`}
+                    width={1440} height={860} sizes="(max-width: 760px) 90vw, (max-width: 1260px) 44vw, 535px" />
+                  <Image className={styles.phone} src={`/${preview}-phone.jpg`} alt={`${name}’s portfolio on a phone`}
+                    width={390} height={844} sizes="200px" />
+                </div>
+                <div className={styles.devices}>
+                  <label><input type="radio" name={preview} value="desktop" defaultChecked />Desktop</label>
+                  <label><input type="radio" name={preview} value="phone" />Phone</label>
+                </div>
+              </fieldset>
+              <p className={styles.label}>{tagline}</p>
+              <h3>{name}</h3>
+              <p>{description}</p>
+              <div className={styles.actions}>
+                {links.demo === "/" ? (
+                  <Link className={styles.link} href="/engineering" prefetch={false}>
+                    Explore the engineering side <span aria-hidden="true">→</span>
+                  </Link>
+                ) : (
+                  <a className={styles.link} href={links.demo} target="_blank" rel="noopener noreferrer">
+                    Visit Rajat’s portfolio <span aria-hidden="true">↗</span>
+                  </a>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
+        <div className={styles.pair}>
+          <article>
+            <a href={bancapp.links.demo} target="_blank" rel="noopener noreferrer">
+              <Image src="/bancapp.jpg" width={1440} height={860} sizes="(max-width: 760px) 90vw, (max-width: 1260px) 44vw, 535px"
+                alt="BancApp Automation homepage with links to services and a quote request" />
+            </a>
+            <p className={styles.label}>Company website</p>
+            <h3>{bancapp.name}</h3>
+            <p>{bancapp.description}</p>
+            <div className={styles.actions}>
+              <a className={styles.link} href={bancapp.links.demo} target="_blank" rel="noopener noreferrer">
+                Visit BancApp <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+          <article>
+            <Link href="/engineering#flagship" prefetch={false}>
+              <Image src="/reconsyde-systems.png" width={2084} height={1126} sizes="(max-width: 760px) 90vw, (max-width: 1260px) 44vw, 535px"
+                alt="ReconSyde connects bank statements, payment systems and accounting records" />
+            </Link>
+            <p className={styles.label}>Financial software</p>
+            <h3>ReconSyde</h3>
+            <p>
+              At BancApp, I helped build software that matched more than 10 million
+              transactions a day against bank records. Our team cut manual
+              reconciliation work by 70%.
+            </p>
+            <div className={styles.actions}>
+              <Link className={styles.link} href="/engineering#flagship" prefetch={false}>
+                See my work <span aria-hidden="true">→</span>
+              </Link>
+              <a className={styles.link} href={reconsydeLinks.demo} target="_blank" rel="noopener noreferrer">
+                Visit ReconSyde <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section className={styles.about} id="about">
+        <h2>About me</h2>
+        <div>
+          <p>
+            I joined BancApp Automation as a junior developer in 2021
+            and went on to lead a team of six engineers there. We worked on financial
+            software, where even a small mistake could take hours to untangle.
+          </p>
+          <p>
+            When someone asks me to build a new tool, I like to see how they do
+            the job today. Sometimes the most useful thing I can build is a single
+            screen that replaces three spreadsheets.
+          </p>
+          <Link className={styles.link} href="/engineering" prefetch={false}>
+            Engineering projects and experience <span aria-hidden="true">→</span>
+          </Link>
+        </div>
+      </section>
+    </Portfolio>
   );
 }

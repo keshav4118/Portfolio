@@ -155,43 +155,6 @@ export const FLOWS: Record<DiagramKey, Flow> = {
   },
 
   /* ---------------------------------------------------------------------- */
-  leados: {
-    lanes: [
-      { row: 0, label: "collect" },
-      { row: 1, label: "resolve" },
-      { row: 2, label: "score" },
-    ],
-    nodes: [
-      { id: "cells", label: "Geo cells", sub: "overlapping grid", col: 0, row: 0, kind: "source" },
-      { id: "collect", label: "Collector", sub: "resumable", col: 1, row: 0, kind: "process" },
-      { id: "ckpt", label: "Checkpoint", sub: "per cell", col: 2, row: 0, kind: "store" },
-      { id: "obs", label: "Observations", sub: "11,921 raw", col: 3, row: 0, kind: "store" },
-
-      { id: "dedup", label: "Multi-key dedup", sub: "id · name · phone", col: 0, row: 1, kind: "process" },
-      { id: "haversine", label: "Haversine gate", sub: "exact 100 km", col: 1, row: 1, kind: "gate" },
-      { id: "biz", label: "Businesses", sub: "2,981 retained", col: 2, row: 1, kind: "store" },
-      { id: "audit", label: "Homepage audit", sub: "listed sites only", col: 3, row: 1, kind: "process" },
-
-      { id: "score", label: "Gap scoring", sub: "evidence-linked", col: 0, row: 2, kind: "process" },
-      { id: "verify", label: "Verification", sub: "freshness policy", col: 1, row: 2, kind: "gate" },
-      { id: "report", label: "Opportunity report", sub: "Excel + brief", col: 2, row: 2, span: 2, kind: "output" },
-    ],
-    edges: [
-      { from: "cells", to: "collect" },
-      { from: "collect", to: "ckpt" },
-      { from: "ckpt", to: "collect", label: "resume", back: true, dashed: true },
-      { from: "ckpt", to: "obs" },
-      { from: "obs", to: "dedup" },
-      { from: "dedup", to: "haversine" },
-      { from: "haversine", to: "biz" },
-      { from: "biz", to: "audit" },
-      { from: "audit", to: "score" },
-      { from: "score", to: "verify" },
-      { from: "verify", to: "report" },
-    ],
-  },
-
-  /* ---------------------------------------------------------------------- */
   tradesage: {
     lanes: [
       { row: 0, label: "signal" },

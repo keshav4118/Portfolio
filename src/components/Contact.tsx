@@ -93,9 +93,8 @@ export default function Contact() {
         <SectionHeading
           index="09"
           eyebrow="Contact"
-          title="Let's build something solid"
-          description="Open to backend, applied-AI and technical-lead roles. Gurgaon, India — open to relocation and remote. The fastest route is email."
-          beat="Everything back into one place — and an open line."
+          title="Get in touch"
+          description="Email me about a project or a role in backend development, applied AI or technical leadership."
         />
 
         <div className="mt-16 grid gap-5 lg:grid-cols-[1fr_1.1fr]">

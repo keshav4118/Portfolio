@@ -162,10 +162,9 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 1.3 }}
             className="mt-6 max-w-xl text-[15px] leading-relaxed text-white/55 sm:text-base"
           >
-            {profile.headline} Reconciliation at{" "}
-            <strong className="font-semibold text-white/90">10M+ transactions a day</strong>,
-            ETL pipelines tripled in throughput, and AI agent workflows that stay
-            auditable end to end.
+            {profile.headline} We built software that checked{" "}
+            <strong className="font-semibold text-white/90">10M+ transactions a day</strong>{" "}
+            and kept a record of each match.
           </motion.p>
 
           <motion.div
@@ -178,10 +177,10 @@ export default function Hero() {
               href="#flagship"
               className="group relative overflow-hidden rounded-full bg-gradient-to-r from-glow-cyan to-glow-violet px-6 py-3 text-sm font-semibold text-ink-950 transition-transform hover:scale-[1.03]"
             >
-              <span className="relative z-10">Explore the flagship</span>
+              <span className="relative z-10">See ReconSyde</span>
               <span className="absolute inset-0 translate-y-full bg-white transition-transform duration-300 group-hover:translate-y-0" />
               <span data-print-hide className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                Explore the flagship
+                See ReconSyde
               </span>
             </a>
 
