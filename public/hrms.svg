@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+  <title>A payslip change is traced to a rule and a second reviewer</title>
+  <rect width="720" height="430" fill="#f4cead"/>
+  <g fill="#fffdf4" stroke="#4d3127" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-8 242 217)">
+      <rect x="121" y="54" width="281" height="322" rx="8" fill="#cc7952"/>
+      <rect x="94" y="41" width="281" height="322" rx="8"/>
+      <path d="M125 121h219m-219 157h219"/>
+      <path d="M130 158h98m59 0h49m-206 37h64m93 0h49M130 315h80m77 0h49" stroke="#baaaa0" stroke-width="11"/>
+      <rect x="118" y="215" width="230" height="44" rx="6" fill="#ffe393" stroke="none"/>
+      <path d="M287 237h49" stroke-width="9"/>
+      <g fill="#4d3127" stroke="none" font-family="Georgia,serif">
+        <text x="126" y="101" font-size="44">Payslip</text>
+        <text x="127" y="244" font-size="24">Deduction</text>
+      </g>
+    </g>
+    <path d="M341 224h61q32 0 32-32v-49h34m-34 49v102h34" fill="none"/>
+    <circle cx="341" cy="224" r="9" fill="#e27943"/>
+    <g transform="translate(475 82)">
+      <rect x="6" y="7" width="162" height="111" rx="19" fill="#4d3127"/>
+      <rect width="162" height="111" rx="19"/>
+      <path d="M48 28h64M48 44h64M48 60h64M68 21v14m30 2v14M77 53v14"/>
+    </g>
+    <g transform="translate(475 233)">
+      <rect x="6" y="7" width="162" height="111" rx="19" fill="#4d3127"/>
+      <rect width="162" height="111" rx="19" fill="#b8dcc7"/>
+      <path d="M38 64q24-31 48 0M97 45l10 10 18-23" fill="none"/>
+      <circle cx="62" cy="33" r="14"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="22" fill="#4d3127">
+    <text x="556" y="175">Pay rule</text><text x="556" y="326">Reviewer</text>
+  </g>
+</svg>

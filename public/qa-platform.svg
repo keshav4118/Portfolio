@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+  <title>Test run: checks from a spreadsheet, with a screenshot of the failed step</title>
+  <rect width="720" height="430" fill="#c5e2d4"/>
+  <g stroke="#203d36" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-5 288 200)">
+      <rect x="83" y="72" width="406" height="270" rx="16" fill="#203d36"/>
+      <rect x="74" y="61" width="406" height="270" rx="16" fill="#fffdf5"/>
+      <path d="M74 122V77q0-16 16-16h374q16 0 16 16v45Z" fill="#34755e"/>
+      <path d="M75 175h404M75 228h404M75 281h404M143 122v208M358 122v208" stroke-width="2" stroke="#94ab9a"/>
+      <g fill="#203d36" font-family="Arial,sans-serif" font-size="23" stroke="none">
+        <text x="105" y="101" font-size="24" font-weight="bold" fill="#fffdf5">Checkout tests</text>
+        <text x="164" y="157">Add to cart</text><text x="164" y="210">Apply coupon</text>
+        <text x="164" y="263">Pay now</text><text x="164" y="315">Receipt</text>
+      </g>
+      <path d="m99 147 8 8 14-16m-22 61 8 8 14-16" fill="none" stroke="#378061" stroke-width="6"/>
+      <path d="m101 245 16 16m0-16-16 16" stroke="#c24022" stroke-width="6"/>
+      <path d="M101 305h16"/>
+    </g>
+    <g transform="rotate(6 520 262)">
+      <rect x="382" y="166" width="267" height="198" rx="14" fill="#203d36"/>
+      <rect x="373" y="156" width="267" height="198" rx="14" fill="#fffaf1"/>
+      <path d="M373 197h267M399 176h1m15 0h1m15 0h1" stroke-width="5"/>
+      <path d="M403 229h137m-137 21h92" stroke="#9aab9e" stroke-width="9"/>
+      <rect x="402" y="278" width="158" height="47" rx="11" fill="#fba788"/>
+      <text x="481" y="309" text-anchor="middle" stroke="none" fill="#203d36" font-family="Arial,sans-serif" font-size="22" font-weight="bold">Pay now</text>
+      <path d="m538 303 13 61 13-22 24-4Z" fill="#ffdc76"/>
+    </g>
+    <path d="m584 105 14-36m14 56 36-15m-94-7-12-23" fill="none"/>
+  </g>
+</svg>

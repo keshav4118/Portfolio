@@ -32,7 +32,7 @@ function ExpansionCard({
 
   return (
     <Reveal delay={index * 0.1}>
-      <article className="glass edge-glow relative overflow-hidden rounded-2xl p-7 sm:p-9">
+      <article id={project.diagram} className="glass edge-glow relative scroll-mt-24 overflow-hidden rounded-2xl p-7 sm:p-9">
         <div className={`absolute inset-x-0 top-0 h-px bg-gradient-to-r ${a.line}`} />
 
         {project.arc && (

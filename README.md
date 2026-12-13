@@ -11,6 +11,11 @@
   homepage. The engineering page shows matching and analysis examples from
   [ReconSyde’s product page](https://www.reconsyde.io/reconcilation.html),
   not screenshots of a signed-in client environment.
+  The `#software` section introduces QA Automation Platform, Autonomous AI
+  Development Pipeline, AuditReady HRMS and DevSecOps Pipeline. Each uses
+  the project's `homepage` copy and links to its matching engineering card
+  using the `diagram` key in `src/data/site.ts`. The four matching SVGs in
+  `public/` are original workflow illustrations, not customer screenshots.
 - `/work/himandi`: the [HIM&I](https://www.himandi.in/) shop, inventory and payment
   case study. The photo is the store’s public [banner](https://www.himandi.in/hero/hero-banner.jpg),
   served locally to avoid a dependency on the store at page load.

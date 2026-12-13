@@ -247,6 +247,8 @@ export type Project = {
   arc?: string;
   /** architecture diagram rendered inline inside the card */
   diagram?: DiagramKey;
+  /** Plain-language introduction for selected engineering work on the homepage. */
+  homepage?: { label: string; summary: string; link: string };
   /** interactive widget shown in the deep-dive modal */
   demo?: DemoKey;
   links?: { github?: string; demo?: string; writeup?: string };
@@ -378,6 +380,11 @@ export const projects: Project[] = [
   {
     tier: "expansion",
     name: "QA Automation Platform",
+    homepage: {
+      label: "Software testing",
+      summary: "The analysts I worked with already wrote their tests in Excel. I built a tool that runs those tests straight from the spreadsheet and shows exactly where a check failed, with screenshots.",
+      link: "See how a test runs",
+    },
     status: "Internal platform · in use",
     ownership: ["Platform architecture", "Excel → JSON test compiler", "Plugin execution engine", "Evidence and release gating"],
     tagline: "Configuration-driven black-box QA",
@@ -428,7 +435,12 @@ export const projects: Project[] = [
   },
   {
     tier: "expansion",
-    name: "Autonomous Dev Pipeline",
+    name: "Autonomous AI Development Pipeline",
+    homepage: {
+      label: "AI workflow · Prototype",
+      summary: "How far can a short product brief take you? I built a prototype where eight AI agents share the work of planning, building and testing an app. If they get stuck, they stop for a human review.",
+      link: "See how the agents work together",
+    },
     status: "Prototype · applied AI",
     ownership: ["Graph design", "Agent contracts", "File-ownership protection", "Self-healing fix loop"],
     tagline: "Multi-agent software factory",
@@ -478,6 +490,11 @@ export const projects: Project[] = [
   {
     tier: "more",
     name: "AuditReady HRMS",
+    homepage: {
+      label: "HR and payroll",
+      summary: "When someone asks why a deduction changed, payroll staff can trace it back to the figures and rules used on that payslip. I also built in a second person’s approval for every change.",
+      link: "Follow a payroll change",
+    },
     status: "Product build · private repository",
     tagline: "Payroll-first HRMS for regulated fintech",
     description:
@@ -570,6 +587,11 @@ export const projects: Project[] = [
   {
     tier: "more",
     name: "DevSecOps Pipeline",
+    homepage: {
+      label: "Release security",
+      summary: "Our team used to collect security reports by hand before each release. I brought seven scanners into one workflow that flags critical issues and cuts manual audit work by 80%.",
+      link: "See the release checks",
+    },
     status: "Production · internal tooling",
     tagline: "Single gated CI/CD security lane",
     description:

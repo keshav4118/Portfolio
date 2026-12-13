@@ -3,7 +3,7 @@ import Link from "next/link";
 import Introduction from "@/components/Introduction";
 import { Portfolio, StoreLink, StorePhoto } from "@/components/Portfolio";
 import styles from "@/components/portfolio.module.css";
-import { bancapp, certifications, education, himandi, portfolioSites, profile, reconsydeLinks, siteUrl } from "@/data/site";
+import { bancapp, certifications, education, himandi, portfolioSites, profile, projects, reconsydeLinks, siteUrl } from "@/data/site";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -32,7 +32,10 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Introduction />
       <section id="work" aria-labelledby="work-title">
-        <h2 id="work-title" className={styles.rule}>Selected work</h2>
+        <div className={styles.index}>
+          <h2 id="work-title" className={styles.rule}>Selected work</h2>
+          <a href="#software" className={styles.link}>Software &amp; automation <span aria-hidden="true">↓</span></a>
+        </div>
         <article className={styles.feature}>
           <Link href={himandi.links.writeup} aria-label="Read the HIM&I case study">
             <StorePhoto />
@@ -118,6 +121,22 @@ export default function Home() {
               </a>
             </div>
           </article>
+        </div>
+        <div className={`${styles.pair} ${styles.tools}`} id="software">
+          {projects.map(({ name, diagram, homepage }) => homepage && diagram && (
+            <article key={diagram}>
+              <Image src={`/${diagram}.svg`} width={720} height={430} unoptimized
+                alt={`Workflow illustration for ${name}`} />
+              <p className={styles.label}>{homepage.label}</p>
+              <h3>{name}</h3>
+              <p>{homepage.summary}</p>
+              <div className={styles.actions}>
+                <Link className={styles.link} href={`/engineering#${diagram}`} prefetch={false}>
+                  {homepage.link} <span aria-hidden="true">→</span>
+                </Link>
+              </div>
+            </article>
+          ))}
         </div>
       </section>
       <section className={styles.about} id="about">

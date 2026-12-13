@@ -5,6 +5,44 @@ import { chromium } from "playwright";
 const baseURL = process.argv[2] || "http://127.0.0.1:4176";
 const browser = await chromium.launch();
 const rajat = "https://rajat-rathore-portfolio.netlify.app/";
+const software = [
+  ["QA Automation Platform", "qa-platform"],
+  ["Autonomous AI Development Pipeline", "agents"],
+  ["AuditReady HRMS", "hrms"],
+  ["DevSecOps Pipeline", "devsecops"],
+];
+
+async function checkSoftware(page, width) {
+  const cards = page.locator("#software article");
+  assert.equal(await cards.count(), software.length);
+  assert.match(await page.locator("#software").innerText(), /prototype/i);
+  for (const [name, id] of software) {
+    const card = cards.filter({ has: page.getByRole("heading", { name, exact: true }) });
+    const image = card.getByRole("img", { name: "Workflow illustration for " + name });
+    assert.equal(await image.getAttribute("src"), "/" + id + ".svg");
+    assert.ok(await image.isVisible());
+    const link = card.getByRole("link");
+    assert.equal(await link.getAttribute("href"), "/engineering#" + id);
+    if (width !== 390 && width !== 1440) continue;
+    if (width === 390) await link.tap();
+    else await link.click();
+    await page.waitForURL("**/engineering#" + id);
+    const target = page.locator("#" + id);
+    await target.getByRole("heading", { name, exact: true }).waitFor();
+    await page.waitForFunction(key => {
+      const rect = document.getElementById(key).querySelector("h3").getBoundingClientRect();
+      return rect.top >= 0 && rect.bottom <= innerHeight;
+    }, id, { timeout: 5000 });
+    await target.getByRole("button", { name: /case study/i }).click();
+    const dialog = page.getByRole("dialog", { name: name + " case study" });
+    await dialog.getByRole("heading", { name: "Outcome" }).waitFor();
+    await page.keyboard.press("Escape");
+    await dialog.waitFor({ state: "hidden" });
+    await page.goBack();
+    await page.waitForURL(new URL("/", baseURL).href);
+  }
+  console.log(`Software project links${width === 390 || width === 1440 ? " and case studies" : ""} passed at ${width}px`);
+}
 
 async function checkPreviews(page, width) {
   for (const name of ["Rajat Rathore", "Keshav Sharma"]) {
@@ -60,7 +98,7 @@ try {
       assert.equal(await page.getByRole("link", { name }).getAttribute("href"), url);
     }
     assert.equal(await page.getByRole("link", { name: "Visit Rajat’s portfolio" }).getAttribute("href"), rajat);
-    assert.equal(await page.locator("main img").count(), 7);
+    assert.equal(await page.locator("main img").count(), 7 + software.length);
     for (const img of await page.getByRole("main").getByRole("img").all()) {
       await img.scrollIntoViewIfNeeded();
       await img.evaluate(el => el.decode());
@@ -68,6 +106,7 @@ try {
     assert.equal(await page.locator("script[type='application/ld+json']").first().evaluate(el => "worksFor" in JSON.parse(el.textContent)), false);
     await review("home");
     await checkPreviews(page, width);
+    await checkSoftware(page, width);
     await page.getByRole("link", { name: "Read the case study", exact: true }).click();
     await page.waitForURL("**/work/himandi");
     await review("himandi");
@@ -144,6 +183,10 @@ try {
   assert.ok(await plain.getByRole("img", { name: "Rajat Rathore’s portfolio on a phone" }).isVisible());
   await plain.getByRole("link", { name: "Projects", exact: true }).click();
   await plain.waitForURL("**/#work");
+  await plain.getByRole("link", { name: "Software & automation" }).click();
+  await plain.waitForURL("**/#software");
+  await plain.locator("#software article").first().waitFor();
+  assert.equal(await plain.locator("#software img").count(), software.length);
   console.log("Preview and project navigation without JavaScript passed");
 } finally {
   await browser.close();

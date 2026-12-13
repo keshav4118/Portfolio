@@ -76,7 +76,9 @@
   letter-spacing: .12em;
   line-height: 1.5;
 }
-.rule { display: flex; gap: 1rem; align-items: center; }
+.index { display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: center; }
+.index .link { font-size: .96rem; }
+.rule { display: flex; flex: 1; min-width: 10rem; gap: 1rem; align-items: center; }
 .rule::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .paper .label { color: var(--accent); }
 .feature {
@@ -108,6 +110,10 @@
 .pair h3 { margin-block: .65rem 1rem; }
 .pair p { font-size: 1.08rem; }
 .pair .actions { margin-top: auto; padding-top: 1rem; }
+.pair.tools { border-top: none; padding-top: 0; row-gap: 2rem; }
+.tools article { border-top: 1px solid var(--line); padding-top: 2rem; }
+.tools article > img { width: 100%; height: auto; border-radius: 14px; margin-bottom: 1.5rem; }
+.tools h3 { font-size: clamp(1.85rem, 3vw, 2.55rem); text-wrap: balance; }
 .preview { width: 100%; min-width: 0; margin: 0 0 1.25rem; padding: 0; border: none; }
 .screens {
   position: relative;

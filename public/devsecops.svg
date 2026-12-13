@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430">
+  <title>Seven security checks feed a single release gate</title>
+  <rect width="720" height="430" fill="#bfdbea"/>
+  <defs>
+    <g id="scan">
+      <rect x="78" y="-15" width="151" height="30" rx="15" fill="#fffef4"/>
+      <circle cx="96" r="6" stroke="none" fill="#246c66"/>
+      <path d="M116 0h59" stroke="#769da9" stroke-width="6"/>
+      <path d="m196 0 5 5 10-12" fill="none"/>
+    </g>
+  </defs>
+  <g stroke="#1f3448" stroke-linejoin="round" stroke-width="4" stroke-linecap="round">
+    <path d="M214 77h37c58 0 40 138 114 138M214 123h37c48 0 55 92 114 92M214 169h37c47 0 45 46 114 46M214 215h185M214 261h37c47 0 45-46 114-46M214 307h37c48 0 55-92 114-92M214 353h37c58 0 40-138 114-138" fill="none"/>
+    <use href="#scan" y="77"/><use href="#scan" y="123"/><use href="#scan" y="169"/>
+    <use href="#scan" y="215"/><use href="#scan" y="261"/><use href="#scan" y="307"/><use href="#scan" y="353"/>
+    <path d="M383 113Q452 108 509 63Q562 108 635 113V203Q635 301 509 358Q383 301 383 203Z" fill="#1f3448"/>
+    <path d="M372 102Q441 97 498 52Q551 97 624 102V192Q624 290 498 347Q372 290 372 192Z" fill="#fffdf3"/>
+    <path d="M395 121Q453 113 498 82Q543 113 601 121V192Q601 273 498 321Q395 273 395 192Z" fill="#83c4ad"/>
+    <path d="m452 196 32 32 63-71" stroke-width="18" fill="none"/>
+    <path d="M620 65l21-25m-8 44 32-6m-78-21 1-28"/>
+  </g>
+  <text x="505" y="396" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#1f3448">Release gate</text>
+</svg>
