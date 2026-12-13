@@ -13,7 +13,7 @@ export default function PortfolioImage() {
     }}>
       <div style={{ fontSize: 32, color: "#a04423" }}>Software developer · India</div>
       <div style={{ fontSize: 110, letterSpacing: -5, margin: "30px 0" }}>{profile.name}</div>
-      <div style={{ fontSize: 48 }}>Online stores and business software</div>
+      <div style={{ fontSize: 48 }}>Websites and business software</div>
     </div>,
     size,
   );

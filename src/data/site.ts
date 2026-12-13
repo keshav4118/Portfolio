@@ -78,7 +78,7 @@ export const skillGroups: SkillGroup[] = [
       { core: true, name: "Python", icon: "python", use: "Primary language for five years — reconciliation engines, ETL, agents." },
       { core: true, name: "Django", icon: "django", use: "Split a REST monolith into 15+ domain apps: auth, audit, workflow, reporting." },
       { name: "DRF", icon: "django", use: "Versioned REST contracts with RBAC across 50+ roles and throttled auth." },
-      { core: true, name: "FastAPI", icon: "fastapi", use: "Async services for the QA platform and LeadOS, typed end-to-end with Pydantic." },
+      { core: true, name: "FastAPI", icon: "fastapi", use: "Async services for the QA platform with Pydantic request and response models." },
       { core: true, name: "Celery", icon: "celery", use: "Queue orchestration for 10M+ daily reconciliations and summary rebuilds." },
       { name: "Pydantic", icon: "pydantic", use: "Schema contracts between the Excel parser and the execution engine." },
       { core: true, name: "SQLAlchemy", icon: "sqlalchemy", use: "Core-level bulk loads and staging-table merges outside the Django ORM." },
@@ -138,7 +138,7 @@ export const skillGroups: SkillGroup[] = [
     accent: "amber",
     skills: [
       { core: true, name: "React", icon: "react", use: "Generated frontend scaffolds and the roadmap tracker's 13 views." },
-      { core: true, name: "Next.js", icon: "nextdotjs", use: "App Router frontends for the QA platform, HRMS and LeadOS." },
+      { core: true, name: "Next.js", icon: "nextdotjs", use: "App Router frontends for this site, HIM&I and the HR platform." },
       { core: true, name: "TypeScript", icon: "typescript", use: "Typed API clients so a backend contract change breaks the build." },
       { name: "Angular", icon: "angular", use: "45 shared components and 18 D3 chart types in the ReconSyde console." },
       { name: "Tailwind CSS", icon: "tailwindcss", use: "Token-driven design systems — including this site." },
@@ -215,11 +215,10 @@ export type DiagramKey =
   | "qa-platform"
   | "agents"
   | "hrms"
-  | "leados"
   | "tradesage"
   | "devsecops";
 
-export type DemoKey = "reconsyde-json" | "leados-json" | "qa-terminal" | "roadmap-terminal";
+export type DemoKey = "reconsyde-json" | "qa-terminal" | "roadmap-terminal";
 
 /**
  * Tier drives hierarchy, not just ordering:
@@ -301,9 +300,31 @@ export const reconsydeLinks = {
   examples: "https://www.reconsyde.io/reconcilation.html",
 };
 
+export const portfolioSites = [
+  {
+    name: "Rajat Rathore",
+    tagline: "Digital marketing portfolio",
+    description: "I built Rajat’s site around a 3D character. As you scroll, the focus shifts from his introduction to the campaigns he’s worked on. I deployed the site on Netlify.",
+    links: { demo: "https://rajat-rathore-portfolio.netlify.app/" },
+    stack: ["3D animation", "Netlify"],
+    preview: "rajat",
+  },
+  {
+    name: "Keshav Sharma",
+    tagline: "My portfolio",
+    description: "My old homepage opened with a list of technologies. This time I started with the work. If you’re curious about how I built it, the engineering page is still here.",
+    links: { demo: "/" },
+    stack: ["Next.js", "TypeScript", "Vercel"],
+    preview: "keshav",
+  },
+];
+
 export const projects: Project[] = [
   himandi,
   bancapp,
+  ...portfolioSites.map((site): Project => ({
+    ...site, tier: "more", category: "Product", accent: "violet", metrics: [],
+  })),
   {
     tier: "flagship",
     name: "ReconSyde",
@@ -497,53 +518,6 @@ export const projects: Project[] = [
         "134 passing backend tests across payroll, approvals and audit paths.",
         "Every payroll figure is reproducible from stored inputs and rule versions.",
         "SLA automation and document workflows share the same audit substrate.",
-      ],
-    },
-  },
-  {
-    tier: "more",
-    name: "LeadOS",
-    status: "Product build · private repository",
-    tagline: "Evidence-led business intelligence",
-    description:
-      "Discovers local businesses across overlapping geographic cells, applies an exact Haversine radius check, audits each listed homepage and produces an evidence-led opportunity report. Resumable collection, multi-key deduplication, scoring, verification and audit workflows keep every claim traceable to an observation.",
-    stack: ["FastAPI", "SQLAlchemy", "Alembic", "PostgreSQL", "Next.js"],
-    metrics: [
-      { value: "11,921", label: "observations" },
-      { value: "3,158", label: "deduplicated" },
-      { value: "100km", label: "exact radius" },
-    ],
-    category: "Product",
-    accent: "amber",
-    diagram: "leados",
-    demo: "leados-json",
-    caseStudy: {
-      context:
-        "A territory-scale lead system that finds local businesses with a fixable digital gap, and refuses to make a claim it cannot show evidence for.",
-      problem:
-        "Grid-based geographic collection returns the same business many times under slightly different names, and a naive radius filter silently includes businesses outside the target territory.",
-      approach: [
-        {
-          title: "Overlapping cells, exact final filter",
-          body: "Collection sweeps overlapping cells for coverage, then a single exact Haversine check against the territory centre decides what stays. 11,921 observations became 3,158 businesses, of which 2,981 survived the radius test.",
-        },
-        {
-          title: "Multi-key deduplication",
-          body: "Records merge on a cascade of keys — place id, normalised name plus coordinates, phone, domain — so a business listed three ways collapses to one record with its observation history intact.",
-        },
-        {
-          title: "Resumable collection",
-          body: "Every cell's progress is checkpointed, so a run that dies at cell 400 of 900 resumes rather than restarting.",
-        },
-        {
-          title: "Evidence-led scoring",
-          body: "A higher score means stronger evidence of a fixable digital gap — never a claim about the business's quality or willingness to buy. Each score component links back to the observation that produced it.",
-        },
-      ],
-      outcome: [
-        "11,921 raw observations reduced to 3,158 deduplicated businesses.",
-        "2,981 retained within an exact 100 km radius.",
-        "Every score component traces back to a stored, timestamped observation.",
       ],
     },
   },

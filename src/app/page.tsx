@@ -1,8 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
+import Introduction from "@/components/Introduction";
 import { Portfolio, StoreLink, StorePhoto } from "@/components/Portfolio";
 import styles from "@/components/portfolio.module.css";
-import { bancapp, certifications, education, himandi, profile, reconsydeLinks, siteUrl } from "@/data/site";
+import { bancapp, certifications, education, himandi, portfolioSites, profile, reconsydeLinks, siteUrl } from "@/data/site";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -29,13 +30,7 @@ export default function Home() {
   return (
     <Portfolio>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <div className={styles.intro}>
-        <h1>Hi, I’m <em>Keshav.</em></h1>
-        <p>
-          I’m a software developer in India. I build online stores and the tools
-          people use to run their businesses, from taking orders to tracking payments.
-        </p>
-      </div>
+      <Introduction />
       <section id="work" aria-labelledby="work-title">
         <h2 id="work-title" className={styles.rule}>Selected work</h2>
         <article className={styles.feature}>
@@ -54,6 +49,39 @@ export default function Home() {
             </div>
           </div>
         </article>
+        <div className={styles.pair} id="portfolios">
+          {portfolioSites.map(({ preview, name, tagline, description, links }) => (
+            <article key={preview}>
+              <fieldset className={styles.preview}>
+                <legend className="sr-only">{name} portfolio preview</legend>
+                <div className={styles.screens}>
+                  <Image className={styles.desktop} src={`/${preview}-desktop.jpg`} alt={`${name}’s portfolio on desktop`}
+                    width={1440} height={860} sizes="(max-width: 760px) 90vw, (max-width: 1260px) 44vw, 535px" />
+                  <Image className={styles.phone} src={`/${preview}-phone.jpg`} alt={`${name}’s portfolio on a phone`}
+                    width={390} height={844} sizes="200px" />
+                </div>
+                <div className={styles.devices}>
+                  <label><input type="radio" name={preview} value="desktop" defaultChecked />Desktop</label>
+                  <label><input type="radio" name={preview} value="phone" />Phone</label>
+                </div>
+              </fieldset>
+              <p className={styles.label}>{tagline}</p>
+              <h3>{name}</h3>
+              <p>{description}</p>
+              <div className={styles.actions}>
+                {links.demo === "/" ? (
+                  <Link className={styles.link} href="/engineering" prefetch={false}>
+                    Explore the engineering side <span aria-hidden="true">→</span>
+                  </Link>
+                ) : (
+                  <a className={styles.link} href={links.demo} target="_blank" rel="noopener noreferrer">
+                    Visit Rajat’s portfolio <span aria-hidden="true">↗</span>
+                  </a>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
         <div className={styles.pair}>
           <article>
             <a href={bancapp.links.demo} target="_blank" rel="noopener noreferrer">
@@ -91,24 +119,14 @@ export default function Home() {
             </div>
           </article>
         </div>
-        <article className={styles.row}>
-          <h3>LeadOS</h3>
-          <p>
-            I built a research tool for finding businesses that might need help with
-            their websites. It keeps the source next to each finding so a person can check it.
-          </p>
-          <Link className={styles.link} prefetch={false} href="/engineering#leados" aria-label="More about LeadOS">
-            Project details <span aria-hidden="true">→</span>
-          </Link>
-        </article>
       </section>
       <section className={styles.about} id="about">
         <h2>About me</h2>
         <div>
           <p>
             I joined BancApp Automation as a junior developer in 2021
-            and went on to lead a team of six engineers there. Most of my work involves
-            money and records, where even a small mistake can take hours to untangle.
+            and went on to lead a team of six engineers there. We worked on financial
+            software, where even a small mistake could take hours to untangle.
           </p>
           <p>
             When someone asks me to build a new tool, I like to see how they do

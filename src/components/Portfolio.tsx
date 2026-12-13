@@ -9,7 +9,7 @@ export function Portfolio({ children }: { children: ReactNode }) {
     <div className={styles.paper}>
       <div className={styles.wrap}>
         <a className={styles.skip} href="#content">Skip to content</a>
-        <header className={styles.header}>
+        <header className={styles.header} id="top">
           <Link className={styles.brand} href="/">
             <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none">
               <path d="M4 4v24M26 4 9 16l17 12" stroke="currentColor" strokeWidth="4" />
@@ -18,7 +18,7 @@ export function Portfolio({ children }: { children: ReactNode }) {
             {profile.name}
           </Link>
           <nav aria-label="Main">
-            <Link href="/#work">Work</Link>
+            <Link href="/#work">Projects</Link>
             <Link href="/#about">About</Link>
             <Link href="/engineering" prefetch={false}>Engineering</Link>
             <a className={styles.button} href="#contact">Get in touch <span aria-hidden="true">↓</span></a>
@@ -27,7 +27,7 @@ export function Portfolio({ children }: { children: ReactNode }) {
         <main id="content">{children}</main>
         <footer id="contact" className={styles.footer}>
           <h2>What are you working on?</h2>
-          <p>Tell me a little about your business and what you’d like to change.</p>
+          <p>Tell me what you have in mind, even if it’s still a rough idea.</p>
           <a className={styles.email} href={`mailto:${profile.email}`}>{profile.email} ↗</a>
           <div className={styles.contacts}>
             <span>{profile.location}</span>
@@ -35,6 +35,7 @@ export function Portfolio({ children }: { children: ReactNode }) {
             <a href={profile.linkedin}>LinkedIn</a>
             <a href={profile.github}>GitHub</a>
             <a href={profile.resume}>Résumé</a>
+            <a href="#top">Back to top ↑</a>
           </div>
         </footer>
       </div>

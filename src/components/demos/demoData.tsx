@@ -9,89 +9,6 @@ import JsonViewer, { type JsonTab } from "./JsonViewer";
 /*  systems' shapes — they are simulations for the page, not live services.     */
 /* -------------------------------------------------------------------------- */
 
-const leadosTabs: JsonTab[] = [
-  {
-    id: "raw",
-    label: "1 · observations",
-    note: "The same business seen three times across overlapping collection cells.",
-    payload: {
-      cell: "IND-22",
-      observations: [
-        {
-          observation_id: "obs_8f21c4",
-          name: "Sharma Dental Care",
-          phone: "+91 731 402 7781",
-          lat: 22.71956,
-          lng: 75.85772,
-          website: "http://sharmadental.in",
-          seen_at: "2026-08-04T09:12:44Z",
-        },
-        {
-          observation_id: "obs_a17e90",
-          name: "Sharma Dental Care Pvt Ltd",
-          phone: "+917314027781",
-          lat: 22.71961,
-          lng: 75.8578,
-          website: "sharmadental.in",
-          seen_at: "2026-08-04T11:47:02Z",
-        },
-        {
-          observation_id: "obs_c3b115",
-          name: "SHARMA DENTAL",
-          phone: null,
-          lat: 22.7196,
-          lng: 75.85769,
-          website: null,
-          seen_at: "2026-08-04T14:05:19Z",
-        },
-      ],
-    },
-  },
-  {
-    id: "dedup",
-    label: "2 · resolved",
-    note: "Merged on a key cascade, then checked against the exact territory radius.",
-    payload: {
-      business_id: "biz_3f7a21",
-      canonical_name: "Sharma Dental Care",
-      merged_from: ["obs_8f21c4", "obs_a17e90", "obs_c3b115"],
-      match_keys: [
-        { key: "normalised_phone", value: "917314027781", matched: 2 },
-        { key: "domain", value: "sharmadental.in", matched: 2 },
-        { key: "name_slug+geo", value: "sharma-dental-care@22.7196,75.8577", matched: 3 },
-      ],
-      geo: {
-        lat: 22.71959,
-        lng: 75.85774,
-        haversine_km_from_centre: 12.47,
-        radius_limit_km: 100,
-        within_radius: true,
-      },
-      first_seen: "2026-08-04T09:12:44Z",
-      confidence: 0.94,
-    },
-  },
-  {
-    id: "score",
-    label: "3 · scored",
-    note: "Every component links to the observation that produced it — no unsourced claims.",
-    payload: {
-      business_id: "biz_3f7a21",
-      potential_client_score: 72,
-      interpretation: "Evidence of a fixable digital gap — not a judgement of the business.",
-      components: [
-        { signal: "no_https", weight: 18, evidence: "audit_2f91:scheme=http" },
-        { signal: "no_mobile_viewport", weight: 15, evidence: "audit_2f91:viewport=absent" },
-        { signal: "lcp_over_4s", weight: 14, value: "5.8s", evidence: "audit_2f91:lcp" },
-        { signal: "no_structured_data", weight: 13, evidence: "audit_2f91:jsonld=0" },
-        { signal: "title_missing_locality", weight: 12, evidence: "audit_2f91:title" },
-      ],
-      verified_at: "2026-08-04T14:22:10Z",
-      freshness_policy: "re-verify after 30 days",
-    },
-  },
-];
-
 const reconsydeTabs: JsonTab[] = [
   {
     id: "batch",
@@ -181,8 +98,6 @@ const roadmapLines: TerminalLine[] = [
 
 export function Demo({ demo }: { demo: DemoKey }) {
   switch (demo) {
-    case "leados-json":
-      return <JsonViewer title="leados · pipeline" tabs={leadosTabs} />;
     case "reconsyde-json":
       return <JsonViewer title="reconsyde · ingest" tabs={reconsydeTabs} />;
     case "qa-terminal":

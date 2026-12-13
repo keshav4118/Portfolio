@@ -1,6 +1,11 @@
 # Keshav Sharma — Portfolio
 
 - `/`: a short introduction, selected work and direct contact links.
+  The projects section compares [Rajat Rathore’s Netlify portfolio](https://rajat-rathore-portfolio.netlify.app/)
+  and this portfolio. Desktop and phone choices show static captures (1440×860
+  and 390×844) instead of loading external scripts or an embedded copy of this
+  site. Refresh the corresponding `public/{rajat,keshav}-{desktop,phone}.jpg`
+  captures if either landing page changes.
   The [BancApp](https://bancapp.in/) preview shows the company website. The
   [ReconSyde](https://www.reconsyde.io/) diagram is a still from its public
   homepage. The engineering page shows matching and analysis examples from
@@ -30,7 +35,7 @@ closes with a mini-CTA that hands off to the next.
 | 02 | The climb | Experience | "The same company kept promoting him." |
 | 03 | The flagship | ReconSyde | "He has actually operated serious systems." |
 | 04 | The expansion | QA Platform, Dev Pipeline | "Systems that test systems. Then systems that build them." |
-| 05 | More systems | HIM&I, HRMS, LeadOS, TradeSage, DevSecOps | "There is depth behind the three." |
+| 05 | Other projects | HIM&I, BancApp, two portfolios, HRMS, TradeSage, DevSecOps | "There is depth behind the three." |
 | 06 | Engineering decisions | Teardowns | "He thinks in trade-offs, not frameworks." |
 | 07 | The toolkit | Skills | "Now I understand why these are on his résumé." |
 | 08 | Verified | Credentials, education | "I can check all of this." |
