@@ -17,7 +17,7 @@
 - `/engineering`: the original long-form technical portfolio. Old links using
   `?view=engineer` or `?view=deep` redirect here with their view setting.
 
-**Portfolio:** https://portfolio-keshav-iota.vercel.app/
+**Portfolio:** https://buildwithkeshav.com/
 
 ---
 
@@ -196,12 +196,8 @@ vercel          # preview deploy
 vercel --prod   # production deploy
 ```
 
-After the first deploy, update the canonical URL in three places so OG tags, JSON-LD and the
-sitemap point at the real domain:
-
-- `metadataBase` in `src/app/layout.tsx`
-- `url` in the JSON-LD block in `src/app/page.tsx`
-- `sitemap` in `src/app/robots.ts` and the entry in `src/app/sitemap.ts`
+The production origin is `siteUrl` in `src/data/site.ts`. It supplies metadata,
+JSON-LD, robots.txt and the sitemap. Vercel redirects www to the root domain.
 
 ## Design provenance
 

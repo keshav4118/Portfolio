@@ -1,4 +1,4 @@
-export const siteUrl = "https://portfolio-keshav-iota.vercel.app";
+export const siteUrl = "https://buildwithkeshav.com";
 
 export const profile = {
   name: "Keshav Sharma",

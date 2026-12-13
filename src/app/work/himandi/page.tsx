@@ -6,7 +6,8 @@ import { himandi, himandiTests } from "@/data/site";
 export const metadata = {
   title: "HIM&I perfume store",
   description: himandi.description,
-  openGraph: { title: "HIM&I: building an online perfume store", description: himandi.description },
+  alternates: { canonical: himandi.links.writeup },
+  openGraph: { url: himandi.links.writeup, title: "HIM&I: building an online perfume store", description: himandi.description },
 };
 
 export default function HimandiCaseStudy() {

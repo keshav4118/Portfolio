@@ -18,6 +18,8 @@ import ScrollProgress from "@/components/ui/ScrollProgress";
 import { profile } from "@/data/site";
 
 export const metadata = {
+  alternates: { canonical: "/engineering" },
+  openGraph: { url: "/engineering", title: `${profile.name} · Engineering portfolio`, description: profile.summary },
   title: "Engineering portfolio",
   description: profile.summary,
 };

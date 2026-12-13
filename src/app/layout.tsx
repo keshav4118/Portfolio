@@ -27,6 +27,7 @@ const description =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  alternates: { canonical: "/" },
   title: {
     default: title,
     template: `%s · ${profile.name}`,
@@ -46,6 +47,7 @@ export const metadata: Metadata = {
   authors: [{ name: profile.name, url: profile.linkedin }],
   creator: profile.name,
   openGraph: {
+    url: "/",
     type: "website",
     title,
     description,
