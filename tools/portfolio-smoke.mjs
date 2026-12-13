@@ -30,6 +30,12 @@ try {
     }
 
     await page.goto("/");
+    for (const [name, url] of [["Visit BancApp", "https://bancapp.in/"], ["Visit ReconSyde", "https://www.reconsyde.io/"]]) {
+      assert.equal(await page.getByRole("link", { name }).getAttribute("href"), url);
+    }
+    assert.equal(await page.locator("main img").count(), 3);
+    await page.locator("main img").evaluateAll(imgs => Promise.all(imgs.map(img => img.decode())));
+    assert.equal(await page.locator("script[type='application/ld+json']").first().evaluate(el => "worksFor" in JSON.parse(el.textContent)), false);
     await review("home");
     await page.getByRole("link", { name: "Read the case study", exact: true }).click();
     await page.waitForURL("**/work/himandi");
@@ -42,6 +48,20 @@ try {
     await page.waitForURL("**/#contact");
     assert.match(await page.locator("footer a").first().getAttribute("href"), /^mailto:/);
     assert.deepEqual(errors, []);
+    if (width === 390 || width === 1440) {
+      await page.getByRole("link", { name: "See my work", exact: true }).click();
+      await page.waitForURL("**/engineering#flagship");
+      const gallery = page.locator("#flagship figure");
+      assert.equal(await gallery.locator("img").count(), 2);
+      await gallery.locator("img").evaluateAll(imgs => Promise.all(imgs.map(img => img.decode())));
+      assert.equal(await gallery.locator("a").getAttribute("href"), "https://www.reconsyde.io/reconcilation.html");
+      assert.equal(await page.locator("#experience").getByText("Current", { exact: true }).count(), 0);
+      assert.equal(await page.locator('#systems a[href="https://bancapp.in/"]').count(), 1);
+      assert.ok(await gallery.evaluate(el => el.getBoundingClientRect().right <= innerWidth));
+      await gallery.screenshot({ path: `reports/reconsyde-${width}.png` });
+      assert.deepEqual(errors, []);
+      console.log(`BancApp, ReconSyde and previous role passed at ${width}px`);
+    }
     await page.close();
     console.log(`Home, shop story and contact passed at ${width}px`);
   }

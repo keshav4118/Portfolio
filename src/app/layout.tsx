@@ -23,7 +23,7 @@ const jetbrains = JetBrains_Mono({
 
 const title = `${profile.name} · Websites and business software`;
 const description =
-  "I build online stores and tools for managing orders, payments and stock. See my work for HIM&I, an Indian perfume brand, and my other software projects.";
+  "I build websites and business software. See the online shop I made for HIM&I, BancApp’s company website and my work on ReconSyde.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

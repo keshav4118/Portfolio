@@ -1,6 +1,11 @@
 # Keshav Sharma — Portfolio
 
 - `/`: a short introduction, selected work and direct contact links.
+  The [BancApp](https://bancapp.in/) preview shows the company website. The
+  [ReconSyde](https://www.reconsyde.io/) diagram is a still from its public
+  homepage. The engineering page shows matching and analysis examples from
+  [ReconSyde’s product page](https://www.reconsyde.io/reconcilation.html),
+  not screenshots of a signed-in client environment.
 - `/work/himandi`: the [HIM&I](https://www.himandi.in/) shop, inventory and payment
   case study. The photo is the store’s public [banner](https://www.himandi.in/hero/hero-banner.jpg),
   served locally to avoid a dependency on the store at page load.

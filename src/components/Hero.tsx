@@ -162,9 +162,9 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 1.3 }}
             className="mt-6 max-w-xl text-[15px] leading-relaxed text-white/55 sm:text-base"
           >
-            {profile.headline} Our software checks{" "}
+            {profile.headline} We built software that checked{" "}
             <strong className="font-semibold text-white/90">10M+ transactions a day</strong>{" "}
-            and keeps a record of each match.
+            and kept a record of each match.
           </motion.p>
 
           <motion.div

@@ -1,7 +1,7 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { projects } from "@/data/site";
+import Image from "next/image";
+import { projects, reconsydeLinks } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
 import ChapterOutro from "./ui/ChapterOutro";
@@ -53,26 +53,20 @@ export default function Flagship() {
           </Reveal>
         )}
 
-        {/* the moment — the number gets a whole line to itself */}
-        <Reveal delay={0.1}>
-          <div className="mt-14 border-l-2 pl-6 sm:pl-8" style={{ borderColor: "rgb(var(--chapter-rgb) / 0.4)" }}>
-            <motion.p
-              initial={{ opacity: 0, y: 18 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-              className="font-display text-[13vw] font-bold leading-[0.9] tracking-tight text-gradient sm:text-7xl lg:text-[5.5rem]"
-            >
-              10,000,000+
-            </motion.p>
-            <p className="mt-3 font-display text-xl text-white/85 sm:text-2xl">
-              transactions every day.
-            </p>
-            <p className="mt-2 text-[15px] text-white/62">
-              And every one of them had to stay traceable.
-            </p>
+        <figure className="mt-10">
+          <div className="grid max-w-4xl gap-5 sm:grid-cols-2">
+            <Image src="/reconsyde-matching.png" alt="ReconSyde example showing how payments flow into matching and exception review"
+              width={1078} height={936} sizes="(max-width: 640px) 92vw, 438px" className="h-auto w-full rounded-xl" />
+            <Image src="/reconsyde-analytics.png" alt="ReconSyde chart showing open, partially matched and probable amounts"
+              width={1078} height={936} sizes="(max-width: 640px) 92vw, 438px" className="h-auto w-full rounded-xl" />
           </div>
-        </Reveal>
+          <figcaption className="mt-4 text-sm text-white/75">
+            Transaction matching and reporting examples from the{" "}
+            <a className="underline underline-offset-4" href={reconsydeLinks.examples} target="_blank" rel="noopener noreferrer">
+              public ReconSyde product page
+            </a>.
+          </figcaption>
+        </figure>
 
         <div className="mt-14 grid grid-cols-1 gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
           <div>

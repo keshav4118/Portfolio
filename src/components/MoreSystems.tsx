@@ -48,6 +48,9 @@ export default function MoreSystems() {
                     <p className="mt-2 font-mono text-[11.5px] fine:text-[10.5px] text-white/58">{p.status}</p>
                   )}
 
+                  {p.metrics.length === 0 ? (
+                    <p className="mt-4 flex-1 text-sm leading-relaxed text-white/75">{p.description}</p>
+                  ) : (
                   <ul className="mt-4 flex flex-1 flex-wrap gap-x-4 gap-y-1.5">
                     {p.metrics.map((m) => (
                       <li key={m.label} className="text-[14px] fine:text-[13px] text-white/62">
@@ -56,6 +59,7 @@ export default function MoreSystems() {
                       </li>
                     ))}
                   </ul>
+                  )}
 
                   <div className="mt-4 flex flex-wrap gap-1.5">
                     {p.stack.slice(0, 5).map((t) => (

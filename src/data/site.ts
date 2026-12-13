@@ -20,9 +20,9 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/keshav-sharma-4327931b0/",
   github: "https://github.com/keshav4118",
   resume: "/Keshav_Sharma_Resume.pdf",
-  headline: "I lead a team of six engineers at BancApp.",
+  headline: "I led a team of six engineers at BancApp.",
   summary:
-    "I work on the parts of our reconciliation software that read incoming files, match transactions and show auditors how a decision was made.",
+    "At BancApp I worked on how ReconSyde reads files, matches transactions and shows auditors why two records matched.",
   summary2:
     "I also build tools for testing software. Recently I’ve been exploring how AI can help with planning and writing code, and where a person still needs to check the result.",
 };
@@ -173,8 +173,7 @@ export const experience: Experience[] = [
     role: "Team Lead",
     company: "BancApp Automation Pvt Ltd",
     location: "Gurgaon, India",
-    period: "Jan 2023 — Present",
-    current: true,
+    period: "Promoted in Jan 2023",
     points: [
       "Sustained delivery across a 6-engineer Python/Django team by owning solution design, technical planning, code review, release coordination and production issue resolution.",
       "Reduced manual reconciliation effort by 70% while processing 10M+ transactions per day by orchestrating Celery/Redis workflows with auditable, failure-aware execution.",
@@ -283,11 +282,32 @@ export const himandi = {
   },
 } satisfies Project;
 
+export const bancapp = {
+  tier: "more",
+  name: "BancApp Automation",
+  category: "Enterprise",
+  status: "Company website",
+  tagline: "A guide to BancApp’s financial software and services",
+  description:
+    "I built the company website while I worked at BancApp. Visitors can see how the team helps finance departments match payments, automate reports and analyse data, then request a quote.",
+  stack: ["HTML", "CSS", "Bootstrap", "JavaScript"],
+  metrics: [],
+  accent: "cyan",
+  links: { demo: "https://bancapp.in/" },
+} satisfies Project;
+
+export const reconsydeLinks = {
+  demo: "https://www.reconsyde.io/",
+  examples: "https://www.reconsyde.io/reconcilation.html",
+};
+
 export const projects: Project[] = [
   himandi,
+  bancapp,
   {
     tier: "flagship",
     name: "ReconSyde",
+    links: reconsydeLinks,
     status: "Production · enterprise · private client code",
     ownership: ["Solution design", "ETL optimisation", "Celery orchestration", "Audit-scale database strategy", "Release reliability"],
     tagline: "Financial Reconciliation & ETL Platform",
