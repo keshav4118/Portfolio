@@ -87,10 +87,8 @@ export default function Articles() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           index="06"
-          eyebrow="Engineering decisions"
-          title="Not what I built. Why I built it that way."
-          description="Three problems worth writing down — what I tried first, what the measurements said, and what I removed afterwards."
-          beat="Architecture teardowns \u2014 what the measurements said, and what I deleted afterwards."
+          eyebrow="Engineering notes"
+          title="What I learned from performance tests"
         />
 
         <div className="mt-14 grid gap-5 lg:grid-cols-3">
@@ -148,7 +146,6 @@ export default function Articles() {
           })}
         </div>
         <ChapterOutro
-          line="Now the technology list makes sense \u2014 every tool below was earned on the work above."
           href="#skills"
           cta="See the toolkit"
         />

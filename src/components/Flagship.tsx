@@ -40,7 +40,7 @@ export default function Flagship() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           index="03"
-          eyebrow="The flagship"
+          eyebrow="Financial software"
           title="ReconSyde"
           beat="Ten million transactions a day, every one of them traceable."
         />
@@ -185,9 +185,8 @@ export default function Flagship() {
         )}
 
         <ChapterOutro
-          line="I learned to build systems at scale here. Then I started pointing that at software itself."
           href="#expansion"
-          cta="See the expansion"
+          cta="Developer tools"
         />
       </div>
     </section>

@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Outfit, JetBrains_Mono } from "next/font/google";
-import { profile } from "@/data/site";
+import { profile, siteUrl } from "@/data/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -21,13 +21,14 @@ const jetbrains = JetBrains_Mono({
   display: "swap",
 });
 
+const title = `${profile.name} · Websites and business software`;
 const description =
-  "Python Backend Engineer · Applied AI · Technical Lead. I build backend systems that survive scale, failure and scrutiny — 10M+ transactions a day reconciled, 3× ETL throughput, 6 engineers led.";
+  "I build online stores and tools for managing orders, payments and stock. See my work for HIM&I, an Indian perfume brand, and my other software projects.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://keshavsharma.vercel.app"),
+  metadataBase: new URL(siteUrl),
   title: {
-    default: `${profile.name} — ${profile.identity}`,
+    default: title,
     template: `%s · ${profile.name}`,
   },
   description,
@@ -46,21 +47,21 @@ export const metadata: Metadata = {
   creator: profile.name,
   openGraph: {
     type: "website",
-    title: `${profile.name} — ${profile.title}`,
+    title,
     description,
     siteName: `${profile.name} · Portfolio`,
     locale: "en_IN",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name} — ${profile.title}`,
+    title,
     description,
   },
   robots: { index: true, follow: true },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#04040a",
+  themeColor: "#faf9f5",
   width: "device-width",
   initialScale: 1,
 };
@@ -77,7 +78,7 @@ export default function RootLayout({
     <html lang="en" className="dark" suppressHydrationWarning>
       <body
         suppressHydrationWarning
-        className={`${inter.variable} ${outfit.variable} ${jetbrains.variable} noise antialiased`}
+        className={`${inter.variable} ${outfit.variable} ${jetbrains.variable} antialiased`}
       >
         {children}
       </body>

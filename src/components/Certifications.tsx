@@ -34,9 +34,7 @@ export default function Certifications() {
         <SectionHeading
           index="08"
           eyebrow="Credentials"
-          title="Verified, not claimed"
-          description="Nine IBM certificates completed on Coursera in 2026, capped by the RAG and Agentic AI Professional Certificate. Every credential below links to its verification page."
-          beat="Credentials, education, and links you can check."
+          title="Education and certificates"
         />
 
         {/* featured professional certificate */}
@@ -273,7 +271,6 @@ export default function Certifications() {
         </Reveal>
 
         <ChapterOutro
-          line="That is the whole arc — impact, climb, flagship, expansion, decisions, proof."
           href="#contact"
           cta="Start a conversation"
         />

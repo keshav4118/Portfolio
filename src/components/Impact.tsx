@@ -17,9 +17,8 @@ export default function Impact() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           index="01"
-          eyebrow="The proof"
-          title="What the work actually moved"
-          beat="The numbers first — the rest of the page is where they came from."
+          eyebrow="Results"
+          title="My work at BancApp"
         />
 
         <div className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/8 bg-white/6 lg:grid-cols-4">
@@ -66,9 +65,8 @@ export default function Impact() {
         </Reveal>
 
         <ChapterOutro
-          line="Numbers are a claim. The next section is who kept trusting me with more of them."
           href="#experience"
-          cta="See the climb"
+          cta="Work experience"
         />
       </div>
     </section>

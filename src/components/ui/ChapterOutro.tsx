@@ -8,18 +8,15 @@ import Reveal from "./Reveal";
  * the end — this is the mini.
  */
 export default function ChapterOutro({
-  line,
   href,
   cta,
 }: {
-  line: string;
   href: string;
   cta: string;
 }) {
   return (
     <Reveal delay={0.05}>
-      <div className="mt-[clamp(2.5rem,6vh,4rem)] flex flex-col gap-4 border-t border-white/8 pt-8 sm:flex-row sm:items-center sm:justify-between">
-        <p className="max-w-xl text-[15px] leading-relaxed text-white/65">{line}</p>
+      <div className="mt-8 border-t border-white/8 pt-6">
         <a
           href={href}
           className="group inline-flex shrink-0 items-center gap-2 rounded-full border min-h-11 fine:min-h-0 px-4 py-2 font-mono text-[13px] fine:text-[12px] transition-colors"

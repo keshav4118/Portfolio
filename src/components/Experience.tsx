@@ -23,9 +23,7 @@ export default function Experience() {
         <SectionHeading
           index="02"
           eyebrow="Experience"
-          title="Five years. One company. Three levels."
-          description="Junior Developer to Team Lead at BancApp Automation — growing with the reconciliation product rather than around it."
-          beat="Five years. One company. Three levels."
+          title="From junior developer to team lead"
         />
 
         <div ref={ref} className="relative mt-16 pl-8 sm:pl-12">
@@ -97,9 +95,8 @@ export default function Experience() {
           </div>
         </div>
         <ChapterOutro
-          line="Three levels are the résumé. One system is the evidence."
           href="#flagship"
-          cta="See the flagship"
+          cta="How ReconSyde works"
         />
       </div>
     </section>

@@ -1,15 +1,17 @@
 # Keshav Sharma — Portfolio
 
-A scroll-driven 3D narrative portfolio built with Next.js 16 (App Router), React Three
-Fiber, Framer Motion, Lenis and Tailwind CSS v4. The whole page is one story in eight
-chapters, told by a single persistent WebGL stage. Content is driven entirely from one
-file, so updating the site never means touching a component.
+- `/`: a short introduction, selected work and direct contact links.
+- `/work/himandi`: the [HIM&I](https://www.himandi.in/) shop, inventory and payment
+  case study. The photo is the store’s public [banner](https://www.himandi.in/hero/hero-banner.jpg),
+  served locally to avoid a dependency on the store at page load.
+- `/engineering`: the original long-form technical portfolio. Old links using
+  `?view=engineer` or `?view=deep` redirect here with their view setting.
 
-**Live:** _add your Vercel URL here after the first deploy_
+**Portfolio:** https://portfolio-keshav-iota.vercel.app/
 
 ---
 
-## The story
+## The engineering page
 
 The page follows the **Scroll-Triggered Storytelling** pattern (see *Design provenance*
 below): an intro hook, a problem, a journey, a solution, and a climax CTA. Each chapter
@@ -23,7 +25,7 @@ closes with a mini-CTA that hands off to the next.
 | 02 | The climb | Experience | "The same company kept promoting him." |
 | 03 | The flagship | ReconSyde | "He has actually operated serious systems." |
 | 04 | The expansion | QA Platform, Dev Pipeline | "Systems that test systems. Then systems that build them." |
-| 05 | More systems | HRMS, LeadOS, TradeSage, DevSecOps | "There is depth behind the three." |
+| 05 | More systems | HIM&I, HRMS, LeadOS, TradeSage, DevSecOps | "There is depth behind the three." |
 | 06 | Engineering decisions | Teardowns | "He thinks in trade-offs, not frameworks." |
 | 07 | The toolkit | Skills | "Now I understand why these are on his résumé." |
 | 08 | Verified | Credentials, education | "I can check all of this." |
@@ -34,7 +36,7 @@ list. A toolkit shown first reads as a catalogue; shown last, every entry has
 already been earned by something above it.
 
 Projects are tiered rather than flat — `flagship` gets its own chapter,
-`expansion` carries the three-step arc, `more` is four compact cards, and `lab`
+`expansion` carries the three-step arc, `more` is a grid of compact cards, and `lab`
 (the roadmap tracker) is a single line so a personal build never competes with
 production work.
 
@@ -73,6 +75,9 @@ always clears its contrast bar.
 ./start.sh help
 
 PORT=4000 ./start.sh    # pin a port
+
+# With a local server running and Playwright Chromium installed:
+node tools/portfolio-smoke.mjs http://localhost:4000
 ```
 
 The launcher installs dependencies on first run, reinstalls when
@@ -82,7 +87,9 @@ steps to the next free port if the one it wants is taken. The underlying npm scr
 
 ## Editing content
 
-**Everything lives in [`src/data/site.ts`](src/data/site.ts)** — profile, stats, skill
+The home introduction is in `src/app/page.tsx`, the shop story in
+`src/app/work/himandi/page.tsx`, and the shared header and contact links in
+`src/components/Portfolio.tsx`. [`src/data/site.ts`](src/data/site.ts) holds the profile, stats, skill
 groups, the 3D tag-sphere word list, experience, projects, case studies, articles,
 testimonials, certifications and education. Add a project or a certificate by appending an
 object to the relevant array; the sections render from those arrays and the project filters

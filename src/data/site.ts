@@ -1,3 +1,5 @@
+export const siteUrl = "https://portfolio-keshav-iota.vercel.app";
+
 export const profile = {
   name: "Keshav Sharma",
   firstName: "Keshav",
@@ -18,11 +20,11 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/keshav-sharma-4327931b0/",
   github: "https://github.com/keshav4118",
   resume: "/Keshav_Sharma_Resume.pdf",
-  headline: "I build backend systems that survive scale, failure and scrutiny.",
+  headline: "I lead a team of six engineers at BancApp.",
   summary:
-    "Python Backend Engineer and Technical Lead with 5 years of experience delivering Django/DRF, FastAPI, ETL, PostgreSQL, Redis, Celery, Docker and CI/CD systems. I led a team of 6 engineers, supported reconciliation at 10M+ transactions per day, tripled ETL throughput and cut manual reconciliation effort by 70%.",
+    "I work on the parts of our reconciliation software that read incoming files, match transactions and show auditors how a decision was made.",
   summary2:
-    "Recently I have extended into applied GenAI — building production-oriented agent systems with LangChain, LangGraph, RAG and local LLMs, always with the same instinct that shaped my backend work: make it measurable, make it auditable, and prove it with tests.",
+    "I also build tools for testing software. Recently I’ve been exploring how AI can help with planning and writing code, and where a person still needs to check the result.",
 };
 
 /** The four that do the most work in the first fifteen seconds. */
@@ -249,7 +251,7 @@ export type Project = {
   diagram?: DiagramKey;
   /** interactive widget shown in the deep-dive modal */
   demo?: DemoKey;
-  links?: { github?: string; demo?: string };
+  links?: { github?: string; demo?: string; writeup?: string };
   caseStudy?: {
     context: string;
     problem: string;
@@ -258,7 +260,31 @@ export type Project = {
   };
 };
 
+export const himandiTests = { backend: 718, browser: 63 };
+
+export const himandi = {
+  tier: "more",
+  name: "HIM&I",
+  category: "Product",
+  status: "Live · Indian fragrance brand",
+  tagline: "Online store and order management",
+  description:
+    "I built an online shop for an Indian perfume brand. Customers can order from their phones, and the team can see what’s been paid for, what needs packing and how many bottles are left.",
+  stack: ["Next.js", "Django", "PostgreSQL", "Cashfree", "Docker"],
+  metrics: [
+    { value: "12", label: "fragrances" },
+    { value: String(himandiTests.backend), label: "backend tests" },
+    { value: String(himandiTests.browser), label: "browser tests" },
+  ],
+  accent: "amber",
+  links: {
+    demo: "https://www.himandi.in/",
+    writeup: "/work/himandi",
+  },
+} satisfies Project;
+
 export const projects: Project[] = [
+  himandi,
   {
     tier: "flagship",
     name: "ReconSyde",
@@ -326,7 +352,7 @@ export const projects: Project[] = [
     accent: "violet",
     featured: true,
     /** the beat this project plays in the arc */
-    arc: "Test intent written by an analyst, executed without ever reading the source.",
+    arc: "Analysts can run tests from a spreadsheet without access to the application’s source code.",
     diagram: "qa-platform",
     demo: "qa-terminal",
     caseStudy: {
@@ -376,7 +402,7 @@ export const projects: Project[] = [
     category: "AI",
     accent: "fuchsia",
     featured: true,
-    arc: "Automating the workflow was not enough — this automates parts of the engineering.",
+    arc: "I’m testing how far a written product brief can take us towards a working application.",
     diagram: "agents",
     caseStudy: {
       context:
@@ -965,10 +991,10 @@ export const education = [
 export const navLinks = [
   { label: "Home", href: "#home" },
   { label: "Impact", href: "#impact" },
-  { label: "Climb", href: "#experience" },
-  { label: "Flagship", href: "#flagship" },
-  { label: "Expansion", href: "#expansion" },
-  { label: "Decisions", href: "#writing" },
+  { label: "Experience", href: "#experience" },
+  { label: "ReconSyde", href: "#flagship" },
+  { label: "Projects", href: "#systems" },
+  { label: "Notes", href: "#writing" },
   { label: "Toolkit", href: "#skills" },
   { label: "Contact", href: "#contact" },
 ];

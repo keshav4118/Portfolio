@@ -1,0 +1,82 @@
+import Link from "next/link";
+import { Portfolio, StoreLink, StorePhoto } from "@/components/Portfolio";
+import styles from "@/components/portfolio.module.css";
+import { himandi, himandiTests } from "@/data/site";
+
+export const metadata = {
+  title: "HIM&I perfume store",
+  description: himandi.description,
+  openGraph: { title: "HIM&I: building an online perfume store", description: himandi.description },
+};
+
+export default function HimandiCaseStudy() {
+  return (
+    <Portfolio>
+      <article className={styles.story}>
+        <Link className={styles.link} href="/#work">← Selected work</Link>
+        <h1>{himandi.name}</h1>
+        <p className={styles.lead}>
+          I designed, built and launched the online store for HIM&I,
+          an Indian brand that sells 12 fragrances.
+        </p>
+        <StoreLink />
+        <StorePhoto wide />
+
+        <div className={styles.prose}>
+          <h2>How many bottles can we sell?</h2>
+          <p>
+            The team kept sales, stock and customer balances in separate records.
+            Subtracting sales from purchases gave them an estimate, but that
+            number could include a damaged bottle or one set aside for personal use.
+          </p>
+          <p>
+            I gave each fragrance two counts: what the records suggest is left
+            and what the team has confirmed is available to sell. Only the second
+            number counts at checkout. Staff can look back at each delivery, sale
+            or correction to see why the numbers differ.
+          </p>
+
+          <h2>From a phone to the packing desk</h2>
+          <p>
+            Customers can browse the collection on a phone, pay online and come
+            back to track an order or download a receipt. I kept the original
+            price on each order so a later price change won’t alter an old receipt.
+          </p>
+          <p>
+            If two customers try to buy the last bottle, the store holds it
+            for the first person to reach checkout. It only marks the order paid
+            and deducts stock once Cashfree confirms the payment.
+          </p>
+          <p>
+            The team now has one place to check orders, customer histories,
+            outstanding balances and low stock. They can also update product
+            details themselves.
+          </p>
+
+          <h2>Checking a real order</h2>
+          <p>
+            I followed a live ₹499 payment through the store. I checked the paid
+            order, the change in stock, the receipt and both confirmation emails.
+            A live refund was still untested at that release.
+          </p>
+
+          <details>
+            <summary>Technical notes and release tests</summary>
+            <p>
+              I built the storefront with Next.js, React and TypeScript, and
+              the API with Django REST Framework. I used PostgreSQL transactions
+              and row locks for stock reservations, and signed Cashfree webhooks
+              for payment updates.
+            </p>
+            <p>
+              I deployed the storefront on Vercel and the Docker services on
+              Oracle Cloud, with Neon PostgreSQL, Redis and Celery. The release
+              checks included {himandiTests.backend} backend tests and {himandiTests.browser} browser tests. All passed.
+            </p>
+          </details>
+          <Link href="/#work" className={styles.link}>← Back to my work</Link>
+        </div>
+      </article>
+    </Portfolio>
+  );
+}

@@ -72,7 +72,6 @@ export default function Skills() {
           eyebrow="Toolkit"
           title="What I build with"
           description="Hover, focus or tap any tile to see what I actually used it for."
-          beat="Earned through the systems above, not collected."
         />
 
         {/* the shared stage holds the tag sphere for this chapter — this block
@@ -246,9 +245,8 @@ export default function Skills() {
         </Reveal>
 
         <ChapterOutro
-          line="Tools are a claim too. The next section is the part you can check yourself."
           href="#certifications"
-          cta="Verify all of it"
+          cta="Education and certificates"
         />
       </div>
     </section>
