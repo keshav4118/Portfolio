@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">One build, one release decision</title>
+  <desc id="desc">Illustrated Jenkins workflow. Checks review the code, dependencies, secrets, container and infrastructure. A critical finding puts the example release on hold.</desc>
+  <defs>
+    <linearGradient id="bg" x2=".95" y2="1"><stop stop-color="#f9fcff"/><stop offset="1" stop-color="#dceff8"/></linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#496986" opacity=".2"/></pattern>
+    <style>
+      text{font-family:Inter,Arial,sans-serif;fill:#112b49;font-size:32px;font-weight:700}
+      .eyebrow,.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;font-weight:600;font-size:23px}
+      .eyebrow{letter-spacing:2px;fill:#07615f;font-size:20px}
+      .heading{font-size:58px;letter-spacing:-2px}
+      .note{font-size:25px;font-weight:400;fill:#496986}
+      .panel{fill:#fff;stroke:#ccdeea;stroke-width:2}
+      .accent{fill:#006f64}
+      .muted{fill:#496986}
+    </style>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v780H0z"/>
+  <path fill="url(#dots)" d="M0 0h1200v780H0z"/>
+  <path d="M64 59h32" stroke="#07615f" stroke-width="5" stroke-linecap="round"/>
+  <text x="116" y="66" class="eyebrow">RELEASE SECURITY</text>
+  <text x="1136" y="66" text-anchor="end" class="eyebrow">ILLUSTRATION   /   01</text>
+  <text x="62" y="154" class="heading">One build, one release decision</text>
+  <text x="65" y="213" class="note">Example build 042  /  Jenkins checks the change before publishing the image.</text>
+  <path d="M300 475H410M790 475H900M370 342V607M370 342H410M370 607H410M830 342V607M790 342H830M790 607H830" fill="none" stroke="#72acb7" stroke-width="5"/>
+  <path d="M884 462l14 13-14 13" fill="none" stroke="#367d8f" stroke-width="6"/>
+  <rect x="64" y="351" width="245" height="248" rx="22" fill="#123554"/>
+  <g text-anchor="middle">
+    <g stroke="#7de7d4" stroke-width="5" fill="none" stroke-linejoin="round">
+      <path d="M187 392l38 21v43l-38 22-38-22v-43ZM149 413l38 22 38-22M187 435v43"/>
+    </g>
+    <text x="187" y="531" style="fill:white">Build 042</text>
+    <text x="187" y="568" class="mono" style="fill:#b6dbee">Jenkins</text>
+    <rect x="410" y="292" width="380" height="100" rx="19" class="panel"/>
+    <rect x="410" y="425" width="380" height="100" rx="19" class="panel"/>
+    <rect x="410" y="557" width="380" height="100" rx="19" class="panel"/>
+    <text x="600" y="353" style="font-size:29px">Code &amp; secrets</text>
+    <text x="600" y="485" style="font-size:29px">Dependencies</text>
+    <text x="600" y="617" style="font-size:29px">Image &amp; infrastructure</text>
+    <rect x="900" y="351" width="236" height="248" rx="22" fill="#fff4e3" stroke="#efb471" stroke-width="2"/>
+    <circle cx="1018" cy="436" r="41" fill="#ac4314"/>
+    <path d="M1009 420v32m18-32v32" stroke="white" stroke-width="10" stroke-linecap="round"/>
+    <text x="1018" y="531" style="fill:#9e3812">On hold</text>
+    <text x="1018" y="568" class="mono" style="fill:#9e3812">1 critical</text>
+  </g>
+</svg>

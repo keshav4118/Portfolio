@@ -12,15 +12,23 @@ const software = [
   ["DevSecOps Pipeline", "devsecops"],
 ];
 
-async function checkScreens(container) {
-  const gallery = container.getByRole("figure", { name: "QA screenshots" });
-  for (const [name, slug] of [["Overview", "overview"], ["Test runs", "runs"], ["Bugs", "bugs"]]) {
+const galleries = {
+  "qa-platform": ["Overview:qa-overview.png", "Test runs:qa-runs.png", "Bugs:qa-bugs.png"],
+  agents: ["Plan:ai-plan.svg", "Files:ai-guard.svg", "Guide:ai-guide.svg"],
+  hrms: ["Payroll:hrms-payroll.png", "Approvals:hrms-approvals.png", "Audit:hrms-audit.png"],
+  devsecops: ["Checks:release-checks.svg", "Decision:release-gate.svg", "Reports:release-reports.svg"],
+};
+
+async function checkScreens(container, id) {
+  const gallery = container.getByRole("figure", { name: /screenshots|illustrations/ });
+  for (const view of galleries[id]) {
+    const [name, asset] = view.split(":");
     const button = gallery.getByRole("button", { name, exact: true });
     await button.click();
-    await gallery.locator(`img[src="/qa-${slug}.png"]`).evaluate(img => img.decode());
+    await gallery.locator(`img[src="/${asset}"]`).evaluate(img => img.decode());
     assert.equal(await button.getAttribute("aria-pressed"), "true");
-    assert.equal(await gallery.getByRole("link").getAttribute("href"), "/qa-" + slug + ".png");
-    assert.match(await gallery.innerText(), /Demo data/);
+    assert.equal(await gallery.getByRole("link").getAttribute("href"), "/" + asset);
+    assert.match(await gallery.innerText(), asset.endsWith(".png") ? /Demo data/ : /Illustrated example/);
     assert.ok(await gallery.evaluate(el => el.scrollWidth <= el.clientWidth + 1));
   }
 }
@@ -31,20 +39,23 @@ async function checkSoftware(page, width) {
   assert.match(await page.locator("#software").innerText(), /prototype/i);
   for (const [name, id] of software) {
     const card = cards.filter({ has: page.getByRole("heading", { name, exact: true }) });
-    const isQA = id === "qa-platform";
+    const kind = ["hrms", "qa-platform"].includes(id) ? "screenshots" : "illustrations";
     const image = card.getByRole("img");
-    assert.equal(await image.getAttribute("src"), isQA ? "/qa-overview.png" : "/" + id + ".svg");
+    assert.equal(await image.getAttribute("src"), "/" + galleries[id][0].split(":")[1]);
     assert.ok(await image.isVisible());
-    if (isQA) {
-      const preview = card.getByRole("link", { name: "View QA screenshots" });
-      if (width < 1000) await preview.tap();
-      else await preview.click();
-      const popup = page.getByRole("dialog", { name: name + " screenshots" });
-      await checkScreens(popup);
-      if (width < 1000) await popup.getByRole("button", { name: /Close/ }).tap();
-      else await page.keyboard.press("Escape");
-      await popup.waitFor({ state: "hidden" });
-    }
+    assert.ok(await image.evaluate(img => {
+      const frame = img.parentElement.getBoundingClientRect();
+      const box = img.getBoundingClientRect();
+      return box.top >= frame.top && box.bottom <= frame.bottom;
+    }), name + " cover is clipped");
+    const preview = card.getByRole("link", { name: "View " + name + " " + kind });
+    if (width < 1000) await preview.tap();
+    else await preview.click();
+    const popup = page.getByRole("dialog", { name: name + " " + kind });
+    await checkScreens(popup, id);
+    if (width < 1000) await popup.getByRole("button", { name: /Close/ }).tap();
+    else await page.keyboard.press("Escape");
+    await popup.waitFor({ state: "hidden" });
     const link = card.locator('a[href^="/engineering#"]');
     assert.equal(await link.getAttribute("href"), "/engineering#" + id);
     if (width !== 390 && width !== 1440) continue;
@@ -60,8 +71,9 @@ async function checkSoftware(page, width) {
     await target.getByRole("button", { name: /case study/i }).click();
     const dialog = page.getByRole("dialog", { name: name + " case study" });
     await dialog.getByRole("heading", { name: "Outcome" }).waitFor();
-    if (isQA) {
-      await checkScreens(dialog);
+    await checkScreens(dialog, id);
+    if (id === "agents") assert.doesNotMatch(await dialog.innerText(), /self-healing|ChromaDB|Git checkpoint|Eight agent/i);
+    if (id === "qa-platform") {
       assert.match(await dialog.innerText(), /246 passing backend tests/);
       assert.doesNotMatch(await dialog.innerText(), /61\/61|ZAP|sqlmap|Ollama/);
     }
@@ -214,7 +226,10 @@ try {
   await plain.waitForURL("**/#work");
   await plain.getByRole("link", { name: "Software & automation" }).click();
   await plain.waitForURL("**/#software");
-  assert.equal(await plain.getByRole("link", { name: "View QA screenshots" }).getAttribute("href"), "/qa-overview.png");
+  for (const [name, id] of software) {
+    const preview = plain.getByRole("link", { name: "View " + name, exact: false });
+    assert.equal(await preview.getAttribute("href"), "/" + galleries[id][0].split(":")[1]);
+  }
   await plain.locator("#software article").first().waitFor();
   assert.equal(await plain.locator("#software img").count(), software.length);
   console.log("Preview and project navigation without JavaScript passed");

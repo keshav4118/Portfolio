@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">A guide for the next developer</title>
+  <desc id="desc">Selected details from the HOWTO.md file produced from an example plan for Studio Bookings.</desc>
+  <defs>
+    <linearGradient id="bg" x2=".95" y2="1"><stop stop-color="#11192f"/><stop offset="1" stop-color="#29204f"/></linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#c0c8e9" opacity=".2"/></pattern>
+    <style>
+      text{font-family:Inter,Arial,sans-serif;fill:#f5f3ff;font-size:32px;font-weight:700}
+      .eyebrow,.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;font-weight:600;font-size:23px}
+      .eyebrow{letter-spacing:2px;fill:#b8a2ff;font-size:20px}
+      .heading{font-size:58px;letter-spacing:-2px}
+      .note{font-size:25px;font-weight:400;fill:#c0c8e9}
+      .panel{fill:#22294a;stroke:#475175;stroke-width:2}
+      .accent{fill:#85ecd1}
+      .muted{fill:#c0c8e9}
+    </style>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v780H0z"/>
+  <path fill="url(#dots)" d="M0 0h1200v780H0z"/>
+  <path d="M64 59h32" stroke="#b8a2ff" stroke-width="5" stroke-linecap="round"/>
+  <text x="116" y="66" class="eyebrow">AI DEVELOPMENT</text>
+  <text x="1136" y="66" text-anchor="end" class="eyebrow">ILLUSTRATION   /   03</text>
+  <text x="62" y="154" class="heading">A guide for the next developer</text>
+  <text x="65" y="212" class="note">Studio Bookings  /  Selected output from the documentation step</text>
+  <rect x="64" y="268" width="1072" height="430" rx="26" fill="#161a34" stroke="#475175" stroke-width="2"/>
+  <path d="M64 349H1136M405 350V698" stroke="#475175" stroke-width="2"/>
+  <circle cx="110" cy="309" r="9" fill="#ff9685"/><circle cx="142" cy="309" r="9" fill="#ffcb82"/><circle cx="174" cy="309" r="9" fill="#85ecd1"/>
+  <text x="600" y="317" text-anchor="middle" class="mono">HOWTO.md</text>
+  <text x="106" y="426" class="eyebrow">SETUP</text>
+  <text x="106" y="482">Django API</text><text x="106" y="528" class="mono accent">:8000</text>
+  <text x="106" y="596">React App</text><text x="106" y="642" class="mono accent">:3000</text>
+  <text x="457" y="426" class="eyebrow">MODULES BUILT</text>
+  <text x="457" y="479">Classes, Bookings</text>
+  <text x="457" y="554" class="eyebrow">API ENDPOINTS</text>
+  <rect x="457" y="585" width="93" height="50" rx="11" fill="#144545"/>
+  <text x="482" y="619" class="mono accent">GET</text>
+  <text x="577" y="618" class="mono">/api/classes/</text>
+  <text x="846" y="618" class="note">List classes</text>
+</svg>

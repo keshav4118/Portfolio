@@ -93,7 +93,8 @@ export default function MoreSystems() {
                         className="inline-flex min-h-11 items-center font-medium transition hover:opacity-80 fine:min-h-0"
                         style={{ color: "var(--chapter-text)" }}
                       >
-                        Read the case study
+                        {p.diagram === "hrms" ? "Screenshots & case study" :
+                          p.diagram === "devsecops" ? "Workflow & case study" : "Read the case study"}
                       </button>
                     )}
                     {p.links?.github && (

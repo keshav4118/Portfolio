@@ -7,12 +7,16 @@
   background: linear-gradient(125deg, #d0e4fc, #b5bff0);
   cursor: zoom-in;
 }
+.preview[data-project="agents"] { background: linear-gradient(135deg, #dfd8fc, #a49add); }
+.preview[data-project="hrms"] { background: linear-gradient(135deg, #d9dfff, #b2b6ee); }
+.preview[data-project="devsecops"] { background: linear-gradient(135deg, #cbedea, #9abdd9); }
 .preview img {
   position: absolute;
-  width: 88%;
+  width: 84%;
   height: auto;
-  top: 6%;
-  left: 6%;
+  top: 48.5%;
+  transform: translateY(-50%);
+  left: 8%;
   box-shadow: 0 6px 24px #15265135;
   border-radius: 7px;
 }

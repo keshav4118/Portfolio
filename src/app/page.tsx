@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { QaPreview } from "@/components/projects/QaScreens";
+import { ProjectPreview } from "@/components/projects/ProjectScreens";
 import Introduction from "@/components/Introduction";
 import { Portfolio, StoreLink, StorePhoto } from "@/components/Portfolio";
 import styles from "@/components/portfolio.module.css";
@@ -126,10 +126,7 @@ export default function Home() {
         <div className={`${styles.pair} ${styles.tools}`} id="software">
           {projects.map(({ name, diagram, homepage }) => homepage && diagram && (
             <article key={diagram}>
-              {diagram === "qa-platform" ? <QaPreview /> : (
-                <Image src={`/${diagram}.svg`} width={720} height={430} unoptimized
-                  alt={`Workflow illustration for ${name}`} />
-              )}
+              <ProjectPreview id={diagram} name={name} />
               <p className={styles.label}>{homepage.label}</p>
               <h3>{name}</h3>
               <p>{homepage.summary}</p>

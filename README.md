@@ -17,7 +17,14 @@
   using the `diagram` key in `src/data/site.ts`. QA uses three screenshots of
   the actual interface with fictional data in `public/qa-*.png`. Their sample
   results are distinct from the project's September 2026 acceptance figures.
-  Only use demo data in public previews. The other three use SVG illustrations.
+  AuditReady uses three screenshots of the actual UI with mocked responses
+  and fictional records (`public/hrms-*.png`). Never use real employee data.
+  The AI workflow diagrams (`ai-*.svg`) illustrate local routing, same-manager
+  ownership checks and a sample HOWTO, not an end-to-end model run. The
+  DevSecOps visuals (`release-*.svg`) illustrate fictional builds, not client
+  reports. Edit the shared homepage and case-study galleries in
+  `src/components/projects/ProjectScreens.tsx` and exercise them with
+  `node tools/portfolio-smoke.mjs http://127.0.0.1:4176` against a local build.
 - `/work/himandi`: the [HIM&I](https://www.himandi.in/) shop, inventory and payment
   case study. The photo is the store’s public [banner](https://www.himandi.in/hero/hero-banner.jpg),
   served locally to avoid a dependency on the store at page load.

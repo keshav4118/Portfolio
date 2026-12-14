@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">Who can change this file?</title>
+  <desc id="desc">The backend creates models.py. In this example a different writer attempts an overwrite. The same file manager refuses the change.</desc>
+  <defs>
+    <linearGradient id="bg" x2=".95" y2="1"><stop stop-color="#11192f"/><stop offset="1" stop-color="#29204f"/></linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#c0c8e9" opacity=".2"/></pattern>
+    <style>
+      text{font-family:Inter,Arial,sans-serif;fill:#f5f3ff;font-size:32px;font-weight:700}
+      .eyebrow,.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;font-weight:600;font-size:23px}
+      .eyebrow{letter-spacing:2px;fill:#b8a2ff;font-size:20px}
+      .heading{font-size:58px;letter-spacing:-2px}
+      .note{font-size:25px;font-weight:400;fill:#c0c8e9}
+      .panel{fill:#22294a;stroke:#475175;stroke-width:2}
+      .accent{fill:#85ecd1}
+      .muted{fill:#c0c8e9}
+    </style>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v780H0z"/>
+  <path fill="url(#dots)" d="M0 0h1200v780H0z"/>
+  <path d="M64 59h32" stroke="#b8a2ff" stroke-width="5" stroke-linecap="round"/>
+  <text x="116" y="66" class="eyebrow">AI DEVELOPMENT</text>
+  <text x="1136" y="66" text-anchor="end" class="eyebrow">ILLUSTRATION   /   02</text>
+  <text x="62" y="154" class="heading">Who can change this file?</text>
+  <text x="65" y="213" class="note">Studio Bookings  /  Two writers, one tracked file</text>
+  <rect x="64" y="270" width="355" height="141" rx="24" class="panel"/>
+  <rect x="64" y="463" width="355" height="141" rx="24" class="panel"/>
+  <text x="100" y="331">Backend</text><text x="100" y="374" class="mono accent">create_file()</text>
+  <text x="100" y="524">Frontend</text><text x="100" y="567" class="mono" style="fill:#ffc383">update_file()</text>
+  <path d="M419 340H629m-15-15 15 15-15 15" stroke="#85ecd1" stroke-width="5" fill="none"/>
+  <path d="M419 533H592" stroke="#ffc383" stroke-dasharray="9 10" stroke-width="5"/>
+  <circle cx="596" cy="533" r="23" fill="#ffc383"/>
+  <path d="m588 525 16 16m0-16-16 16" stroke="#372546" stroke-width="5" stroke-linecap="round"/>
+  <rect x="659" y="270" width="477" height="334" rx="24" fill="#161a34" stroke="#6759a3" stroke-width="2"/>
+  <path d="M660 361H1135" stroke="#475175" stroke-width="2"/>
+  <text x="699" y="326" class="mono">backend/models.py</text>
+  <path d="M1051 312v-9a10 10 0 0 1 20 0v9" stroke="#b8a2ff" stroke-width="5" fill="none"/>
+  <rect x="1043" y="310" width="36" height="25" rx="6" fill="#b8a2ff"/>
+  <text x="699" y="430" class="mono"><tspan style="fill:#c7a6ff">class</tspan> Booking:</text>
+  <text x="753" y="471" class="mono muted">pass</text>
+  <text x="699" y="554" class="mono accent">Original preserved</text>
+  <text x="65" y="693" style="font-size:28px">The second write is skipped.</text>
+</svg>
