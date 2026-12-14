@@ -1,6 +1,7 @@
 "use client";
 
 import type { Project } from "@/data/site";
+import { QaGallery } from "./QaScreens";
 import FlowDiagram from "../diagrams/FlowDiagram";
 import { FLOWS } from "../diagrams/flows";
 import { Demo } from "../demos/demoData";
@@ -39,6 +40,8 @@ export default function CaseStudyBody({ project }: { project: Project }) {
           {project.caseStudy.problem}
         </p>
       </div>
+
+      {project.diagram === "qa-platform" && <QaGallery />}
 
       {project.diagram && (
         <div className="mt-8">

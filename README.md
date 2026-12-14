@@ -11,11 +11,13 @@
   homepage. The engineering page shows matching and analysis examples from
   [ReconSyde’s product page](https://www.reconsyde.io/reconcilation.html),
   not screenshots of a signed-in client environment.
-  The `#software` section introduces QA Automation Platform, Autonomous AI
+  The `#software` section introduces Generic QA Automation Tool, Autonomous AI
   Development Pipeline, AuditReady HRMS and DevSecOps Pipeline. Each uses
   the project's `homepage` copy and links to its matching engineering card
-  using the `diagram` key in `src/data/site.ts`. The four matching SVGs in
-  `public/` are original workflow illustrations, not customer screenshots.
+  using the `diagram` key in `src/data/site.ts`. QA uses three screenshots of
+  the actual interface with fictional data in `public/qa-*.png`. Their sample
+  results are distinct from the project's September 2026 acceptance figures.
+  Only use demo data in public previews. The other three use SVG illustrations.
 - `/work/himandi`: the [HIM&I](https://www.himandi.in/) shop, inventory and payment
   case study. The photo is the store’s public [banner](https://www.himandi.in/hero/hero-banner.jpg),
   served locally to avoid a dependency on the store at page load.

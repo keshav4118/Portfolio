@@ -56,27 +56,6 @@ const reconsydeTabs: JsonTab[] = [
   },
 ];
 
-const qaLines: TerminalLine[] = [
-  { text: "qa-platform run --suite acme-web --env staging", kind: "cmd" },
-  { text: "compiling  acme_regression_v4.xlsx", kind: "dim", delay: 380 },
-  { text: "  → 61 cases · 4 roles · 3 data sets", kind: "out" },
-  { text: "  → pydantic validation ................ ok", kind: "ok" },
-  { text: "planning execution", kind: "dim", delay: 300 },
-  { text: "  ui        playwright   38 cases", kind: "out" },
-  { text: "  api       httpx        17 cases", kind: "out" },
-  { text: "  perf      k6           4 profiles", kind: "out" },
-  { text: "  security  zap          2 scans", kind: "out" },
-  { text: "", kind: "out" },
-  { text: "running ui/playwright  ████████████████  38/38", kind: "ok", delay: 700 },
-  { text: "running api/httpx      ████████████████  17/17", kind: "ok", delay: 500 },
-  { text: "running perf/k6        p95 412ms  (budget 800ms)", kind: "ok", delay: 500 },
-  { text: "running security/zap   0 high · 2 informational", kind: "warn", delay: 450 },
-  { text: "", kind: "out" },
-  { text: "evidence  247 artefacts captured, sanitised", kind: "dim" },
-  { text: "VERDICT   RELEASE-READY  61/61 passed", kind: "ok", delay: 420 },
-  { text: "report    ./out/acme-staging-20260830.html", kind: "dim" },
-];
-
 const roadmapLines: TerminalLine[] = [
   { text: "codelab submit two-sum --day 42", kind: "cmd" },
   { text: "booting pyodide (CPython → wasm) in worker…", kind: "dim", delay: 520 },
@@ -100,8 +79,6 @@ export function Demo({ demo }: { demo: DemoKey }) {
   switch (demo) {
     case "reconsyde-json":
       return <JsonViewer title="reconsyde · ingest" tabs={reconsydeTabs} />;
-    case "qa-terminal":
-      return <Terminal title="qa-platform" lines={qaLines} />;
     case "roadmap-terminal":
       return <Terminal title="code-lab" lines={roadmapLines} />;
   }

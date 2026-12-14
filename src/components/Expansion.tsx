@@ -128,7 +128,7 @@ function ExpansionCard({
               onClick={() => onOpen(project)}
               className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/4 min-h-11 fine:min-h-0 px-3 py-1.5 font-mono text-[12px] fine:text-[11px] text-white/62 transition hover:border-white/25 hover:text-white"
             >
-              Deep-dive case study
+              {project.diagram === "qa-platform" ? "Screenshots & case study" : "Deep-dive case study"}
             </button>
           )}
         </div>

@@ -1,0 +1,79 @@
+.preview {
+  display: block;
+  position: relative;
+  aspect-ratio: 720 / 430;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(125deg, #d0e4fc, #b5bff0);
+  cursor: zoom-in;
+}
+.preview img {
+  position: absolute;
+  width: 88%;
+  height: auto;
+  top: 6%;
+  left: 6%;
+  box-shadow: 0 6px 24px #15265135;
+  border-radius: 7px;
+}
+.preview > span {
+  position: absolute;
+  bottom: 4%;
+  right: 3%;
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  border-radius: 2rem;
+  background: #182851;
+  color: white;
+  font-size: clamp(.72rem, 1vw, .85rem);
+  font-weight: 600;
+  line-height: 1;
+  padding: .55rem .85rem;
+}
+.preview > span span { font-size: 1.15rem; }
+.dialog {
+  margin: auto;
+  width: min(94vw, 1040px);
+  max-height: 94dvh;
+  padding: clamp(.75rem, 2.3vw, 1.5rem);
+  border: none;
+  border-radius: 18px;
+  background: #11182a;
+  color: white;
+  overscroll-behavior: contain;
+}
+.dialog::backdrop { background: #0c1122bf; }
+:global(body):has(.dialog[open]) { overflow: hidden; }
+.bar, .tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+.bar { justify-content: space-between; }
+.gallery { margin-top: 1.25rem; color: white; }
+.dialog .gallery { margin-top: .55rem; }
+.tabs button, .bar button {
+  min-height: 44px;
+  padding: .4rem clamp(.55rem, 1vw, .95rem);
+  font-size: .85rem;
+  border-radius: 9px;
+  color: #e0e7ff;
+  background: #ffffff10;
+  cursor: pointer;
+}
+.tabs button:hover, .bar button:hover { background: #ffffff25; }
+.tabs button[aria-pressed="true"] { background: #dce7ff; color: #142859; }
+.canvas {
+  display: grid;
+  place-items: center;
+  margin: .8rem 0;
+  border-radius: 10px;
+  background: #f4f6f8;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.canvas img { width: 100%; aspect-ratio: 1180 / 766; max-height: 56dvh; object-fit: contain; }
+.gallery figcaption { color: #dce4f8; font-size: .9rem; line-height: 1.55; }
+.gallery figcaption span { display: block; font-size: .8rem; color: #becce6; }

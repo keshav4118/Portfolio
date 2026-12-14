@@ -109,7 +109,7 @@ export const skillGroups: SkillGroup[] = [
       { name: "LangChain", icon: "langchain", use: "Tool binding, structured output and retrieval chains across agent roles." },
       { core: true, name: "RAG", use: "Past-project context injected into the planner before every LLM call." },
       { core: true, name: "ChromaDB", use: "Vector store for project memory, scoped per run and version-controlled." },
-      { core: true, name: "Ollama", icon: "ollama", use: "Local LLM drafting for QA test intent — reviewed by a human before it runs." },
+      { core: true, name: "Ollama", icon: "ollama", use: "Local model integration for reviewing proposed QA test steps." },
       { name: "Hugging Face", icon: "huggingface", use: "FinBERT sentiment scoring over market news in TradeSage." },
       { name: "Agent design", use: "File-ownership protection and self-healing fix loops between generating agents." },
       { name: "Prompt contracts", use: "Typed task envelopes so agent output is validated, not trusted." },
@@ -218,7 +218,7 @@ export type DiagramKey =
   | "tradesage"
   | "devsecops";
 
-export type DemoKey = "reconsyde-json" | "qa-terminal" | "roadmap-terminal";
+export type DemoKey = "reconsyde-json" | "roadmap-terminal";
 
 /**
  * Tier drives hierarchy, not just ordering:
@@ -379,57 +379,54 @@ export const projects: Project[] = [
   },
   {
     tier: "expansion",
-    name: "QA Automation Platform",
+    name: "Generic QA Automation Tool",
     homepage: {
       label: "Software testing",
-      summary: "The analysts I worked with already wrote their tests in Excel. I built a tool that runs those tests straight from the spreadsheet and shows exactly where a check failed, with screenshots.",
-      link: "See how a test runs",
+      summary: "I built a tool that turns the test cases analysts already write in Excel into repeatable checks for websites and APIs. When a check fails, the team can see the exact step, review the evidence and track the fix.",
+      link: "How the testing works",
     },
-    status: "Internal platform · in use",
-    ownership: ["Platform architecture", "Excel → JSON test compiler", "Plugin execution engine", "Evidence and release gating"],
-    tagline: "Configuration-driven black-box QA",
+    status: "Internal tool",
+    ownership: ["Test case compiler", "Browser and API testing", "Test reports and release checks"],
+    tagline: "One testing workflow for different products, without needing their source code.",
     description:
-      "Clients onboard any web or API product with just URLs, roles and an Excel template of test cases — no source code. The platform compiles that template into a normalized JSON test model and runs it through a plugin-based engine (Playwright for UI, httpx for API, k6/Locust for performance, ZAP/sqlmap for security), producing evidence-rich reports and a release-readiness verdict.",
-    stack: ["FastAPI", "Next.js", "Playwright", "PostgreSQL", "Pydantic", "Ollama", "k6", "Docker"],
+      "Teams map each product’s screens, API calls and user roles once, then upload their Excel test cases. They can schedule repeat runs, check performance under load and review problems before a release.",
+    stack: ["FastAPI", "Next.js", "Playwright", "httpx", "PostgreSQL", "k6", "Locust", "Celery"],
     metrics: [
-      { value: "166", label: "backend tests" },
-      { value: "61/61", label: "browser acceptance" },
-      { value: "4", label: "test engines" },
+      { value: "246", label: "backend tests passed" },
+      { value: "84/84", label: "browser checks passed" },
+      { value: "3", label: "UI, API & load testing" },
     ],
     category: "Platform",
     accent: "violet",
     featured: true,
-    /** the beat this project plays in the arc */
-    arc: "Analysts can run tests from a spreadsheet without access to the application’s source code.",
     diagram: "qa-platform",
-    demo: "qa-terminal",
     caseStudy: {
       context:
-        "QA teams onboarding a new client product were rewriting the same Playwright and API scaffolding every time, and the resulting suites were unreadable to the analysts who actually owned the test cases.",
+        "A checkout, an appointment form and a billing portal all work differently. But the people testing them need answers to the same questions: what changed, what broke, and can we release?",
       problem:
-        "Test intent lived in Excel; test execution lived in code. The two drifted constantly, and nobody could answer 'is this release ready?' without reading a CI log.",
+        "Analysts described what should happen in spreadsheets. Engineers maintained separate test scripts. When a screen changed, the two could drift apart, and a failure in a log rarely told the analyst what to do next.",
       approach: [
         {
-          title: "Excel as the source of truth",
-          body: "A parser compiles the client's test template into a normalised JSON test model — steps, roles, data, assertions — validated by Pydantic before anything runs.",
+          title: "Keep the spreadsheet",
+          body: "I built a compiler that checks the workbook and points to invalid rows. It converts valid steps, roles and expected results into a common test format.",
         },
         {
-          title: "Plugin execution engine",
-          body: "One model, four executors: Playwright for UI, httpx for API, k6/Locust for load, ZAP and sqlmap for security. Adding an engine does not change the model.",
+          title: "Check the setup before a run",
+          body: "Teams map each product’s fields, controls and API endpoints. The launcher explains which tests can run with the selected data and what is missing for the others.",
         },
         {
-          title: "Evidence, not logs",
-          body: "Every step captures sanitised evidence — screenshots, request/response pairs, timings — attached to the case that produced it.",
+          title: "Schedule repeat checks",
+          body: "Playwright checks the browser and httpx checks API responses. Teams can also set limits for response times and errors in k6 or Locust load tests.",
         },
         {
-          title: "Human-reviewed LLM drafting",
-          body: "A local Ollama model drafts test steps from a page or endpoint, but a human approves before anything enters the model. The LLM never writes directly into an executable suite.",
+          title: "Trace a failure to a decision",
+          body: "Reviewers can inspect sanitised screenshots and request details, track a bug through retesting and see which issues still block a release.",
         },
       ],
       outcome: [
-        "166 backend tests and a 61/61 browser acceptance flow.",
-        "New client products onboard with URLs, roles and a spreadsheet — no code.",
-        "Release readiness is a verdict with evidence behind it, not a log to interpret.",
+        "Analysts can update test cases without rewriting the underlying automation.",
+        "A release report brings together failed checks, open bugs and the evidence behind the decision.",
+        "The platform’s own 11 September 2026 test run recorded 246 passing backend tests and 84 of 84 browser acceptance checks.",
       ],
     },
   },

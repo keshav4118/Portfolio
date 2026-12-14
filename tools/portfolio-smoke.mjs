@@ -6,11 +6,24 @@ const baseURL = process.argv[2] || "http://127.0.0.1:4176";
 const browser = await chromium.launch();
 const rajat = "https://rajat-rathore-portfolio.netlify.app/";
 const software = [
-  ["QA Automation Platform", "qa-platform"],
+  ["Generic QA Automation Tool", "qa-platform"],
   ["Autonomous AI Development Pipeline", "agents"],
   ["AuditReady HRMS", "hrms"],
   ["DevSecOps Pipeline", "devsecops"],
 ];
+
+async function checkScreens(container) {
+  const gallery = container.getByRole("figure", { name: "QA screenshots" });
+  for (const [name, slug] of [["Overview", "overview"], ["Test runs", "runs"], ["Bugs", "bugs"]]) {
+    const button = gallery.getByRole("button", { name, exact: true });
+    await button.click();
+    await gallery.locator(`img[src="/qa-${slug}.png"]`).evaluate(img => img.decode());
+    assert.equal(await button.getAttribute("aria-pressed"), "true");
+    assert.equal(await gallery.getByRole("link").getAttribute("href"), "/qa-" + slug + ".png");
+    assert.match(await gallery.innerText(), /Demo data/);
+    assert.ok(await gallery.evaluate(el => el.scrollWidth <= el.clientWidth + 1));
+  }
+}
 
 async function checkSoftware(page, width) {
   const cards = page.locator("#software article");
@@ -18,10 +31,21 @@ async function checkSoftware(page, width) {
   assert.match(await page.locator("#software").innerText(), /prototype/i);
   for (const [name, id] of software) {
     const card = cards.filter({ has: page.getByRole("heading", { name, exact: true }) });
-    const image = card.getByRole("img", { name: "Workflow illustration for " + name });
-    assert.equal(await image.getAttribute("src"), "/" + id + ".svg");
+    const isQA = id === "qa-platform";
+    const image = card.getByRole("img");
+    assert.equal(await image.getAttribute("src"), isQA ? "/qa-overview.png" : "/" + id + ".svg");
     assert.ok(await image.isVisible());
-    const link = card.getByRole("link");
+    if (isQA) {
+      const preview = card.getByRole("link", { name: "View QA screenshots" });
+      if (width < 1000) await preview.tap();
+      else await preview.click();
+      const popup = page.getByRole("dialog", { name: name + " screenshots" });
+      await checkScreens(popup);
+      if (width < 1000) await popup.getByRole("button", { name: /Close/ }).tap();
+      else await page.keyboard.press("Escape");
+      await popup.waitFor({ state: "hidden" });
+    }
+    const link = card.locator('a[href^="/engineering#"]');
     assert.equal(await link.getAttribute("href"), "/engineering#" + id);
     if (width !== 390 && width !== 1440) continue;
     if (width === 390) await link.tap();
@@ -36,6 +60,11 @@ async function checkSoftware(page, width) {
     await target.getByRole("button", { name: /case study/i }).click();
     const dialog = page.getByRole("dialog", { name: name + " case study" });
     await dialog.getByRole("heading", { name: "Outcome" }).waitFor();
+    if (isQA) {
+      await checkScreens(dialog);
+      assert.match(await dialog.innerText(), /246 passing backend tests/);
+      assert.doesNotMatch(await dialog.innerText(), /61\/61|ZAP|sqlmap|Ollama/);
+    }
     await page.keyboard.press("Escape");
     await dialog.waitFor({ state: "hidden" });
     await page.goBack();
@@ -185,6 +214,7 @@ try {
   await plain.waitForURL("**/#work");
   await plain.getByRole("link", { name: "Software & automation" }).click();
   await plain.waitForURL("**/#software");
+  assert.equal(await plain.getByRole("link", { name: "View QA screenshots" }).getAttribute("href"), "/qa-overview.png");
   await plain.locator("#software article").first().waitFor();
   assert.equal(await plain.locator("#software img").count(), software.length);
   console.log("Preview and project navigation without JavaScript passed");
