@@ -3,103 +3,445 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111211" />
     <meta name="robots" content="noindex,nofollow" />
-    <title>Apex Finish | Austin auto detailing</title>
-    <meta name="description" content="A fictional Austin detailing studio with a service menu and an interactive price estimator." />
-    <meta property="og:title" content="Apex Finish | Austin auto detailing" />
+    <title>Apex Finish | Auto detailing in Austin, TX</title>
+    <meta
+      name="description"
+      content="Compare three detailing services and see how much time to set aside for your car. A fictional Austin studio."
+    />
+    <link rel="canonical" href="https://buildwithkeshav.com/demos/apex-finish" />
+    <meta property="og:title" content="Apex Finish | Auto detailing in Austin, TX" />
     <meta property="og:type" content="website" />
-    <meta property="og:description" content="A fictional Austin detailing studio with a service menu and an interactive price estimator." />
+    <meta
+      property="og:description"
+      content="Compare three detailing services and see how much time to set aside for your car. A fictional Austin studio."
+    />
     <meta property="og:url" content="https://buildwithkeshav.com/demos/apex-finish" />
-    <meta property="og:image" content="https://buildwithkeshav.com/demos/apex-finish/photos/coupe.jpg" />
+    <meta property="og:image" content="https://buildwithkeshav.com/demos/apex-finish/photos/wash.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="preload"
+      href="/demos/apex-finish/fonts/BarlowCondensed-ExtraBoldItalic.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
     <link rel="stylesheet" href="/demos/apex-finish/style.css" />
+    <script src="/demos/apex-finish/shop.js" defer></script>
   </head>
-  <body>
+  <body class="garage" id="top">
+    <a class="skip" href="#main">Skip to content</a>
     <header>
-      <a href="/demos/apex-finish" class="logo"><i>///</i> Apex Finish</a>
-      <nav><a href="#services">Services</a><a class="btn" href="/demos/apex-finish/estimate">Get estimate ↗</a></nav>
-    </header>
-    <main>
-      <div class="hero">
-        <div class="lede">
-          <small><b>●</b> Austin, TX &nbsp; / &nbsp; Auto detailing</small>
-          <h1>Dust off.<br /><b>Gloss on.</b></h1>
-          <p>
-            Hill Country dust in the door jambs? Dog hair in the back seat? Bring it in as it is. We’ll get
-            into the corners.
-          </p>
-          <a class="btn" href="/demos/apex-finish/estimate">Build your detail &nbsp; ↗</a>
-        </div>
-        <figure>
-          <img
-            src="/demos/apex-finish/photos/coupe.jpg"
-            width="1680"
-            height="1320"
-            fetchpriority="high"
-            alt="Black vintage Porsche 911 under warm garage lights"
-          />
-          <figcaption><i>///</i> The finish &nbsp; / &nbsp; 911</figcaption>
-        </figure>
+      <div class="wrap bar">
+        <a class="logo" href="/demos/apex-finish"
+          ><svg class="mark" aria-hidden="true" viewBox="0 0 55 36" fill="currentColor">
+            <path d="M0 35 24 1H32L9 35ZM13 35 36 1H45L54 35H28L34 27H42L39 14L24 35Z" /></svg
+          >Apex Finish</a
+        >
+        <nav id="nav" aria-label="Main">
+          <a href="#services">Services</a><a href="#inspection">In the bay</a><a href="#visit">First visit</a>
+        </nav>
+        <a class="btn" href="/demos/apex-finish/estimate"
+          >Get estimate<svg
+            class="arr"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M2 12H21M13 4L21 12L13 20" /></svg
+        ></a>
+        <button id="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
       </div>
-      <section id="services">
-        <div class="row">
-          <h2>On the lift.</h2>
-          <small>Service menu &nbsp; <b>01 — 03</b></small>
+    </header>
+    <main id="main">
+      <section class="hero" aria-label="Apex Finish studio">
+        <picture id="film"
+          ><source media="(max-width:700px)" srcset="/demos/apex-finish/photos/wash-phone.jpg" />
+          <img
+            fetchpriority="high"
+            decoding="async"
+            src="/demos/apex-finish/photos/wash.jpg"
+            alt="A detailer rinsing a truck in a wash bay"
+        /></picture>
+        <div class="wrap heroText">
+          <div class="label">Auto detailing &nbsp; / &nbsp; Austin, TX</div>
+          <h1>Bring it in<br /><em>dirty.</em></h1>
+          <p>
+            Hill Country dust in the door jambs? Dog hair in the back seat? See what it’ll cost and when you
+            can pick it up.
+          </p>
+          <a class="btn" href="#services"
+            >Find your detail<svg
+              class="arr"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M2 12H21M13 4L21 12L13 20" /></svg
+          ></a>
         </div>
-        <div class="services">
-          <a href="/demos/apex-finish/estimate#outside">
-            <div class="frame">
-              <img
-                src="/demos/apex-finish/photos/exterior.jpg"
-                alt="A car and wheels covered in white wash foam"
-                width="960"
-                height="520"
-              /><small>01</small>
+        <div class="wrap filmControls">
+          <span class="filmtext" id="scene" aria-live="polite">01 &nbsp; / &nbsp; The rinse</span>
+          <div class="frames">
+            <button id="prev" aria-label="Previous photo">
+              <svg
+                class="arr left"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M2 12H21M13 4L21 12L13 20" />
+              </svg></button
+            ><button id="next" aria-label="Next photo">
+              <svg
+                class="arr"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M2 12H21M13 4L21 12L13 20" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="services" class="paper">
+        <div class="wrap pad">
+          <div class="sectionHead">
+            <div>
+              <div class="label">Service menu</div>
+              <h2>What needs work?</h2>
             </div>
-            <div class="row">
-              <h3>Exterior</h3>
-              <span aria-hidden="true">↗</span>
+            <p>
+              These are starting prices for a coupe or sedan. Choose a service to add your vehicle and see the
+              total.
+            </p>
+          </div>
+          <div class="services">
+            <a href="/demos/apex-finish/estimate#outside"
+              ><figure>
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="/demos/apex-finish/photos/exterior.jpg"
+                  alt="Foam clinging to the spokes of a wheel"
+                />
+              </figure>
+              <div class="serviceName">
+                <small>01 &nbsp; / &nbsp; Hand wash &amp; seal</small>
+                <h3>Exterior</h3>
+              </div>
+              <p>
+                Bug marks from a run down I-35? We start with the wheels, hand wash the paint, clear the glass
+                and finish with sealant.
+              </p>
+              <div class="amount"><strong>$95</strong><span>1 hr 30 min</span></div>
+              <span class="arrowbtn"
+                ><svg
+                  class="arr"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path d="M2 12H21M13 4L21 12L13 20" /></svg></span></a
+            ><a href="/demos/apex-finish/estimate#inside"
+              ><figure>
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="/demos/apex-finish/photos/interior.jpg"
+                  alt="A soft brush cleaning the dashboard trim"
+                />
+              </figure>
+              <div class="serviceName">
+                <small>02 &nbsp; / &nbsp; Cabin deep clean</small>
+                <h3>Interior</h3>
+              </div>
+              <p>
+                Crumbs behind the seat buckle, sand in the mats, dust in the vents. We vacuum, spot treat,
+                brush the trim and clean the glass.
+              </p>
+              <div class="amount"><strong>$135</strong><span>2 hr</span></div>
+              <span class="arrowbtn"
+                ><svg
+                  class="arr"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path d="M2 12H21M13 4L21 12L13 20" /></svg></span></a
+            ><a href="/demos/apex-finish/estimate#both"
+              ><figure>
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="/demos/apex-finish/photos/finish.jpg"
+                  alt="A detailer drying the paint with a blue microfiber towel"
+                />
+              </figure>
+              <div class="serviceName">
+                <small>03 &nbsp; / &nbsp; Inside and out</small>
+                <h3>Full detail</h3>
+              </div>
+              <p>
+                Both services in one visit. We clean the cabin, wash and seal the exterior, then check the
+                trim and glass under the bay lights.
+              </p>
+              <div class="amount"><strong>$210</strong><span>3 hr</span></div>
+              <span class="arrowbtn"
+                ><svg
+                  class="arr"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path d="M2 12H21M13 4L21 12L13 20" /></svg></span
+            ></a>
+          </div>
+          <div class="bundle">
+            <span>Having both done together saves <b>$20</b> on a sedan.</span
+            ><a href="/demos/apex-finish/estimate#both"
+              >Compare prices
+              <svg
+                class="arr"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M2 12H21M13 4L21 12L13 20" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section id="inspection">
+        <div class="wrap pad">
+          <div class="sectionHead">
+            <div>
+              <div class="label">In the bay</div>
+              <h2>The last five minutes.</h2>
             </div>
-            <p>Hand wash, wheel cleaning, glass and a protective sealant.</p>
-            <small><b>From $95</b> &nbsp; / &nbsp; 90 min</small>
-          </a>
-          <a href="/demos/apex-finish/estimate#inside">
-            <div class="frame">
-              <img
-                src="/demos/apex-finish/photos/interior.jpg"
-                alt="A brush working along the dashboard of a classic car"
-                width="960"
-                height="520"
-              /><small>02</small>
+            <p>
+              Before the keys go back, we check the spots that are easy to miss. Pick a number on the car to
+              take a closer look.
+            </p>
+          </div>
+          <div class="diagram">
+            <div>
+              <div class="drawing">
+                <img src="/demos/apex-finish/inspection.svg" alt="Side view of a coupe with four inspection points" />
+                <button
+                  class="pin"
+                  aria-label="1. Wheels"
+                  aria-pressed="true"
+                  data-point="0"
+                  style="left: 21%; top: 67%"
+                >
+                  1</button
+                ><button
+                  class="pin"
+                  aria-label="2. Dashboard"
+                  aria-pressed="false"
+                  data-point="1"
+                  style="left: 43%; top: 39%"
+                >
+                  2</button
+                ><button
+                  class="pin"
+                  aria-label="3. Windows"
+                  aria-pressed="false"
+                  data-point="2"
+                  style="left: 66%; top: 31%"
+                >
+                  3</button
+                ><button
+                  class="pin"
+                  aria-label="4. Paint"
+                  aria-pressed="false"
+                  data-point="3"
+                  style="left: 82%; top: 52%"
+                >
+                  4
+                </button>
+              </div>
+              <div class="keys">
+                <button aria-pressed="true" data-point="0"><span>01</span> Wheels</button
+                ><button aria-pressed="false" data-point="1"><span>02</span> Dashboard</button
+                ><button aria-pressed="false" data-point="2"><span>03</span> Windows</button
+                ><button aria-pressed="false" data-point="3"><span>04</span> Paint</button>
+              </div>
             </div>
-            <div class="row">
-              <h3>Interior</h3>
-              <span aria-hidden="true">↗</span>
+            <div class="observations" aria-live="polite">
+              <div id="note0">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="/demos/apex-finish/photos/exterior.jpg"
+                  alt="A wheel and tire covered in white suds"
+                /><small>01 &nbsp; / &nbsp; Wheels</small>
+                <h3>A look behind the spokes</h3>
+                <p>
+                  The face of a wheel can look clean while brake dust sits behind it. We check the inner edges
+                  and the recess around each lug nut.
+                </p>
+              </div>
+              <div id="note1" hidden>
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="/demos/apex-finish/photos/interior.jpg"
+                  alt="A fine brush working along the dash trim"
+                /><small>02 &nbsp; / &nbsp; Dashboard</small>
+                <h3>Where the brush fits</h3>
+                <p>
+                  A towel skips over the seam between the dash and the trim. We use a soft brush to loosen
+                  dust along that line, then wipe it away.
+                </p>
+              </div>
+              <div id="note2" hidden>
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="/demos/apex-finish/photos/glass.jpg"
+                  alt="The edge of a side window against glossy black paint"
+                /><small>03 &nbsp; / &nbsp; Windows</small>
+                <h3>The strip you only see later</h3>
+                <p>
+                  Lower the glass an inch. That narrow strip along the top often hides under the seal, so we
+                  clean it before the final check.
+                </p>
+              </div>
+              <div id="note3" hidden>
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="/demos/apex-finish/photos/beads.jpg"
+                  alt="Water beads catching the reflection of overhead lights"
+                /><small>04 &nbsp; / &nbsp; Paint</small>
+                <h3>One last pass under the lights</h3>
+                <p>
+                  We walk the length of each panel and look across the reflection for water spots or sealant
+                  left on an edge. Paint correction is separate.
+                </p>
+              </div>
             </div>
-            <p>Deep vacuum, spot treatment, trim care and streak-free windows.</p>
-            <small><b>From $135</b> &nbsp; / &nbsp; 2 hours</small>
-          </a>
-          <a href="/demos/apex-finish/estimate#both">
-            <div class="frame">
-              <img
-                src="/demos/apex-finish/photos/finish.jpg"
-                alt="A detailer buffing a dark blue car by hand"
-                width="960"
-                height="520"
-              /><small>03</small>
-            </div>
-            <div class="row">
-              <h3>Full reset</h3>
-              <span aria-hidden="true">↗</span>
-            </div>
-            <p>Both treatments in one visit, with a final inspection under studio lights.</p>
-            <small><b>From $210</b> &nbsp; / &nbsp; 3 hours</small>
-          </a>
+          </div>
+        </div>
+      </section>
+      <section class="paper" id="visit">
+        <div class="wrap pad visiting">
+          <div>
+            <img
+              loading="lazy"
+              decoding="async"
+              src="/demos/apex-finish/photos/bay.jpg"
+              alt="Black wagon in a bright detailing bay"
+            />
+            <div class="caption">Austin, TX &nbsp; / &nbsp; Drop-off service</div>
+          </div>
+          <div>
+            <div class="label">First visit</div>
+            <h2>Before you roll in.</h2>
+            <details>
+              <summary>What do I need to take out?</summary>
+              <p>
+                Bring in the dirt. Take out valuables, loose gear, coolers and child seats so we can reach the
+                carpet underneath. Leave the floor mats in.
+              </p>
+            </details>
+            <details>
+              <summary>My dog rides with me. Is that extra?</summary>
+              <p>
+                Loose hair comes out with the vacuum. If the hair is woven into the carpet, add pet hair
+                removal to an interior or full detail. It adds $30 and about half an hour.
+              </p>
+            </details>
+            <details>
+              <summary>Can I get the car back by lunch?</summary>
+              <p>
+                Try your drop-off time in the estimator. A sedan in for an exterior wash at 9 am would be
+                ready around 10:30 am. We check the condition of the car with you before agreeing on pickup.
+              </p>
+            </details>
+            <details>
+              <summary>Will you get a scratch out?</summary>
+              <p>
+                A wash and seal removes dirt. Scratches need a closer look. We’ll point them out at the
+                walkaround and discuss any polishing separately.
+              </p>
+            </details>
+            <a class="btn ink" href="/demos/apex-finish/estimate"
+              >Plan your visit<svg
+                class="arr"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M2 12H21M13 4L21 12L13 20" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="closeup">
+        <img
+          loading="lazy"
+          decoding="async"
+          src="/demos/apex-finish/photos/coupe.jpg"
+          alt="A vintage coupe parked in a garage in warm light"
+        />
+        <div class="wrap">
+          <div>
+            <div class="label">Price and pickup time</div>
+            <h2>What’s the total?</h2>
+            <a class="btn" href="/demos/apex-finish/estimate"
+              >Get my estimate<svg
+                class="arr"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M2 12H21M13 4L21 12L13 20" /></svg
+            ></a>
+          </div>
         </div>
       </section>
     </main>
     <footer>
-      <span>APEX FINISH &nbsp; / &nbsp; Fictional studio demo</span
-      ><a href="/demos/apex-finish/Photography.txt">Photo credits</a>
+      <div class="wrap">
+        <div class="footline">
+          <a class="logo" href="/demos/apex-finish"
+            ><svg class="mark" aria-hidden="true" viewBox="0 0 55 36" fill="currentColor">
+              <path d="M0 35 24 1H32L9 35ZM13 35 36 1H45L54 35H28L34 27H42L39 14L24 35Z" /></svg
+            >Apex Finish</a
+          ><span>Austin, Texas &nbsp; / &nbsp; Auto detailing</span><a href="#top">Back to top ↑</a>
+        </div>
+        <div class="fine">
+          <span>Fictional shop. Sample prices in USD. No reservations or payments.</span
+          ><a href="/demos/apex-finish/Photography.txt">Photo credits</a>
+        </div>
+      </div>
     </footer>
   </body>
 </html>

@@ -3,105 +3,303 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111211" />
     <meta name="robots" content="noindex,nofollow" />
-    <title>Detail estimate | Apex Finish</title>
-    <meta name="description" content="Choose a vehicle and treatment to see a printable sample estimate from Apex Finish." />
-    <meta property="og:title" content="Detail estimate | Apex Finish" />
+    <title>Plan your detail | Apex Finish</title>
+    <meta
+      name="description"
+      content="Choose a vehicle, service and drop-off time for an itemized sample estimate. No reservation or personal details needed."
+    />
+    <link rel="canonical" href="https://buildwithkeshav.com/demos/apex-finish/estimate" />
+    <meta property="og:title" content="Plan your detail | Apex Finish" />
     <meta property="og:type" content="website" />
-    <meta property="og:description" content="Choose a vehicle and treatment to see a printable sample estimate from Apex Finish." />
+    <meta
+      property="og:description"
+      content="Choose a vehicle, service and drop-off time for an itemized sample estimate. No reservation or personal details needed."
+    />
     <meta property="og:url" content="https://buildwithkeshav.com/demos/apex-finish/estimate" />
-    <meta property="og:image" content="https://buildwithkeshav.com/demos/apex-finish/photos/finish.jpg" />
+    <meta property="og:image" content="https://buildwithkeshav.com/demos/apex-finish/photos/bay.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="preload"
+      href="/demos/apex-finish/fonts/BarlowCondensed-ExtraBoldItalic.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
     <link rel="stylesheet" href="/demos/apex-finish/style.css" />
+    <script src="/demos/apex-finish/shop.js" defer></script>
   </head>
-  <body>
+  <body class="desk" id="top">
+    <a class="skip" href="#main">Skip to content</a>
     <header>
-      <a class="logo" href="/demos/apex-finish"><i>///</i> Apex Finish</a>
-      <nav><a href="/demos/apex-finish#services">Services</a><a class="btn" href="/demos/apex-finish">← Garage</a></nav>
-    </header>
-    <main>
-      <div class="quote">
-        <div>
-          <small><b>Service desk</b> &nbsp; / &nbsp; Austin, Texas</small>
-          <h2>What rolls in?</h2>
-          <label for="ride">01 &nbsp; Your ride</label
-          ><select id="ride">
-            <option value="0">Coupe or sedan</option>
-            <option value="25">Crossover or wagon</option>
-            <option value="45">Large SUV or truck</option></select
-          ><label for="job">02 &nbsp; Treatment</label
-          ><select id="job">
-            <option value="outside">Exterior wash and seal</option>
-            <option value="inside">Interior deep clean</option>
-            <option value="both">Full reset</option></select
-          ><label for="extra" id="option"
-            ><input type="checkbox" id="extra" /> Remove embedded pet hair (+$30)</label
+      <div class="wrap bar">
+        <a class="logo" href="/demos/apex-finish"
+          ><svg class="mark" aria-hidden="true" viewBox="0 0 55 36" fill="currentColor">
+            <path d="M0 35 24 1H32L9 35ZM13 35 36 1H45L54 35H28L34 27H42L39 14L24 35Z" /></svg
+          >Apex Finish</a
+        >
+        <nav id="nav" aria-label="Main">
+          <a href="/demos/apex-finish#services">Services</a><a href="/demos/apex-finish#inspection">In the bay</a
+          ><a href="/demos/apex-finish#visit">First visit</a>
+        </nav>
+        <a class="back" href="/demos/apex-finish"
+          ><svg
+            class="arr left"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
           >
-          <p>
-            Bringing a muddy trail truck or a car with heavy staining? We’ll check it with you before quoting
-            any extra work.
-          </p>
-        </div>
-        <aside class="ticket" aria-live="polite">
-          <small>APEX FINISH &nbsp; • &nbsp; SAMPLE WORK ORDER</small
-          ><img id="treatment" src="/demos/apex-finish/photos/finish.jpg" alt="" />
-          <div class="row"><span id="line"></span><span id="base"></span></div>
-          <div class="row"><span>Vehicle size</span><span id="size"></span></div>
-          <div class="row" id="fur"><span>Pet hair removal</span><span>$30</span></div>
-          <div class="row total"><span>Estimate</span><output id="price"></output></div>
-          <div id="time"></div>
-          <button id="print">Print estimate</button>
-        </aside>
+            <path d="M2 12H21M13 4L21 12L13 20" />
+          </svg>
+          Garage</a
+        >
+        <button id="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
       </div>
-      <section>
-        <small><b>Before the visit</b></small>
-        <details>
-          <summary>Should I empty my car?</summary>
-          <p>
-            Please take out valuables, loose items and child seats so we can reach the carpets and seat rails.
-          </p>
-        </details>
-        <details>
-          <summary>Will the wash remove scratches?</summary>
-          <p>
-            Washing removes surface dirt. Scratches need a paint inspection before we recommend polishing.
-          </p>
-        </details>
+    </header>
+    <main id="main">
+      <div class="wrap estimate">
+        <div class="pagehead">
+          <div class="label">Apex Finish &nbsp; / &nbsp; Austin, TX</div>
+          <h1>Plan your detail.</h1>
+          <p>Try a few combinations. Nothing is booked and we don’t need your contact details.</p>
+        </div>
+        <div class="deskgrid">
+          <div class="options">
+            <fieldset>
+              <legend><span>01</span> What do you drive?</legend>
+              <div class="cars">
+                <label
+                  ><input type="radio" name="ride" value="0" checked /><span
+                    ><svg
+                      class="shape"
+                      viewBox="0 0 200 66"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="3"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M8 43L13 34Q15 31 50 28L74 12Q82 8 117 10Q136 11 163 27L189 31L193 46L185 50H10Z M61 28L80 15L100 14L99 28Z M105 14Q126 14 150 27L105 28Z"
+                      />
+                      <circle cx="41" cy="49" r="13" fill="var(--car)" />
+                      <circle cx="41" cy="49" r="5" />
+                      <circle cx="157" cy="49" r="13" fill="var(--car)" />
+                      <circle cx="157" cy="49" r="5" /></svg
+                    ><b>Coupe or sedan</b><small>Base price</small></span
+                  ></label
+                ><label
+                  ><input type="radio" name="ride" value="25" /><span
+                    ><svg
+                      class="shape"
+                      viewBox="0 0 200 66"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="3"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M8 47L12 32L48 26L74 9L155 9L175 12L190 32L193 49H9Z M58 26L79 13H100V26Z M106 13H139V26H106Z M144 13L168 15L177 25H144Z"
+                      />
+                      <circle cx="41" cy="49" r="13" fill="var(--car)" />
+                      <circle cx="41" cy="49" r="5" />
+                      <circle cx="157" cy="49" r="13" fill="var(--car)" />
+                      <circle cx="157" cy="49" r="5" /></svg
+                    ><b>Crossover or wagon</b><small>+$25</small></span
+                  ></label
+                ><label
+                  ><input type="radio" name="ride" value="45" /><span
+                    ><svg
+                      class="shape"
+                      viewBox="0 0 200 66"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="3"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M7 48L10 27L52 23L73 5H124L131 24H193V49H8Z M61 23L79 10H93V23Z M99 10H120L124 23H99Z M131 24V46M97 30V45"
+                      />
+                      <circle cx="41" cy="49" r="13" fill="var(--car)" />
+                      <circle cx="41" cy="49" r="5" />
+                      <circle cx="157" cy="49" r="13" fill="var(--car)" />
+                      <circle cx="157" cy="49" r="5" /></svg
+                    ><b>Large SUV or truck</b><small>+$45</small></span
+                  ></label
+                >
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend><span>02</span> Choose a service</legend>
+              <div class="jobs">
+                <label
+                  ><input type="radio" name="job" value="outside" /><span
+                    ><img loading="lazy" decoding="async" src="/demos/apex-finish/photos/exterior.jpg" alt="" /><span
+                      ><b>Exterior</b><small>Hand wash &amp; seal</small></span
+                    ><strong>$95</strong></span
+                  ></label
+                ><label
+                  ><input type="radio" name="job" value="inside" /><span
+                    ><img loading="lazy" decoding="async" src="/demos/apex-finish/photos/interior.jpg" alt="" /><span
+                      ><b>Interior</b><small>Cabin deep clean</small></span
+                    ><strong>$135</strong></span
+                  ></label
+                ><label
+                  ><input type="radio" name="job" value="both" checked /><span
+                    ><img loading="lazy" decoding="async" src="/demos/apex-finish/photos/finish.jpg" alt="" /><span
+                      ><b>Full detail</b><small>Inside and out</small></span
+                    ><strong>$210</strong></span
+                  ></label
+                >
+              </div>
+              <label class="extra" id="option"
+                ><input id="extra" type="checkbox" /><span
+                  ><b>Embedded pet hair</b><small>Add 30 minutes for fur caught in fabric.</small></span
+                ><strong>+$30</strong></label
+              >
+              <p class="warn" id="removed" role="status" hidden>
+                Pet hair removal came off the estimate because you chose an exterior wash.
+              </p>
+            </fieldset>
+            <div class="drop">
+              <label for="arrival"><span>03</span> Drop-off time</label>
+              <select id="arrival">
+                <option value="480">8:00 am</option>
+                <option value="510">8:30 am</option>
+                <option value="540" selected>9:00 am</option>
+                <option value="570">9:30 am</option>
+                <option value="600">10:00 am</option>
+                <option value="630">10:30 am</option>
+                <option value="660">11:00 am</option>
+                <option value="690">11:30 am</option>
+                <option value="720">12:00 pm</option>
+                <option value="750">12:30 pm</option>
+                <option value="780">1:00 pm</option>
+                <option value="810">1:30 pm</option>
+                <option value="840">2:00 pm</option>
+              </select>
+              <p>Use Austin time. This is a pickup estimate, subject to the shop’s inspection.</p>
+            </div>
+          </div>
+          <div class="receiptwrap">
+            <aside id="ticket" class="ticket" aria-label="Itemized estimate">
+              <div class="headrow">
+                <span class="logo"
+                  ><svg class="mark" aria-hidden="true" viewBox="0 0 55 36" fill="currentColor">
+                    <path d="M0 35 24 1H32L9 35ZM13 35 36 1H45L54 35H28L34 27H42L39 14L24 35Z" /></svg
+                  >Apex Finish</span
+                ><small>Estimate<br />Austin, TX</small>
+              </div>
+              <img id="treatment" src="/demos/apex-finish/photos/finish.jpg" alt="" />
+              <div class="totals" aria-live="polite" aria-atomic="true">
+                <div class="item"><span id="line">Full detail</span><strong id="base">$210</strong></div>
+                <div class="item">
+                  <span id="car">Coupe or sedan</span><strong id="size">Included</strong>
+                </div>
+                <div class="item" id="fur" hidden><span>Embedded pet hair</span><strong>$30</strong></div>
+                <div class="final">
+                  <span>Estimated total <small>USD</small></span
+                  ><output id="price">$210</output>
+                </div>
+                <div class="timing">
+                  <div><small>Drop off</small><b id="in">9:00 am</b></div>
+                  <svg
+                    class="arr"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <path d="M2 12H21M13 4L21 12L13 20" />
+                  </svg>
+                  <div><small>Ready around</small><b id="out">12:00 pm</b></div>
+                </div>
+                <p id="time">Allow 3 hours</p>
+              </div>
+              <p class="sample">Fictional shop · Sample prices only. No slot reserved.</p>
+              <div class="actions">
+                <button id="copy" class="btn ink" type="button">Copy estimate</button
+                ><button id="print" class="textBtn" type="button">Print / PDF</button>
+              </div>
+              <p id="feedback" role="status"></p>
+              <textarea id="plain" rows="7" aria-label="Your estimate to copy" hidden readonly></textarea>
+            </aside>
+            <div class="below">
+              <button id="reset">Start over</button
+              ><a href="/demos/apex-finish#services"
+                >Service menu
+                <svg
+                  class="arr"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path d="M2 12H21M13 4L21 12L13 20" /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+        <noscript
+          >Enable JavaScript to update the sample estimate. The starting price shown is for a sedan with both
+          services.</noscript
+        >
+      </div>
+      <section class="paper guide">
+        <div class="wrap pad">
+          <div>
+            <div class="label">Shop notes</div>
+            <h2>What’s included?</h2>
+          </div>
+          <div>
+            <h3 id="name">Full detail</h3>
+            <p id="included">Interior and exterior in one visit.</p>
+            <div id="difference"></div>
+            <details>
+              <summary>What changes the price?</summary>
+              <p>
+                The vehicle size adjustment applies once per visit. Embedded pet hair is an extra for interior
+                work. We’ll check heavy mud or stains with you before quoting any other work.
+              </p>
+            </details>
+            <details>
+              <summary>How do I keep this estimate?</summary>
+              <p>
+                Copy the breakdown, or use Print / PDF to keep a one-page copy. The link in your browser also
+                remembers the options you picked. No estimate is sent to the shop.
+              </p>
+            </details>
+          </div>
+        </div>
       </section>
+      <a class="phoneTotal" href="#ticket"
+        ><span><b id="quickPrice">$210</b><span id="quickTime">Ready around noon</span></span
+        ><strong>See estimate ↓</strong></a
+      >
     </main>
     <footer>
-      <span>Fictional studio demo · USD</span><a href="/demos/apex-finish/Photography.txt">Photo credits</a
-      ><a href="/demos/apex-finish">← Back to the garage</a>
+      <div class="wrap">
+        <div class="footline">
+          <a class="logo" href="/demos/apex-finish"
+            ><svg class="mark" aria-hidden="true" viewBox="0 0 55 36" fill="currentColor">
+              <path d="M0 35 24 1H32L9 35ZM13 35 36 1H45L54 35H28L34 27H42L39 14L24 35Z" /></svg
+            >Apex Finish</a
+          ><span>Austin, Texas &nbsp; / &nbsp; Auto detailing</span><a href="#top">Back to top ↑</a>
+        </div>
+        <div class="fine">
+          <span>Fictional shop. Sample prices in USD. No reservations or payments.</span
+          ><a href="/demos/apex-finish/Photography.txt">Photo credits</a>
+        </div>
+      </div>
     </footer>
-    <script>
-      const el = (id) => document.getElementById(id),
-        job = el("job"),
-        ride = el("ride"),
-        extra = el("extra");
-      const menu = {
-        outside: ["Exterior", 95, 90],
-        inside: ["Interior", 135, 120],
-        both: ["Full reset", 210, 180],
-      };
-      job.value = Object.hasOwn(menu, location.hash.slice(1)) ? location.hash.slice(1) : "both";
-      function estimate() {
-        const [name, base, min] = menu[job.value],
-          size = Number(ride.value);
-        const photo = { outside: "exterior", inside: "interior", both: "finish" }[job.value];
-        el("treatment").src = "/demos/apex-finish/photos/" + photo + ".jpg";
-        const canAdd = job.value !== "outside";
-        el("option").hidden = !canAdd;
-        const pet = canAdd && extra.checked;
-        el("fur").hidden = !pet;
-        el("line").textContent = name;
-        el("base").textContent = "$" + base;
-        el("size").textContent = "$" + size;
-        el("price").textContent = "$" + (base + size + (pet ? 30 : 0));
-        el("time").textContent =
-          "Allow around " + (min + ride.selectedIndex * 15 + (pet ? 30 : 0)) + " minutes";
-      }
-      document.addEventListener("change", estimate);
-      estimate();
-      el("print").onclick = () => window.print();
-    </script>
   </body>
 </html>

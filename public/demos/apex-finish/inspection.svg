@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>Side elevation of a two-door sports coupe</title>
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" stroke="#353736" stroke-width="1"/></pattern>
+ <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M1 0V6" stroke="#727574" stroke-width="1"/></pattern>
+ <g id="wheel" stroke="#b1b4ae" stroke-width="2">
+  <circle r="75" fill="#111313"/><circle r="68" stroke-dasharray="2 5" stroke-width="6" stroke="#424340"/><circle r="58" stroke-width="4"/><circle r="50"/><circle r="36" stroke="#676762" stroke-dasharray="2 7" stroke-width="8"/>
+  <g id="spoke"><path d="M-11-11L-17-48L-6-51L-3-20H3L6-51L17-48L11-11" fill="#484a47"/></g>
+  <use href="#spoke" transform="rotate(72)"/><use href="#spoke" transform="rotate(144)"/><use href="#spoke" transform="rotate(216)"/><use href="#spoke" transform="rotate(288)"/>
+  <circle r="16" fill="#222523"/><circle r="7"/><circle r="12" stroke="#e7e6dc" stroke-dasharray="1 14" stroke-width="3"/>
+ </g>
+</defs>
+<rect width="900" height="360" rx="2" fill="url(#grid)"/>
+<g stroke="#535450" stroke-width="1.5">
+ <path stroke-dasharray="6 9" d="M10 160H890M188 25V340M703 25V340M44 38V332M856 38V332M17 60H882M17 241H882"/>
+ <path d="M20 316H880M44 334H856M38 340L50 328M850 340L862 328"/>
+</g>
+<g stroke="#dcdbcf" stroke-width="2.5">
+ <path fill="#1e2120" d="M42 237L57 211Q77 199 120 193Q167 167 300 148Q357 98 404 79Q449 60 537 65C627 68 686 116 753 135L828 143L844 153L837 187L854 204L853 246L815 266L789 271C795 126 604 127 618 271L273 271C280 126 88 128 104 268L40 262L49 249Z"/>
+ <path d="M90 268Q70 211 131 177M291 266C295 180 235 151 196 157M596 266C589 175 659 145 715 155" stroke="#949895" stroke-width="2"/>
+ <path d="M304 148C383 102 397 80 486 78C540 76 593 82 679 139L622 149L314 152Z" fill="#101112"/>
+ <path d="M315 148C380 105 403 81 480 81H519L524 145Z" fill="url(#hatch)"/>
+ <path d="M526 80L537 146M544 82L555 145L655 137" stroke-width="4"/>
+ <path d="M652 135Q616 107 576 100L587 127Z" fill="#383a38" stroke="#777973"/>
+ <path d="M310 155L305 177Q287 219 309 254L541 250L558 212L555 156M293 258L581 253L605 265H285Z" stroke="#a1a39e" stroke-width="2"/>
+ <path d="M284 181L582 175Q685 145 815 171L840 161M307 230L567 220L580 200M352 159L353 203" stroke="#7b8079" stroke-width="1.5"/>
+ <path d="M352 150L354 141L376 135Q383 148 369 153L354 155Z" fill="#292b27"/>
+ <rect x="506" y="165" width="29" height="5" rx="2"/>
+ <path d="M60 211L91 201L109 201L97 214L63 218M51 234L89 232L83 246L56 247M45 254L94 255M127 190L157 176M791 214L846 208M793 233L840 230L813 246L795 245" fill="url(#hatch)"/>
+ <path d="M841 152L790 153L762 143L825 144ZM790 178L838 170L834 186L779 188Z" stroke="#ff6a34" fill="#492c21"/>
+ <path d="M725 132L783 129L830 126L838 130L797 137L795 141M734 135L699 116" stroke-width="2"/>
+ <path d="M570 244L589 226L598 199L570 209Z" fill="url(#hatch)"/>
+</g>
+<use href="#wheel" x="188" y="241"/><use href="#wheel" x="703" y="241"/>
+</svg>
