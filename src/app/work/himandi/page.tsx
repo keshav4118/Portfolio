@@ -3,11 +3,17 @@ import { Portfolio, StoreLink, StorePhoto } from "@/components/Portfolio";
 import styles from "@/components/portfolio.module.css";
 import { himandi, himandiTests } from "@/data/site";
 
+const social = {
+  title: "HIM&I: building an online perfume store",
+  description: himandi.description,
+};
+
 export const metadata = {
   title: "HIM&I perfume store",
   description: himandi.description,
   alternates: { canonical: himandi.links.writeup },
-  openGraph: { url: himandi.links.writeup, title: "HIM&I: building an online perfume store", description: himandi.description },
+  openGraph: { ...social, url: himandi.links.writeup },
+  twitter: { ...social, card: "summary_large_image" },
 };
 
 export default function HimandiCaseStudy() {
