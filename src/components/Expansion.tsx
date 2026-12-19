@@ -170,7 +170,7 @@ export default function Expansion() {
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
-          index="04"
+          index="02"
           eyebrow="Developer tools"
           title="Testing and automation"
         />
@@ -182,8 +182,8 @@ export default function Expansion() {
         </div>
 
         <ChapterOutro
-          href="#systems"
-          cta="Other projects"
+          href="#impact"
+          cta="Previous employment"
         />
       </div>
 

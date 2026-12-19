@@ -15,7 +15,7 @@ const jsonLd = {
   telephone: profile.phone,
   url: siteUrl,
   sameAs: [profile.linkedin, profile.github],
-  address: { "@type": "PostalAddress", addressLocality: "Gurgaon", addressCountry: "IN" },
+  address: { "@type": "PostalAddress", addressLocality: profile.city, addressCountry: "IN" },
   alumniOf: education.map((e) => ({ "@type": "EducationalOrganization", name: e.school })),
   hasCredential: certifications.map((c) => ({
     "@type": "EducationalOccupationalCredential",
@@ -34,7 +34,7 @@ export default function Home() {
       <Introduction />
       <section id="work" aria-labelledby="work-title">
         <div className={styles.index}>
-          <h2 id="work-title" className={styles.rule}>Selected work</h2>
+          <h2 id="work-title" className={styles.rule}>Independent projects</h2>
           <a href="#software" className={styles.link}>Software &amp; automation <span aria-hidden="true">↓</span></a>
         </div>
         <article className={styles.feature}>
@@ -86,6 +86,26 @@ export default function Home() {
             </article>
           ))}
         </div>
+        <div className={`${styles.pair} ${styles.tools}`} id="software">
+          {projects.map(({ name, diagram, homepage }) => homepage && diagram && (
+            <article key={diagram}>
+              <ProjectPreview id={diagram} name={name} />
+              <p className={styles.label}>{homepage.label}</p>
+              <h3>{name}</h3>
+              <p>{homepage.summary}</p>
+              <div className={styles.actions}>
+                <Link className={styles.link} href={`/engineering#${diagram}`} prefetch={false}>
+                  {homepage.link} <span aria-hidden="true">→</span>
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+      <section id="previous-employment" aria-labelledby="employment-title">
+        <div className={styles.index}>
+          <h2 id="employment-title" className={styles.rule}>Previous employment</h2>
+        </div>
         <div className={styles.pair}>
           <article>
             <a href={bancapp.links.demo} target="_blank" rel="noopener noreferrer">
@@ -109,13 +129,13 @@ export default function Home() {
             <p className={styles.label}>Financial software</p>
             <h3>ReconSyde</h3>
             <p>
-              At BancApp, I helped build software that matched more than 10 million
+              In my previous role at BancApp, I helped build software that matched more than 10 million
               transactions a day against bank records. Our team cut manual
               reconciliation work by 70%.
             </p>
             <div className={styles.actions}>
               <Link className={styles.link} href="/engineering#flagship" prefetch={false}>
-                See my work <span aria-hidden="true">→</span>
+                Review my contribution <span aria-hidden="true">→</span>
               </Link>
               <a className={styles.link} href={reconsydeLinks.demo} target="_blank" rel="noopener noreferrer">
                 Visit ReconSyde <span aria-hidden="true">↗</span>
@@ -123,29 +143,13 @@ export default function Home() {
             </div>
           </article>
         </div>
-        <div className={`${styles.pair} ${styles.tools}`} id="software">
-          {projects.map(({ name, diagram, homepage }) => homepage && diagram && (
-            <article key={diagram}>
-              <ProjectPreview id={diagram} name={name} />
-              <p className={styles.label}>{homepage.label}</p>
-              <h3>{name}</h3>
-              <p>{homepage.summary}</p>
-              <div className={styles.actions}>
-                <Link className={styles.link} href={`/engineering#${diagram}`} prefetch={false}>
-                  {homepage.link} <span aria-hidden="true">→</span>
-                </Link>
-              </div>
-            </article>
-          ))}
-        </div>
       </section>
       <section className={styles.about} id="about">
         <h2>About me</h2>
         <div>
           <p>
-            I joined BancApp Automation as a junior developer in 2021
-            and went on to lead a team of six engineers there. We worked on financial
-            software, where even a small mistake could take hours to untangle.
+            I work directly with founders and small teams, from planning the first
+            screen to deploying the software and showing people how to use it.
           </p>
           <p>
             When someone asks me to build a new tool, I like to see how they do

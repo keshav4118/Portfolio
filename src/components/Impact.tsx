@@ -1,6 +1,6 @@
 "use client";
 
-import { profile, stats, supportingStats } from "@/data/site";
+import { bancapp, stats, supportingStats } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
 import Counter from "./ui/Counter";
@@ -16,8 +16,8 @@ export default function Impact() {
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
-          index="01"
-          eyebrow="Results"
+          index="03"
+          eyebrow="Previous employment"
           title="My work at BancApp"
         />
 
@@ -55,12 +55,13 @@ export default function Impact() {
 
         <Reveal delay={0.26}>
           <p className="mt-12 max-w-2xl text-[17px] leading-relaxed text-white/70">
-            {profile.summary}
+            I joined BancApp as a junior developer in 2021 and went on to lead six engineers. Our team built ReconSyde to match payments against bank records and help auditors trace each decision.
           </p>
         </Reveal>
         <Reveal delay={0.3}>
           <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-white/70">
-            {profile.summary2}
+            {bancapp.description}{" "}
+            <a href={bancapp.links.demo} className="underline underline-offset-4">Visit BancApp</a>
           </p>
         </Reveal>
 

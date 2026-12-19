@@ -24,9 +24,9 @@ export default function MoreSystems() {
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
-          index="05"
-          eyebrow="Portfolio"
-          title="Other projects"
+          index="01"
+          eyebrow="Independent projects"
+          title="Websites and business software"
         />
 
         <div className="mt-12 grid gap-4 sm:grid-cols-2">
@@ -136,8 +136,8 @@ export default function MoreSystems() {
         )}
 
         <ChapterOutro
-          href="#writing"
-          cta="Engineering notes"
+          href="#expansion"
+          cta="Testing and automation"
         />
       </div>
 

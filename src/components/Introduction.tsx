@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, type PointerEvent } from "react";
+import { profile } from "@/data/site";
 import styles from "./portfolio.module.css";
 
 export default function Introduction() {
@@ -39,8 +40,8 @@ export default function Introduction() {
         </svg>
       </h1>
       <p>
-        I’m a software developer based in India. I build websites and the tools
-        behind them, from a first portfolio to an online shop that keeps track of every order.
+        I’m a software developer in {profile.location} with {profile.experienceYears} years of professional experience.
+        I build websites and business software, from online shops to searchable databases.
       </p>
     </div>
   );

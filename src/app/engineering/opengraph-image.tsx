@@ -87,7 +87,7 @@ export default function EngineeringImage() {
             color: "#6f6f8c",
           }}
         >
-          10M+ transactions/day · 3× ETL throughput · −40% memory · 6 engineers led
+          HIM&amp;I · Online stores · Business software · Automation
         </div>
       </div>
     ),

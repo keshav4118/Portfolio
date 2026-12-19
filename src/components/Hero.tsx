@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { profile, stats } from "@/data/site";
+import { profile, himandi } from "@/data/site";
 import DepthToggle from "./depth/DepthToggle";
 
 /**
@@ -162,9 +162,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 1.3 }}
             className="mt-6 max-w-xl text-[15px] leading-relaxed text-white/55 sm:text-base"
           >
-            {profile.headline} We built software that checked{" "}
-            <strong className="font-semibold text-white/90">10M+ transactions a day</strong>{" "}
-            and kept a record of each match.
+            {profile.headline} {profile.summary}
           </motion.p>
 
           <motion.div
@@ -174,13 +172,13 @@ export default function Hero() {
             className="mt-9 flex flex-wrap items-center gap-3"
           >
             <a
-              href="#flagship"
+              href={himandi.links.writeup}
               className="group relative overflow-hidden rounded-full bg-gradient-to-r from-glow-cyan to-glow-violet px-6 py-3 text-sm font-semibold text-ink-950 transition-transform hover:scale-[1.03]"
             >
-              <span className="relative z-10">See ReconSyde</span>
+              <span className="relative z-10">Explore HIM&amp;I</span>
               <span className="absolute inset-0 translate-y-full bg-white transition-transform duration-300 group-hover:translate-y-0" />
               <span data-print-hide className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                See ReconSyde
+                Explore HIM&amp;I
               </span>
             </a>
 
@@ -215,12 +213,10 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 1.6 }}
             className="mt-12 flex flex-wrap gap-x-8 gap-y-4"
           >
-            {stats.map((s) => (
+            {himandi.metrics.map((s) => (
               <div key={s.label}>
                 <div className="font-display text-2xl font-semibold text-gradient">
-                  {"prefix" in s && s.prefix ? s.prefix : null}
                   {s.value}
-                  {s.suffix}
                 </div>
                 <div className="mt-0.5 font-mono text-[11.5px] fine:text-[10.5px] uppercase tracking-wider text-white/58">
                   {s.label}

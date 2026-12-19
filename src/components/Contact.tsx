@@ -94,7 +94,7 @@ export default function Contact() {
           index="09"
           eyebrow="Contact"
           title="Get in touch"
-          description="Email me about a project or a role in backend development, applied AI or technical leadership."
+          description="Tell me about your freelance project, what you need built and when you’d like to launch."
         />
 
         <div className="mt-16 grid gap-5 lg:grid-cols-[1fr_1.1fr]">

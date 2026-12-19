@@ -39,8 +39,8 @@ export default function Flagship() {
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
-          index="03"
-          eyebrow="Financial software"
+          index="05"
+          eyebrow="Previous employment · BancApp Automation"
           title="ReconSyde"
           beat="Ten million transactions a day, every one of them traceable."
         />
@@ -179,8 +179,8 @@ export default function Flagship() {
         )}
 
         <ChapterOutro
-          href="#expansion"
-          cta="Developer tools"
+          href="#writing"
+          cta="Engineering notes"
         />
       </div>
     </section>

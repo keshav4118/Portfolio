@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { useDepth, type Depth } from "./DepthContext";
 
 const OPTIONS: { id: Depth; label: string; hint: string }[] = [
-  { id: "brief", label: "Recruiter summary", hint: "60 seconds" },
+  { id: "brief", label: "Quick overview", hint: "60 seconds" },
   { id: "deep", label: "Engineering depth", hint: "architecture & trade-offs" },
 ];
 
@@ -54,8 +54,7 @@ export default function DepthToggle({ className = "" }: { className?: string }) 
         })}
       </div>
       <p className="mt-2 font-mono text-[12px] fine:text-[11px] text-white/58">
-        Showing the recruiter summary by default — engineering depth expands the
-        architecture, the full toolkit and every credential.
+        Select Engineering depth to explore architecture decisions, tools and credentials.
       </p>
     </div>
   );

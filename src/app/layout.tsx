@@ -23,7 +23,7 @@ const jetbrains = JetBrains_Mono({
 
 const title = `${profile.name} · Websites and business software`;
 const description =
-  "I build websites and business software. Explore two personal portfolios, an online perfume store, a company website and my work on financial software.";
+  "I build websites and business software. Explore HIM&I’s mobile shop, personal portfolios and tools for testing and reporting.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
     "FastAPI",
     "LangGraph",
     "RAG",
-    "Technical Lead",
-    "Gurgaon",
+    "E-commerce development",
+    profile.city,
   ],
   authors: [{ name: profile.name, url: profile.linkedin }],
   creator: profile.name,

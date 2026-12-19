@@ -1,28 +1,33 @@
 export const siteUrl = "https://buildwithkeshav.com";
 
+const city = "Pune";
+const experienceYears = "5.4";
+
 export const profile = {
+  city,
+  experienceYears,
   name: "Keshav Sharma",
   firstName: "Keshav",
   lastName: "Sharma",
   title: "Python Backend Engineer",
-  subtitle: "Applied AI · Technical Lead",
+  subtitle: "Applied AI · Full-Stack Development",
   /** the full identity line, used in the hero and social card */
-  identity: "Python Backend Engineer · Applied AI · Technical Lead",
+  identity: "Python Backend Engineer · Applied AI · Full-Stack Development",
   /** cycled by the hero typewriter — the three parts of `identity` */
-  roles: ["Python Backend Engineer", "Applied AI", "Technical Lead"],
+  roles: ["Python Backend Engineer", "Applied AI", "Full-Stack Development"],
   /** one truth, used in the hero, the contact block, the footer and the OG card */
-  location: "Gurgaon, India",
-  openTo: "Open to relocation & remote",
-  availability: "Gurgaon, India · open to relocation & remote",
-  email: "keshav4118@gmail.com",
+  location: `${city}, India`,
+  openTo: "Available for freelance projects",
+  availability: `${city}, India · available for freelance projects`,
+  email: "keshav@buildwithkeshav.com",
   phone: "+91 79744 65705",
   phoneHref: "+917974465705",
   linkedin: "https://www.linkedin.com/in/keshav-sharma-4327931b0/",
   github: "https://github.com/keshav4118",
   resume: "/Keshav_Sharma_Resume.pdf",
-  headline: "I led a team of six engineers at BancApp.",
+  headline: "I build online stores and the tools teams use to run them.",
   summary:
-    "At BancApp I worked on how ReconSyde reads files, matches transactions and shows auditors why two records matched.",
+    "For HIM&I, I built a mobile checkout and an order dashboard that helps the team track payments, packing and stock.",
   summary2:
     "I also build tools for testing software. Recently I’ve been exploring how AI can help with planning and writing code, and where a person still needs to check the result.",
 };
@@ -37,7 +42,7 @@ export const stats = [
 
 /** Kept smaller, underneath — real but not the headline. */
 export const supportingStats = [
-  "5 years building backends, all of it in production",
+  `${experienceYears} years of professional backend development`,
   "70% less manual reconciliation effort",
   "80% less manual security-audit effort (reported)",
   "50\u201360M-row audit tables inside a 7-second budget",
@@ -75,7 +80,7 @@ export const skillGroups: SkillGroup[] = [
     icon: "server",
     accent: "cyan",
     skills: [
-      { core: true, name: "Python", icon: "python", use: "Primary language for five years — reconciliation engines, ETL, agents." },
+      { core: true, name: "Python", icon: "python", use: "My primary language for reconciliation, data imports and automation." },
       { core: true, name: "Django", icon: "django", use: "Split a REST monolith into 15+ domain apps: auth, audit, workflow, reporting." },
       { name: "DRF", icon: "django", use: "Versioned REST contracts with RBAC across 50+ roles and throttled auth." },
       { core: true, name: "FastAPI", icon: "fastapi", use: "Async services for the QA platform with Pydantic request and response models." },
@@ -140,10 +145,10 @@ export const skillGroups: SkillGroup[] = [
       { core: true, name: "React", icon: "react", use: "Generated frontend scaffolds and the roadmap tracker's 13 views." },
       { core: true, name: "Next.js", icon: "nextdotjs", use: "App Router frontends for this site, HIM&I and the HR platform." },
       { core: true, name: "TypeScript", icon: "typescript", use: "Typed API clients so a backend contract change breaks the build." },
-      { name: "Angular", icon: "angular", use: "45 shared components and 18 D3 chart types in the ReconSyde console." },
+      { name: "Angular", icon: "angular", use: "Reusable dashboard components and interactive D3 charts." },
       { name: "Tailwind CSS", icon: "tailwindcss", use: "Token-driven design systems — including this site." },
       { core: true, name: "Playwright", use: "UI/API regression suites and the QA platform's browser execution engine." },
-      { name: "Cypress", icon: "cypress", use: "Legacy end-to-end coverage on the ReconSyde Angular frontend." },
+      { name: "Cypress", icon: "cypress", use: "End-to-end tests for Angular interfaces." },
       { name: "k6", icon: "k6", use: "Load and soak profiles run as a release gate, not an afterthought." },
     ],
   },
@@ -323,7 +328,6 @@ export const portfolioSites = [
 
 export const projects: Project[] = [
   himandi,
-  bancapp,
   ...portfolioSites.map((site): Project => ({
     ...site, tier: "more", category: "Product", accent: "violet", metrics: [],
   })),
@@ -331,7 +335,7 @@ export const projects: Project[] = [
     tier: "flagship",
     name: "ReconSyde",
     links: reconsydeLinks,
-    status: "Production · enterprise · private client code",
+    status: "Previous employment · BancApp Automation · Team project",
     ownership: ["Solution design", "ETL optimisation", "Celery orchestration", "Audit-scale database strategy", "Release reliability"],
     tagline: "Financial Reconciliation & ETL Platform",
     description:
@@ -998,10 +1002,9 @@ export const education = [
 
 export const navLinks = [
   { label: "Home", href: "#home" },
-  { label: "Impact", href: "#impact" },
-  { label: "Experience", href: "#experience" },
-  { label: "ReconSyde", href: "#flagship" },
   { label: "Projects", href: "#systems" },
+  { label: "Tools", href: "#expansion" },
+  { label: "Previous employment", href: "#impact" },
   { label: "Notes", href: "#writing" },
   { label: "Toolkit", href: "#skills" },
   { label: "Contact", href: "#contact" },

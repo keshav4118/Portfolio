@@ -135,6 +135,8 @@ try {
     }
 
     await page.goto("/");
+    assert.doesNotMatch(await page.locator("#work").innerText(), /bancapp|reconsyde/i);
+    assert.match(await page.locator("#previous-employment").innerText(), /ReconSyde/);
     for (const [name, url] of [["Visit BancApp", "https://bancapp.in/"], ["Visit ReconSyde", "https://www.reconsyde.io/"]]) {
       assert.equal(await page.getByRole("link", { name }).getAttribute("href"), url);
     }
@@ -160,14 +162,16 @@ try {
     assert.match(await page.locator("footer a").first().getAttribute("href"), /^mailto:/);
     assert.deepEqual(errors, []);
     if (width === 390 || width === 1440) {
-      await page.getByRole("link", { name: "See my work", exact: true }).click();
+      await page.getByRole("link", { name: "Review my contribution", exact: true }).click();
       await page.waitForURL("**/engineering#flagship");
       const gallery = page.locator("#flagship figure");
       assert.equal(await gallery.locator("img").count(), 2);
       await gallery.locator("img").evaluateAll(imgs => Promise.all(imgs.map(img => img.decode())));
       assert.equal(await gallery.locator("a").getAttribute("href"), "https://www.reconsyde.io/reconcilation.html");
       assert.equal(await page.locator("#experience").getByText("Current", { exact: true }).count(), 0);
-      assert.equal(await page.locator('#systems a[href="https://bancapp.in/"]').count(), 1);
+      assert.equal(await page.locator('#impact a[href="https://bancapp.in/"]').count(), 1);
+      assert.doesNotMatch(await page.locator("#systems").innerText(), /bancapp|reconsyde/i);
+      assert.match(await page.locator("#flagship").innerText(), /previous employment/i);
       assert.equal(await page.locator(`#systems a[href="${rajat}"]`).count(), 1);
       assert.doesNotMatch(await page.locator("main").innerText(), /leados|find(ing)? businesses/i);
       assert.ok(await gallery.evaluate(el => el.getBoundingClientRect().right <= innerWidth));
