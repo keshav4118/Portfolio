@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#152e31" />
+    <title>Request a consultation · Dar &amp; Dune</title>
+    <meta
+      name="description"
+      content="Choose the question you want to work through and request a conversation at a time that works for you."
+    />
+    <meta property="og:title" content="Request a consultation · Dar &amp; Dune" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Choose the question you want to work through and request a conversation at a time that works for you."
+    />
+    <link rel="canonical" href="https://buildwithkeshav.com/demos/dar-and-dune/consultation" />
+    <meta property="og:url" content="https://buildwithkeshav.com/demos/dar-and-dune/consultation" />
+    <meta property="og:image" content="https://buildwithkeshav.com/demos/dar-and-dune/photos/evening.jpg" />
+    <link rel="preload" href="/demos/dar-and-dune/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/demos/dar-and-dune/site.css" />
+    <script src="/demos/dar-and-dune/site.js" defer></script>
+  </head>
+  <body id="top" class="page-book">
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="crest" viewBox="0 0 52 48">
+        <g stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round">
+          <path
+            d="M4 37V24a22 22 0 0 1 44 0v13M4 30C22 19 30 40 48 29M4 36C22 25 30 46 48 35M9 40C21 35 29 47 43 42"
+          />
+          <circle cx="26" cy="19" r="5.1" fill="currentColor" stroke="none" />
+        </g>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path
+          d="M3 12h17m-7-7 7 7-7 7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+    </svg>
+    <a href="#main" class="skip">Skip to content</a>
+    <div class="mast">
+      <header class="wrap">
+        <a href="/demos/dar-and-dune" class="brand"
+          ><svg aria-hidden="true" class=""><use href="#crest" /></svg>Dar &amp; Dune</a
+        >
+        <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav" aria-label="Main navigation">
+          <a href="/demos/dar-and-dune#neighbourhoods">Area guide</a><a href="/demos/dar-and-dune/services">Services</a
+          ><a href="/demos/dar-and-dune/about">About us</a><a href="/demos/dar-and-dune/contact">Contact</a
+          ><a class="mobile-call" href="/demos/dar-and-dune/consultation">Request a consultation</a>
+        </nav>
+        <a href="/demos/dar-and-dune/consultation" class="header-call"
+          >Request a consultation <svg aria-hidden="true" class=""><use href="#arrow" /></svg
+        ></a>
+      </header>
+    </div>
+    <main id="main">
+      <section class="wrap request">
+        <div class="formintro">
+          <div class="eyebrow"><i></i>Consultations · Dubai time</div>
+          <h1>Let’s plan your<br />first call.</h1>
+          <p>Choose a day and a time of day that work for you. We’ll agree the exact time by email.</p>
+          <figure>
+            <img
+              src="/demos/dar-and-dune/photos/evening.jpg"
+              alt="A boat on the water with the Dubai skyline beyond"
+              fetchpriority="high"
+              decoding="async"
+            />
+            <figcaption>Dubai at dusk</figcaption>
+          </figure>
+          <a href="/demos/dar-and-dune/contact" class="under"
+            >I just have a question <svg aria-hidden="true" class=""><use href="#arrow" /></svg
+          ></a>
+        </div>
+        <div class="formpanel" id="desk" data-flow="call">
+          <div class="stage">
+            <span id="stage">01 &nbsp; / &nbsp; Your call</span><span>Preview only</span>
+          </div>
+          <form id="request" autocomplete="off">
+            <h2>Request a consultation</h2>
+            <p class="note">Use fictional details here. Nothing goes to the team.</p>
+            <label for="topic">What do you need help with?</label>
+            <select id="topic">
+              <option>Choosing a neighbourhood</option>
+              <option>Planning home visits</option>
+              <option>Your first week</option>
+            </select>
+            <div hidden id="journeys">
+              <p id="carried"></p>
+              <button type="button" class="under" id="omit">Remove comparison</button>
+            </div>
+            <fieldset id="dates">
+              <legend>Preferred day</legend>
+              <div id="choices"></div>
+            </fieldset>
+            <fieldset id="times">
+              <legend>Preferred time in Dubai</legend>
+              <div class="radios">
+                <label><input type="radio" name="period" value="Morning" required />Morning</label
+                ><label><input type="radio" name="period" value="Afternoon" required />Afternoon</label
+                ><label><input type="radio" name="period" value="Evening" required />Evening</label>
+              </div>
+            </fieldset>
+            <label for="message">What should we look at together?</label>
+            <textarea id="message" rows="3" required maxlength="420">
+We have one car and two school runs. Could we plan a viewing route for our first week?</textarea>
+            <div class="guest">
+              <small>Sample visitor</small><b>Alex Morgan</b><span>alex@example.com</span>
+            </div>
+            <button type="submit" class="cta" id="review">
+              Review request <svg aria-hidden="true" class=""><use href="#arrow" /></svg>
+            </button>
+          </form>
+          <section id="receipt" hidden>
+            <h2 id="reviewTitle" tabindex="-1">Review the details.</h2>
+            <div id="result"></div>
+            <p class="note" id="note">No message will leave this page.</p>
+            <div class="inline">
+              <button class="cta" id="simulate">
+                Preview emails <svg aria-hidden="true" class=""><use href="#arrow" /></svg></button
+              ><button class="under" id="edit">Edit details</button>
+            </div>
+          </section>
+          <section id="finish" hidden>
+            <h2 id="finishTitle" tabindex="-1">Your receipt.</h2>
+            <p class="note" id="outcome"></p>
+            <div class="mailtabs">
+              <button data-view="visitor" aria-pressed="true">Visitor</button
+              ><button data-view="office" aria-pressed="false">Team</button
+              ><button data-view="arabic" aria-pressed="false" lang="ar">العربية</button>
+            </div>
+            <div id="letter" aria-live="polite"></div>
+            <details id="export" hidden>
+              <summary>Sample team record</summary>
+              <p class="note">
+                See the columns your team could request by email. This example uses a fictional visitor and a
+                fixed sample note. It doesn’t store or email any records.
+              </p>
+              <div id="record"></div>
+              <a class="under" id="sample" download="dar-and-dune-example.csv">Download sample CSV ↓</a>
+            </details>
+            <div class="inline">
+              <button class="under" id="again">Edit request</button
+              ><button class="under" id="restart">Start over</button>
+            </div>
+          </section>
+        </div>
+      </section>
+      <div class="sand">
+        <section class="wrap faq">
+          <div>
+            <div class="eyebrow"><i></i>What happens next</div>
+            <h2>After you request a call.</h2>
+          </div>
+          <div>
+            <details>
+              <summary>First, a receipt</summary>
+              <p>
+                The receipt lists your preferred day and time of day. Wait for a separate confirmation before
+                adding a call to your calendar.
+              </p>
+            </details>
+            <details>
+              <summary>Then, a confirmed time</summary>
+              <p>
+                The team checks the request and emails you a time in Dubai. If it doesn’t work, suggest
+                another window in your reply.
+              </p>
+            </details>
+            <details>
+              <summary>After the conversation</summary>
+              <p>
+                You receive notes with two or three actions, the questions still open and the next route or
+                home to check.
+              </p>
+            </details>
+          </div>
+        </section>
+      </div>
+    </main>
+    <div class="coast" aria-hidden="true"></div>
+    <footer>
+      <div class="wrap">
+        <section class="endbrand">
+          <a href="/demos/dar-and-dune" class="brand"
+            ><svg aria-hidden="true" class=""><use href="#crest" /></svg>Dar &amp; Dune</a
+          >
+          <p>Relocation planning for families moving to Dubai.</p>
+        </section>
+        <section>
+          <h3>Explore</h3>
+          <a href="/demos/dar-and-dune#neighbourhoods">Neighbourhood guide</a
+          ><a href="/demos/dar-and-dune#compare">Journey calculator</a
+          ><a href="/demos/dar-and-dune/services#checklist">Viewing checklist</a>
+        </section>
+        <section>
+          <h3>Dar &amp; Dune</h3>
+          <a href="/demos/dar-and-dune/about">How we work</a><a href="/demos/dar-and-dune/services">Our services</a
+          ><a href="/demos/dar-and-dune/contact#questions">Common questions</a>
+        </section>
+        <section>
+          <h3>Get in touch</h3>
+          <a href="/demos/dar-and-dune/consultation">Plan a call</a><a href="/demos/dar-and-dune/contact">Send an enquiry</a
+          ><a href="#top">Back to top ↑</a>
+        </section>
+      </div>
+      <div class="wrap fine">
+        <small>Fictional business · Preview only · No live bookings or messages</small
+        ><a href="/demos/dar-and-dune/Photography.txt">Photo credits</a>
+      </div>
+    </footer>
+  </body>
+</html>

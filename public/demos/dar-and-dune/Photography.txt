@@ -1,16 +1,46 @@
 Photography from Unsplash
 https://unsplash.com/license
 
-All images illustrate a fictional business concept. The photographers and brands shown are not associated with the demo.
+This fictional demo is independent of the photographers and places shown.
+
+sunset.jpg and sunset-mobile.jpg — Nejc Soklič
+https://unsplash.com/photos/apartment-buildings-and-road-in-dubai-fMWF9C7zLkQ
+
+canal.jpg — Anisa Khan
+https://unsplash.com/photos/a-body-of-water-next-to-a-building-and-palm-trees-G0VlavJv-Ls
+
+creek.jpg — Far Chinberdiev
+https://unsplash.com/photos/wind-tower-building-in-dubai-1KEU4TNqIzQ
 
 jumeirah.jpg — Nejc Soklič
 https://unsplash.com/photos/boat-on-water-with-palm-trees-and-modern-building-2V1vdoYkSik
 
-commute.jpg — Nejc Soklič
-https://unsplash.com/photos/apartment-buildings-and-road-in-dubai-fMWF9C7zLkQ
+cafe.jpg — Johannes Hübner
+https://unsplash.com/photos/a-row-of-tables-and-chairs-sitting-under-palm-trees-OppEyTPG4aw
 
 seef.jpg — Far Chinberdiev
 https://unsplash.com/photos/pedestrian-walkway-in-historic-al-seef-TwRT6ioF9Xw
 
-cafe.jpg — Johannes Hübner
-https://unsplash.com/photos/a-row-of-tables-and-chairs-sitting-under-palm-trees-OppEyTPG4aw
+skyline.jpg — Nejc Soklič
+https://unsplash.com/photos/cityscape-with-modern-buildings-at-sunset-36A7bvNDDK4
+
+skyline-small.jpg — Nejc Soklič
+https://unsplash.com/photos/cityscape-with-modern-buildings-at-sunset-36A7bvNDDK4
+
+marina.jpg — Dawid Tkocz
+https://unsplash.com/photos/modern-skyscrapers-line-a-calm-canal-with-boats-l8FiO02F-1g
+
+downtown.jpg — David Rodrigo
+https://unsplash.com/photos/burj-khalifa-and-highway-in-dubai-Fr6zexbmjmc
+
+walk.jpg — Aldo Loya
+https://unsplash.com/photos/people-walking-on-street-during-daytime-Wimcz-7wTR0
+
+harbour.jpg — Kate Trysh
+https://unsplash.com/photos/a-harbor-filled-with-lots-of-boats-next-to-tall-buildings-7bp6FnWd1o0
+
+evening.jpg — Nejc Soklič
+https://unsplash.com/photos/burj-khalifa-and-dubai-skyline-silhouette-derEyKBcgo4
+
+palms.jpg — Raimond Klavins
+https://unsplash.com/photos/a-city-skyline-with-palm-trees-and-skyscrapers-p4mtb0BTuQk

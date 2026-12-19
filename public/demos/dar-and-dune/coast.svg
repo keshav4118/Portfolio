@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 163" preserveAspectRatio="xMidYMax slice">
+  <title>Dar and Dune — Dubai from the water</title>
+  <defs>
+    <g id="date">
+      <path d="M0 0Q-2-19 5-43L7-42Q2-21 5 0Z"/>
+      <path d="M6-40Q8-57 21-56Q12-54 6-40Q22-56 32-40Q24-46 9-41Q25-41 23-25Q20-35 8-39Q17-29 10-24Q13-30 6-39Q-5-37-8-25Q-9-39 4-41Q-8-46-19-38Q-14-52 5-43Q-7-53-15-50Q-8-58 6-43Q0-57 6-62Z"/>
+    </g>
+    <g id="gull" fill="none" stroke="#264141" stroke-width="1.6" stroke-linecap="round">
+      <path d="M-9 0Q-3 0 0 4Q3-1 10-2"/>
+    </g>
+    <g id="wind">
+      <path d="M0 0V-51L22-55L33-50V0Z"/>
+      <path fill="#d2a673" d="M3-47L9-48V-30H3ZM12-48L19-50V-31H12ZM25-50L30-48V-30H25Z"/>
+      <path d="M-4-45L37-45M-4-35L37-35" fill="none" stroke="#172f32" stroke-width="1.8"/>
+    </g>
+  </defs>
+  <circle cx="973" cy="105" r="53" fill="#e6a36e"/>
+  <g opacity=".8"><use href="#gull" x="855" y="60"/><use href="#gull" x="893" y="72"/><use href="#gull" x="876" y="44"/><use href="#gull" x="332" y="97"/><use href="#gull" x="374" y="89"/></g>
+  <path fill="#b59271" opacity=".6" d="M0 136Q80 102 184 128T388 135T577 134T835 124T1063 131T1386 118T1600 118V163H0Z"/>
+  <g fill="#64756b">
+    <path d="M0 149V114H52V102H67V90H71V100H97V128H141V108H200V138H238V114H280V135H376V124H385V112H394V130H461V104H468V125H514V112H525V95H536V125H617V112H642V131H778V122H794V85L809 77V122H820V111H841V101H858V130H877V122H907V91H918V109H934V116H948V106H968V129H999V105H1017V119H1068V90L1087 81V123H1094V71H1103V66H1109V127H1139V85H1155V130H1188V101H1199V113H1248V84H1271V108H1284V100H1298V123H1385V113H1414V126H1440V109H1454V102H1478V117H1496V102H1525V114H1574V106H1600V163H0Z"/>
+    <use href="#date" transform="translate(149 147) scale(.8)"/><use href="#date" transform="translate(298 138) scale(-.78 .78)"/><use href="#date" transform="translate(909 153) scale(-.71 .71)"/><use href="#date" transform="translate(1405 149) scale(.88)"/>
+  </g>
+  <g fill="#172f32">
+    <path d="M1000 153V113H1006V91H1010V82H1014V58H1018V44H1021V24H1023V5H1025V34H1027V51H1030V73H1034V94H1038V106H1042V126H1048V153Z"/>
+    <path fill="none" opacity=".64" stroke="#d6ad80" d="M1023 42V124M1018 77V116M1028 83V113M1011 103V125"/>
+    <path d="M425 145Q405 96 448 56L449 39H451V60L461 65V68H452V142H446V64Q412 107 431 138Z"/>
+    <path d="M438 140L445 73Q424 107 438 140M448 141L473 138Q463 135 449 59M410 138Q484 112 548 144Z"/>
+    <path d="M767 152V85L783 79V150ZM797 152V116H811V152ZM1122 153V82L1140 67V153ZM1170 152V97Q1182 68 1194 97V152ZM1215 150V86H1219V68H1223V59H1226V68H1230V86H1234V150Z"/>
+    <path d="M57 152V119H68Q68 108 82 106Q95 109 96 119H105V150Z"/>
+    <use href="#date" transform="translate(10 157) scale(1.48)"/><use href="#date" transform="translate(126 157) scale(-1.07 1.07)"/>
+    <use href="#wind" x="196" y="145"/><use href="#wind" transform="translate(238 145) scale(.75)"/>
+    <use href="#date" transform="translate(355 152) scale(.59)"/><use href="#date" transform="translate(381 156) scale(-.83 .83)"/>
+    <use href="#date" transform="translate(589 154) scale(-.84 .84)"/><use href="#date" transform="translate(620 160) scale(1.27)"/>
+    <use href="#wind" transform="translate(680 151) scale(.83)"/>
+    <use href="#date" transform="translate(835 157) scale(.94)"/><use href="#date" transform="translate(874 157) scale(-.67 .67)"/>
+    <use href="#date" transform="translate(1053 151) scale(.77)"/><use href="#date" transform="translate(1322 153) scale(1.22)"/>
+    <use href="#date" transform="translate(1360 157) scale(-.95 .95)"/><use href="#wind" x="1474" y="151"/>
+    <use href="#date" transform="translate(1571 164) scale(1.54)"/>
+    <path d="M0 138L69 136L142 143V133H180V123H211V134H251V128H276V141H307L409 137L476 130L548 139V132H566V144L663 142V128H683V137H713V121H742V136L814 142L856 136L903 144L961 140V129H1009L1062 136V125H1092V131H1127L1178 135L1224 128L1295 134L1401 146V127H1440V136H1461V121H1494V132L1600 142V163H0Z"/>
+  </g>
+</svg>
