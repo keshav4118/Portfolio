@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Dar &amp; Dune | Relocation advice in Dubai</title>
+    <meta name="description" content="Explore Dubai neighbourhoods and preview a relocation consultation request for a fictional advisory firm." />
+    <meta property="og:title" content="Dar &amp; Dune | Relocation advice in Dubai" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="Explore Dubai neighbourhoods and preview a relocation consultation request for a fictional advisory firm." />
+    <meta property="og:url" content="https://buildwithkeshav.com/demos/dar-and-dune" />
+    <meta property="og:image" content="https://buildwithkeshav.com/demos/dar-and-dune/photos/jumeirah.jpg" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f8f4e9;
+        color: #163e35;
+        font:
+          17px/1.6 Arial,
+          sans-serif;
+      }
+      header,
+      main,
+      footer {
+        width: min(89%, 1360px);
+        margin: auto;
+      }
+      header,
+      footer,
+      nav,
+      .bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+      header {
+        padding: 23px 0;
+        border-bottom: 1px solid #b5b9a6;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      nav a:hover,
+      footer a:hover {
+        text-decoration: underline;
+      }
+      nav,
+      footer {
+        font-size: 14px;
+      }
+      .logo {
+        font:
+          32px Georgia,
+          serif;
+        letter-spacing: -1.6px;
+      }
+      i {
+        color: #a64c2d;
+      }
+      small {
+        display: block;
+        font: bold 11px/1.5 Arial;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: #91452b;
+      }
+      h1,
+      h2,
+      h3 {
+        font:
+          normal 7.3vw/1 Georgia,
+          serif;
+        letter-spacing: -0.065em;
+        margin: 28px 0;
+      }
+      h1 {
+        font-size: clamp(60px, 7.1vw, 110px);
+      }
+      h2 {
+        font-size: clamp(36px, 4vw, 67px);
+      }
+      h3 {
+        font-size: 32px;
+      }
+      .intro {
+        display: grid;
+        grid-template-columns: 1.18fr 1fr;
+        align-items: center;
+        gap: 4%;
+        padding: 42px 0 60px;
+      }
+      .intro p {
+        max-width: 420px;
+        margin: 0 0 34px;
+      }
+      p {
+        color: #45584b;
+      }
+      figure {
+        margin: 0;
+        position: relative;
+      }
+      img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .intro img {
+        border-radius: 50% 50% 3px 3px/38% 38% 3px 3px;
+      }
+      figcaption {
+        font: italic 15px Georgia;
+        display: flex;
+        justify-content: space-between;
+        margin-top: 13px;
+      }
+      .seal {
+        position: absolute;
+        right: -5%;
+        bottom: 12%;
+        border-radius: 50%;
+        color: #f8f4e9;
+        background: #173f36;
+        outline: 1px solid #f8f4e9;
+        outline-offset: -6px;
+        transform: rotate(11deg);
+        width: 112px;
+        aspect-ratio: 1;
+        display: grid;
+        align-content: center;
+        text-align: center;
+        font: italic 18px/1.2 Georgia;
+      }
+      button {
+        border: 0;
+        cursor: pointer;
+        font: inherit;
+        background: #143f36;
+        color: white;
+        padding: 15px 22px;
+        border-radius: 40px;
+      }
+      button:hover {
+        background: #97442a;
+      }
+      button span {
+        margin-inline-start: 32px;
+      }
+      nav button {
+        padding: 11px 20px;
+      }
+      .guide {
+        border-block: 1px solid #b5b9a6;
+        padding: 60px 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 7%;
+      }
+      summary {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        font: 25px Georgia;
+        padding: 22px 0;
+        list-style: none;
+      }
+      summary::after {
+        content: "+";
+        float: right;
+      }
+      details[open] summary:after {
+        content: "−";
+      }
+      details {
+        border-bottom: 1px solid #b5b9a6;
+      }
+      details p {
+        margin: 0 0 20px;
+      }
+      details img {
+        aspect-ratio: 2/1;
+        object-fit: cover;
+        margin-bottom: 24px;
+      }
+      details:last-child img {
+        object-position: center 74%;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary:hover {
+        color: #91452b;
+      }
+      footer {
+        flex-wrap: wrap;
+        gap: 10px 24px;
+      }
+      footer a:first-of-type {
+        margin-left: auto;
+      }
+      footer {
+        padding: 26px 0;
+      }
+      dialog {
+        background: #f8f4e9;
+        border: none;
+        color: inherit;
+        width: min(93%, 530px);
+        padding: 28px;
+      }
+      dialog::backdrop {
+        background: #102d25aa;
+      }
+      dialog h2 {
+        font-size: 37px;
+      }
+      #close {
+        padding: 6px 14px;
+      }
+      label {
+        font-weight: bold;
+        font-size: 14px;
+      }
+      select {
+        display: block;
+        width: 100%;
+        border: 1px solid #a9ab94;
+        padding: 12px;
+        background: white;
+        color: inherit;
+        font: 16px Arial;
+        margin: 8px 0 18px;
+      }
+      #times {
+        display: flex;
+        gap: 8px;
+        margin: 12px 0 22px;
+        flex-wrap: wrap;
+      }
+      #times button {
+        padding: 10px 15px;
+        font-size: 14px;
+        background: transparent;
+        color: inherit;
+        border: 1px solid;
+      }
+      #times button[aria-pressed="true"] {
+        background: #173e35;
+        color: white;
+      }
+      button:disabled {
+        opacity: 0.55;
+        cursor: default;
+      }
+      dialog p {
+        font-size: 15px;
+      }
+      @media (max-width: 760px) {
+        .intro,
+        .guide {
+          display: block;
+          padding: 32px 0;
+        }
+        .intro h1 {
+          font-size: 13.5vw;
+        }
+        .logo {
+          font-size: 24px;
+        }
+        header {
+          gap: 4px;
+        }
+        nav a {
+          display: none;
+        }
+        nav button {
+          padding: 10px 14px;
+          font-size: 12px;
+        }
+        .seal {
+          right: -2%;
+          width: 90px;
+          font-size: 15px;
+        }
+        footer {
+          font-size: 12px;
+        }
+        header {
+          padding-block: 16px;
+        }
+        .intro {
+          padding-top: 24px;
+        }
+        .intro h1 {
+          margin: 18px 0;
+        }
+        .intro p {
+          margin: 0 0 22px;
+        }
+        .intro figure {
+          margin-top: 24px;
+        }
+        footer span {
+          width: 100%;
+        }
+        footer a:first-of-type {
+          margin-left: 0;
+        }
+        details img {
+          aspect-ratio: 1.65;
+        }
+        .guide summary {
+          font-size: 21px;
+        }
+        dialog {
+          padding: 19px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="#top" class="logo">Dar <i>&amp;</i> Dune</a>
+      <nav>
+        <a href="#services">Our services</a><a href="#about">About us</a
+        ><button onclick="document.getElementById('book').showModal()">Plan a call ↗</button>
+      </nav>
+    </header>
+    <main id="top">
+      <div class="intro">
+        <div>
+          <small>Relocation advice &nbsp; / &nbsp; Dubai, UAE</small>
+          <h1>Make Dubai<br /><i>feel like home.</i></h1>
+          <p>
+            Which neighbourhood puts school and work on the same side of town? Let’s start with your morning
+            commute and find a place that fits your family.
+          </p>
+          <button id="start" onclick="document.getElementById('book').showModal()">
+            Request a consultation <span>↗</span>
+          </button>
+        </div>
+        <figure>
+          <img
+            src="/demos/dar-and-dune/photos/jumeirah.jpg"
+            width="1260"
+            height="1500"
+            fetchpriority="high"
+            alt="A small boat on the canal framed by palms, with the Burj Al Arab in the distance"
+          />
+          <div class="seal">Dar &amp; Dune<br /><span lang="ar" dir="rtl">دبي</span></div>
+          <figcaption><span>Jumeirah, Dubai</span><span>No. 01</span></figcaption>
+        </figure>
+      </div>
+      <section class="guide" id="services">
+        <div id="about">
+          <small>About Dar &amp; Dune</small>
+          <h2>Before you<br />pack a box.</h2>
+          <p>
+            We help families plan their first few weeks in Dubai. Bring a list of things you want to keep in
+            your routine. We’ll work backwards from there.
+          </p>
+        </div>
+        <div>
+          <details name="moving" open>
+            <summary>Choosing a neighbourhood</summary>
+            <p>
+              Compare two or three areas by rent, school runs, public transport and the places you’ll visit
+              each week.
+            </p>
+            <img
+              src="/demos/dar-and-dune/photos/commute.jpg"
+              width="1000"
+              height="740"
+              alt="Sunset over a residential neighbourhood and the Dubai skyline"
+            />
+          </details>
+          <details name="moving">
+            <summary>Planning home visits</summary>
+            <p>
+              We group viewings by area and put together questions for each landlord so you can compare homes
+              after the visit.
+            </p>
+            <img
+              src="/demos/dar-and-dune/photos/seef.jpg"
+              width="1000"
+              height="740"
+              alt="The shaded pedestrian lane in Al Seef"
+            />
+          </details>
+          <details name="moving">
+            <summary>Your first week in Dubai</summary>
+            <p>
+              Walk through the order of utilities, school visits and move-in appointments. Leave with a
+              checklist you can share.
+            </p>
+            <img
+              src="/demos/dar-and-dune/photos/cafe.jpg"
+              width="1000"
+              height="740"
+              alt="Outdoor tables in the shade of a palm tree in Dubai"
+            />
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>Fictional concept · No live bookings</span><a href="/demos/dar-and-dune/Photography.txt">Photo credits</a
+      ><a href="#top">Back to top ↑</a>
+    </footer>
+    <dialog id="book" aria-label="Consultation preview">
+      <div class="bar">
+        <small>Consultation preview</small
+        ><button id="close" aria-label="Close" onclick="document.getElementById('book').close()">×</button>
+      </div>
+      <div id="form">
+        <h2>What’s on your mind?</h2>
+        <label
+          >I'd like help with<select id="topic">
+            <option>Choosing a neighbourhood</option>
+            <option>Planning home visits</option>
+            <option>My first week in Dubai</option>
+          </select></label
+        >
+        <label>Preferred time in Dubai</label>
+        <div id="times"><button>Morning</button><button>Afternoon</button><button>Evening</button></div>
+        <p>We confirm requests by email. This sample won’t send anything or reserve a time.</p>
+        <button disabled id="review">Review request ↗</button>
+      </div>
+      <div id="receipt" hidden>
+        <h2>Your request</h2>
+        <p id="result"></p>
+        <p>In the live flow, the team would email you to agree a day and time.</p>
+        <button id="edit">Change preferences</button>
+      </div>
+    </dialog>
+    <script>
+      const get = (id) => document.getElementById(id);
+      let when;
+      for (const btn of document.querySelectorAll("#times button"))
+        btn.onclick = () => {
+          for (const item of btn.parentNode.children) item.setAttribute("aria-pressed", String(item === btn));
+          when = btn.textContent;
+          get("review").disabled = false;
+        };
+      get("review").onclick = () => {
+        get("result").textContent = get("topic").value + " · " + when + " (Dubai time)";
+        get("form").hidden = true;
+        get("receipt").hidden = false;
+        get("edit").focus();
+      };
+      get("edit").onclick = () => {
+        get("receipt").hidden = true;
+        get("form").hidden = false;
+        get("topic").focus();
+      };
+    </script>
+  </body>
+</html>

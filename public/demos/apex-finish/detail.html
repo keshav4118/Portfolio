@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Detail estimate | Apex Finish</title>
+    <meta name="description" content="Choose a vehicle and treatment to see a printable sample estimate from Apex Finish." />
+    <meta property="og:title" content="Detail estimate | Apex Finish" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="Choose a vehicle and treatment to see a printable sample estimate from Apex Finish." />
+    <meta property="og:url" content="https://buildwithkeshav.com/demos/apex-finish/estimate" />
+    <meta property="og:image" content="https://buildwithkeshav.com/demos/apex-finish/photos/finish.jpg" />
+    <link rel="stylesheet" href="/demos/apex-finish/style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="/demos/apex-finish"><i>///</i> Apex Finish</a>
+      <nav><a href="/demos/apex-finish#services">Services</a><a class="btn" href="/demos/apex-finish">← Garage</a></nav>
+    </header>
+    <main>
+      <div class="quote">
+        <div>
+          <small><b>Service desk</b> &nbsp; / &nbsp; Austin, Texas</small>
+          <h2>What rolls in?</h2>
+          <label for="ride">01 &nbsp; Your ride</label
+          ><select id="ride">
+            <option value="0">Coupe or sedan</option>
+            <option value="25">Crossover or wagon</option>
+            <option value="45">Large SUV or truck</option></select
+          ><label for="job">02 &nbsp; Treatment</label
+          ><select id="job">
+            <option value="outside">Exterior wash and seal</option>
+            <option value="inside">Interior deep clean</option>
+            <option value="both">Full reset</option></select
+          ><label for="extra" id="option"
+            ><input type="checkbox" id="extra" /> Remove embedded pet hair (+$30)</label
+          >
+          <p>
+            Bringing a muddy trail truck or a car with heavy staining? We’ll check it with you before quoting
+            any extra work.
+          </p>
+        </div>
+        <aside class="ticket" aria-live="polite">
+          <small>APEX FINISH &nbsp; • &nbsp; SAMPLE WORK ORDER</small
+          ><img id="treatment" src="/demos/apex-finish/photos/finish.jpg" alt="" />
+          <div class="row"><span id="line"></span><span id="base"></span></div>
+          <div class="row"><span>Vehicle size</span><span id="size"></span></div>
+          <div class="row" id="fur"><span>Pet hair removal</span><span>$30</span></div>
+          <div class="row total"><span>Estimate</span><output id="price"></output></div>
+          <div id="time"></div>
+          <button id="print">Print estimate</button>
+        </aside>
+      </div>
+      <section>
+        <small><b>Before the visit</b></small>
+        <details>
+          <summary>Should I empty my car?</summary>
+          <p>
+            Please take out valuables, loose items and child seats so we can reach the carpets and seat rails.
+          </p>
+        </details>
+        <details>
+          <summary>Will the wash remove scratches?</summary>
+          <p>
+            Washing removes surface dirt. Scratches need a paint inspection before we recommend polishing.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <span>Fictional studio demo · USD</span><a href="/demos/apex-finish/Photography.txt">Photo credits</a
+      ><a href="/demos/apex-finish">← Back to the garage</a>
+    </footer>
+    <script>
+      const el = (id) => document.getElementById(id),
+        job = el("job"),
+        ride = el("ride"),
+        extra = el("extra");
+      const menu = {
+        outside: ["Exterior", 95, 90],
+        inside: ["Interior", 135, 120],
+        both: ["Full reset", 210, 180],
+      };
+      job.value = Object.hasOwn(menu, location.hash.slice(1)) ? location.hash.slice(1) : "both";
+      function estimate() {
+        const [name, base, min] = menu[job.value],
+          size = Number(ride.value);
+        const photo = { outside: "exterior", inside: "interior", both: "finish" }[job.value];
+        el("treatment").src = "/demos/apex-finish/photos/" + photo + ".jpg";
+        const canAdd = job.value !== "outside";
+        el("option").hidden = !canAdd;
+        const pet = canAdd && extra.checked;
+        el("fur").hidden = !pet;
+        el("line").textContent = name;
+        el("base").textContent = "$" + base;
+        el("size").textContent = "$" + size;
+        el("price").textContent = "$" + (base + size + (pet ? 30 : 0));
+        el("time").textContent =
+          "Allow around " + (min + ride.selectedIndex * 15 + (pet ? 30 : 0)) + " minutes";
+      }
+      document.addEventListener("change", estimate);
+      estimate();
+      el("print").onclick = () => window.print();
+    </script>
+  </body>
+</html>
