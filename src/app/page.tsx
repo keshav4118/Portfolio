@@ -26,13 +26,23 @@ const jsonLd = {
     recognizedBy: { "@type": "Organization", name: "IBM" },
     identifier: c.credentialId,
   })),
-  knowsAbout: ["E-commerce", "Python", "Django", "FastAPI", "Celery", "PostgreSQL", "ETL", "LangGraph", "RAG", "DevSecOps"],
+  knowsAbout: ["Website development", "E-commerce", "Python", "Django", "FastAPI", "API integration", "QA automation", "PostgreSQL", "DevSecOps"],
+};
+
+const website = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Build With Keshav",
+  alternateName: profile.name,
+  url: siteUrl,
+  creator: { "@id": siteUrl + "/#keshav" },
 };
 
 export default function Home() {
   return (
     <Portfolio>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }} />
       <Introduction />
       <section id="work" aria-labelledby="work-title">
         <div className={styles.index}>
@@ -160,6 +170,10 @@ export default function Home() {
           <p>
             I work directly with founders and small teams, from planning the first
             screen to deploying the software and showing people how to use it.
+          </p>
+          <p>
+            I’m based in {profile.city} and take on remote projects internationally.
+            If you’re in another time zone, tell me when your team is usually online.
           </p>
           <p>
             When someone asks me to build a new tool, I like to see how they do

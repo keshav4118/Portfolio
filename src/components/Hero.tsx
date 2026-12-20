@@ -162,7 +162,8 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 1.3 }}
             className="mt-6 max-w-xl text-[15px] leading-relaxed text-white/55 sm:text-base"
           >
-            {profile.headline} {profile.summary}
+            I’m a freelance Python developer. I use Django for online stores and
+            business tools, and FastAPI for APIs and test automation. {profile.summary}
           </motion.p>
 
           <motion.div

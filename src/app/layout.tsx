@@ -27,7 +27,8 @@ const description =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  alternates: { canonical: "/" },
+  applicationName: "Build With Keshav",
+  alternates: { canonical: "/", types: { "text/plain": "/llms.txt" } },
   title: {
     default: title,
     template: `%s · ${profile.name}`,
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
     type: "website",
     title,
     description,
-    siteName: `${profile.name} · Portfolio`,
+    siteName: "Build With Keshav",
     locale: "en_IN",
   },
   twitter: {

@@ -28,7 +28,7 @@ export function Portfolio({ children }: { children: ReactNode }) {
         <main id="content">{children}</main>
         <footer id="contact" className={styles.footer}>
           <h2>What are you working on?</h2>
-          <p>Tell me what you have in mind, even if it’s still a rough idea.</p>
+          <p>Tell me what you need, who it’s for and when you’d like to start.</p>
           <a className={styles.email} href={`mailto:${profile.email}`}>{profile.email} ↗</a>
           <div className={styles.contacts}>
             <span>{profile.location}</span>

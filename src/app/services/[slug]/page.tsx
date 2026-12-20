@@ -39,6 +39,10 @@ export default async function ServicePage({ params }: Props) {
         <Link className={styles.link} href="/services">← All services</Link>
         <h1>{s.name}</h1>
         <p className={styles.lead}>{s.intro}</p>
+        <div className={styles.actions}>
+          <a className={styles.button} href="#start">What to send me ↓</a>
+          <a className={styles.link} href="#questions">Common questions</a>
+        </div>
         <section className={styles.example}>
           <div className={styles.sample}>
             <Image src={s.image} alt={s.alt} fill sizes="(max-width: 760px) 90vw, (max-width: 1260px) 45vw, 560px" />
@@ -51,14 +55,14 @@ export default async function ServicePage({ params }: Props) {
             </div>
           </div>
         </section>
-        <section className={styles.about}>
+        <section id="questions" className={styles.about}>
           <h2>Common questions</h2>
           <div>
             <Questions items={s.questions} />
             <Link className={styles.link} href="/faq">Estimates, timing and handover →</Link>
           </div>
         </section>
-        <section className={styles.about}>
+        <section id="start" className={styles.about}>
           <h2>Where to start</h2>
           <div>
             <p>{s.firstStep}</p>

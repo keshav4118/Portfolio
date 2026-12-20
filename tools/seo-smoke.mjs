@@ -20,6 +20,14 @@ try {
   const sitemap = await plain.request.get("/sitemap.xml");
   const urls = [...(await sitemap.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
   assert.deepEqual(urls.sort(), routes.map(path => new URL(path, production).href.replace(/\/$/, "")).sort());
+  const guide = await plain.request.get("/llms.txt");
+  assert.equal(guide.status(), 200);
+  assert.match(guide.headers()["content-type"], /^text\/plain/);
+  const guideText = await guide.text();
+  const guideLinks = Array.from(guideText.matchAll(/\]\((https:[^)]+)\)/g), m => new URL(m[1]));
+  assert.ok(guideLinks.every(url => url.origin === production && routes.includes(url.pathname)));
+  assert.deepEqual(new Set(guideLinks.map(url => url.pathname)), new Set(routes));
+  assert.match(guideText, /Prototype/);
   const titles = new Set(), descriptions = new Set(), ids = new Map(), links = new Map();
   for (const path of routes) {
     const response = await plain.goto(path);
@@ -38,7 +46,14 @@ try {
     ids.set(path, new Set(await plain.locator("[id]").evaluateAll(nodes => nodes.map(n => n.id))));
     links.set(path, await plain.locator("a[href]").evaluateAll(nodes => nodes.map(a => a.href)));
     const content = await plain.locator("main").innerText();
-    if (path === "/") assert.match(content, /freelance web and Python developer/i);
+    if (path === "/") {
+      assert.match(content, /freelance web and Python developer/i);
+      const schema = await plain.locator('script[type="application/ld+json"]').evaluateAll(
+        nodes => nodes.map(node => JSON.parse(node.textContent)));
+      assert.equal(schema.find(s => s["@type"] === "WebSite").creator["@id"],
+        schema.find(s => s["@type"] === "Person")["@id"]);
+      assert.equal(await plain.locator('link[type="text/plain"]').getAttribute("href"), production + "/llms.txt");
+    }
     if (path.startsWith("/services/")) {
       const schema = JSON.parse(await plain.locator('script[type="application/ld+json"]').textContent());
       assert.equal(schema["@type"], "Service");
@@ -46,7 +61,14 @@ try {
       assert.equal(schema.url, canonical);
       assert.equal(await plain.locator("details").count(), 2);
     }
-    if (path === "/faq") assert.equal(await plain.locator("details").count(), 6);
+    if (path === "/faq") {
+      assert.equal(await plain.locator("details").count(), 17);
+      const answers = await plain.locator("details p").allTextContents();
+      assert.ok(answers.every(answer => answer.trim().length > 40));
+      for (const example of ["Django", "Cashfree", "Excel", "HRMS", "remote freelance"]) {
+        assert.ok(answers.some(answer => answer.includes(example)), example);
+      }
+    }
     if (path.startsWith("/work/") && path !== "/work/himandi") {
       assert.match(content, /The problem/);
       assert.match(content, /How I built it/);

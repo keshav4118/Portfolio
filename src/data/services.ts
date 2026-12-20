@@ -1,6 +1,10 @@
 import { himandi } from "./site";
 
-export type Question = readonly [question: string, answer: string];
+export type Question = readonly [
+  question: string,
+  answer: string,
+  more?: { href: string; label: string },
+];
 
 type Service = {
   slug: string;
@@ -35,7 +39,7 @@ export const services = [
     slug: "python-development",
     name: "Python development & API integration",
     description: "Python backends using Django and FastAPI. Connect payments, import records or give an existing app an API.",
-    intro: "I build the part of an app that decides what happens after someone clicks a button. That might mean checking a payment, reserving stock or making sure a repeated request doesn’t create a second order.",
+    intro: "As a freelance Python developer, I build what happens after someone clicks a button. That might mean checking a payment, reserving stock or making sure a repeated request doesn’t create a second order.",
     example: "For HIM&I, I used Django REST Framework and PostgreSQL to hold stock at checkout. The store waits for confirmation from Cashfree before it marks an order as paid. For my internal testing tool, I used FastAPI.",
     image: "/qa-runs.png",
     alt: "Test runs in my FastAPI testing tool, shown with demo data",
@@ -53,7 +57,7 @@ export const services = [
     slug: "ecommerce",
     name: "E-commerce development",
     description: "An online store with mobile checkout, payments, stock updates and a practical order screen for the people packing each sale.",
-    intro: "A shop has two sides. Customers need to buy easily from a phone. The person packing the order needs to know what’s paid for, what’s in stock and what to send.",
+    intro: "I build online stores with inventory management. Customers can order from a phone, and the person packing the order can see what’s paid for, what’s in stock and what to send.",
     example: "HIM&I sells fragrances. A damaged bottle can still appear in the purchase records, so I gave staff a separate count for stock they can sell. Checkout uses that count.",
     image: "/himandi-store.jpg",
     alt: "Two bottles from the HIM&I fragrance collection",

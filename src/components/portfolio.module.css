@@ -255,7 +255,11 @@
 .example h2 { margin-bottom: 1rem; }
 .example p, .questions { font-size: 1.1rem; }
 .questions { max-width: 48rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
-.chapter > .questions { margin-top: 3rem; }
+.questions .link { margin: -.7rem 0 .8rem; }
+.chapter > .actions + .about { margin-top: 2rem; }
+.chapter .about:has(.questions) { padding-block: 2.5rem 1rem; }
+.chapter .about h2 { overflow-wrap: anywhere; }
+.questions { min-width: 0; overflow-wrap: anywhere; }
 .questions details { border-top: 1px solid var(--line); }
 .questions summary { cursor: pointer; font-weight: 550; padding-block: 1.2rem; }
 .questions summary::marker { color: var(--accent); }

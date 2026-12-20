@@ -21,10 +21,11 @@ export function ServiceList() {
 export function Questions({ items }: { items: readonly Question[] }) {
   return (
     <div className={styles.questions}>
-      {items.map(([question, answer]) => (
+      {items.map(([question, answer, more]) => (
         <details key={question}>
           <summary>{question}</summary>
           <p>{answer}</p>
+          {more && <Link className={styles.link} href={more.href}>{more.label} →</Link>}
         </details>
       ))}
     </div>

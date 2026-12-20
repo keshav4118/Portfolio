@@ -19,7 +19,7 @@ import { pageMetadata } from "@/data/metadata";
 
 export const metadata = pageMetadata(
   "/engineering",
-  "Python Developer · Django, FastAPI & Automation",
+  "Freelance Python Developer · Django & FastAPI",
   "Explore Keshav Sharma’s Python projects, from Django checkout and inventory to automated API testing with FastAPI. See the design choices behind each build.",
 );
 
