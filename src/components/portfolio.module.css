@@ -228,6 +228,43 @@
 .prose summary { cursor: pointer; font-weight: 600; padding-block: .8rem; }
 .prose summary::marker { color: var(--accent); }
 
+.chapter, .offer { padding-block: clamp(2rem, 5vw, 4rem); }
+.offer { border-top: 1px solid var(--line); }
+.chapter > .label { margin-top: 1.75rem; }
+.chapter h1, .story h1 {
+  max-width: 20ch;
+  font-size: clamp(2.35rem, 6.3vw, 5.6rem);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  margin-block: 1rem 1.5rem;
+}
+.directory { margin: 2rem 0 1rem; border-bottom: 1px solid var(--line); }
+.directory a {
+  display: grid;
+  grid-template-columns: 2fr 3fr auto;
+  gap: 5%;
+  padding: 1.65rem 0;
+  border-top: 1px solid var(--line);
+  align-items: center;
+}
+.directory span:first-child { font: 400 clamp(1.65rem, 2.7vw, 2.3rem)/1.1 var(--serif); letter-spacing: -.035em; }
+.directory span:last-child { color: var(--accent); font-size: 1.5rem; }
+.example { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 6%; margin-block: 3.5rem; }
+.sample { position: relative; aspect-ratio: 1.6; overflow: hidden; background: #eeeae2; border-radius: 12px; }
+.sample img { object-fit: contain; }
+.example h2 { margin-bottom: 1rem; }
+.example p, .questions { font-size: 1.1rem; }
+.questions { max-width: 48rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
+.chapter > .questions { margin-top: 3rem; }
+.questions details { border-top: 1px solid var(--line); }
+.questions summary { cursor: pointer; font-weight: 550; padding-block: 1.2rem; }
+.questions summary::marker { color: var(--accent); }
+.questions p { margin: 0 0 1.4rem; max-width: 64ch; }
+.showcase { margin: 2.5rem auto; padding: clamp(.75rem, 2.5vw, 2rem); background: #11182a; border-radius: 14px; }
+.showcase figure { margin: 0; }
+.showcase a:hover { color: white; }
+.prose h3 { margin: 1.4rem 0 .4rem; font-size: 1.65rem; }
+
 @media (max-width: 960px) {
   .header nav { gap: 1rem; }
   .feature { gap: 4%; grid-template-columns: 1fr 1fr; }
@@ -236,6 +273,10 @@
   .actions { gap: .35rem 1rem; }
 }
 @media (max-width: 760px) {
+  .example { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; margin-block: 2rem; }
+  .directory a { grid-template-columns: 1fr auto; gap: .6rem 1rem; padding-block: 1.35rem; }
+  .directory p { grid-column: 1 / -1; }
+  .directory span:last-child { grid-area: 1 / 2; }
   .header { flex-wrap: wrap; gap: .65rem; padding-block: 1rem .5rem; }
   .header nav { width: 100%; justify-content: space-between; gap: .45rem; font-size: .875rem; }
   .header .button { background: transparent; color: var(--accent); padding: 0; font-size: inherit; }
@@ -260,4 +301,8 @@
   .header nav { font-size: .8rem; }
   .header .button span { display: none; }
   .actions .button { padding-inline: .85rem; }
+}
+@media (max-width: 480px) {
+  .header nav { flex-wrap: wrap; gap: 0 .6rem; }
+  .header nav .button { position: absolute; right: 5.5%; top: .6rem; }
 }

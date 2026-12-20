@@ -75,7 +75,7 @@ export default function MoreSystems() {
                   <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-white/8 pt-4 text-[13px] fine:text-[12px]">
                     {p.links?.writeup && (
                       <Link href={p.links.writeup} className="inline-flex min-h-11 items-center text-amber-300 hover:underline">
-                        Read the case study
+                        {p.caseStudy ? "Full project page" : "Read the case study"}
                       </Link>
                     )}
                     {p.links?.demo === "/" ? (

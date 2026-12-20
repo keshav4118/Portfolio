@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, type PointerEvent } from "react";
+import Link from "next/link";
 import { profile } from "@/data/site";
 import styles from "./portfolio.module.css";
 
@@ -39,10 +40,17 @@ export default function Introduction() {
           </g>
         </svg>
       </h1>
-      <p>
-        I’m a software developer in {profile.location} with {profile.experienceYears} years of professional experience.
-        I build websites and business software, from online shops to searchable databases.
-      </p>
+      <div>
+        <p>
+          I’m a freelance web and Python developer in {profile.location}.
+          I build websites, online shops and tools that help small teams
+          manage orders, check payments and spend less time in spreadsheets.
+        </p>
+        <div className={styles.actions}>
+          <Link className={styles.button} href="/services">Explore services</Link>
+          <a className={styles.link} href="#work">See my work ↓</a>
+        </div>
+      </div>
     </div>
   );
 }

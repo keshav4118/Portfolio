@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { profile, navLinks } from "@/data/site";
 
 export default function Footer() {
@@ -24,6 +25,8 @@ export default function Footer() {
           </div>
 
           <nav className="flex flex-wrap gap-x-5 gap-y-2">
+            <Link href="/services" className="inline-flex min-h-11 items-center text-sm text-white/80 hover:text-white">Services</Link>
+            <Link href="/faq" className="inline-flex min-h-11 items-center text-sm text-white/80 hover:text-white">Project FAQs</Link>
             {navLinks.map((l) => (
               <a
                 key={l.href}

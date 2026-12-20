@@ -1,15 +1,14 @@
 import type { MetadataRoute } from "next";
-import { himandi, siteUrl } from "@/data/site";
+import { projects, siteUrl } from "@/data/site";
+import { services } from "@/data/services";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    {
-      url: siteUrl,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 1,
-    },
-    { url: siteUrl + himandi.links.writeup },
+    { url: siteUrl },
     { url: siteUrl + "/engineering" },
+    { url: siteUrl + "/services" },
+    { url: siteUrl + "/faq" },
+    ...services.map(({ slug }) => ({ url: siteUrl + "/services/" + slug })),
+    ...projects.flatMap(({ links }) => links?.writeup ? [{ url: siteUrl + links.writeup }] : []),
   ];
 }

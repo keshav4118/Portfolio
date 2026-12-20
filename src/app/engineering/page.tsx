@@ -15,14 +15,13 @@ import StoryProvider from "@/components/story/StoryProvider";
 import { DepthProvider } from "@/components/depth/DepthContext";
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import ScrollProgress from "@/components/ui/ScrollProgress";
-import { profile } from "@/data/site";
+import { pageMetadata } from "@/data/metadata";
 
-export const metadata = {
-  alternates: { canonical: "/engineering" },
-  openGraph: { url: "/engineering", title: `${profile.name} · Engineering portfolio`, description: profile.summary },
-  title: "Engineering portfolio",
-  description: profile.summary,
-};
+export const metadata = pageMetadata(
+  "/engineering",
+  "Python Developer · Django, FastAPI & Automation",
+  "Explore Keshav Sharma’s Python projects, from Django checkout and inventory to automated API testing with FastAPI. See the design choices behind each build.",
+);
 
 export const viewport = { themeColor: "#04040a" };
 

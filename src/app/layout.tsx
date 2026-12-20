@@ -21,9 +21,9 @@ const jetbrains = JetBrains_Mono({
   display: "swap",
 });
 
-const title = `${profile.name} · Websites and business software`;
+const title = `Freelance Web & Software Developer · ${profile.name}`;
 const description =
-  "I build websites and business software. Explore HIM&I’s mobile shop, personal portfolios and tools for testing and reporting.";
+  `I’m Keshav, a freelance developer in ${profile.city}. I build websites, online shops and Python software for small teams. See my work and tell me about your project.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -33,17 +33,6 @@ export const metadata: Metadata = {
     template: `%s · ${profile.name}`,
   },
   description,
-  keywords: [
-    "Keshav Sharma",
-    "Python Backend Engineer",
-    "AI Engineer",
-    "Django",
-    "FastAPI",
-    "LangGraph",
-    "RAG",
-    "E-commerce development",
-    profile.city,
-  ],
   authors: [{ name: profile.name, url: profile.linkedin }],
   creator: profile.name,
   openGraph: {

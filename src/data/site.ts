@@ -384,6 +384,7 @@ export const projects: Project[] = [
   {
     tier: "expansion",
     name: "Generic QA Automation Tool",
+    links: { writeup: "/work/qa-automation" },
     homepage: {
       label: "Software testing",
       summary: "I built a tool that turns the test cases analysts already write in Excel into repeatable checks for websites and APIs. When a check fails, the team can see the exact step, review the evidence and track the fix.",
@@ -437,6 +438,7 @@ export const projects: Project[] = [
   {
     tier: "expansion",
     name: "Autonomous AI Development Pipeline",
+    links: { writeup: "/work/ai-development" },
     homepage: {
       label: "AI workflow · Prototype",
       summary: "I wanted to see how much of a new app I could build from a short brief. This prototype drafts a plan, writes starter code and leaves a setup guide for the developer who takes over.",
@@ -491,6 +493,7 @@ export const projects: Project[] = [
   {
     tier: "more",
     name: "AuditReady HRMS",
+    links: { writeup: "/work/auditready-hrms" },
     homepage: {
       label: "HR and payroll",
       summary: "Has payroll been checked? Who approved it? I built a place for HR and finance to review totals, see what’s waiting for approval and look up past decisions.",
@@ -584,6 +587,7 @@ export const projects: Project[] = [
   {
     tier: "more",
     name: "DevSecOps Pipeline",
+    links: { writeup: "/work/devsecops" },
     homepage: {
       label: "Release security",
       summary: "Before each release, our team used to collect security reports by hand. I brought seven scanners into one build process. A critical finding now stops the release, and the team gets a report to work from.",

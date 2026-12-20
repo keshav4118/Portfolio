@@ -18,6 +18,7 @@ export function Portfolio({ children }: { children: ReactNode }) {
             {profile.name}
           </Link>
           <nav aria-label="Main">
+            <Link href="/services">Services</Link>
             <Link href="/#work">Projects</Link>
             <Link href="/#about">About</Link>
             <Link href="/engineering" prefetch={false}>Engineering</Link>
@@ -35,6 +36,7 @@ export function Portfolio({ children }: { children: ReactNode }) {
             <a href={profile.linkedin}>LinkedIn</a>
             <a href={profile.github}>GitHub</a>
             <a href={profile.resume}>Résumé</a>
+            <Link href="/faq">Project FAQs</Link>
             <a href="#top">Back to top ↑</a>
           </div>
         </footer>

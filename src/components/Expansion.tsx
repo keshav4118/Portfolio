@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { projects, type Project } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
@@ -122,6 +123,11 @@ function ExpansionCard({
                 <path d="M6 9l6 6 6-6" />
               </motion.svg>
             </button>
+          )}
+          {project.links?.writeup && (
+            <Link href={project.links.writeup} className="inline-flex min-h-11 items-center text-sm text-white/85 underline underline-offset-4">
+              Full project page
+            </Link>
           )}
           {project.caseStudy && (
             <button

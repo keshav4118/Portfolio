@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ProjectPreview } from "@/components/projects/ProjectScreens";
 import Introduction from "@/components/Introduction";
+import { ServiceList } from "@/components/Services";
 import { Portfolio, StoreLink, StorePhoto } from "@/components/Portfolio";
 import styles from "@/components/portfolio.module.css";
 import { bancapp, certifications, education, himandi, portfolioSites, profile, projects, reconsydeLinks, siteUrl } from "@/data/site";
@@ -9,6 +10,7 @@ import { bancapp, certifications, education, himandi, portfolioSites, profile, p
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": siteUrl + "/#keshav",
   name: profile.name,
   jobTitle: profile.title,
   email: `mailto:${profile.email}`,
@@ -87,13 +89,16 @@ export default function Home() {
           ))}
         </div>
         <div className={`${styles.pair} ${styles.tools}`} id="software">
-          {projects.map(({ name, diagram, homepage }) => homepage && diagram && (
+          {projects.map(({ name, diagram, homepage, links }) => homepage && diagram && (
             <article key={diagram}>
               <ProjectPreview id={diagram} name={name} />
               <p className={styles.label}>{homepage.label}</p>
               <h3>{name}</h3>
               <p>{homepage.summary}</p>
               <div className={styles.actions}>
+                {links?.writeup && (
+                  <Link className={styles.button} href={links.writeup} aria-label={`Read about ${name}`}>Project story</Link>
+                )}
                 <Link className={styles.link} href={`/engineering#${diagram}`} prefetch={false}>
                   {homepage.link} <span aria-hidden="true">→</span>
                 </Link>
@@ -101,6 +106,11 @@ export default function Home() {
             </article>
           ))}
         </div>
+      </section>
+      <section id="services" className={styles.offer}>
+        <h2>How I can help</h2>
+        <ServiceList />
+        <Link className={styles.link} href="/faq">Questions about costs, timelines and handover →</Link>
       </section>
       <section id="previous-employment" aria-labelledby="employment-title">
         <div className={styles.index}>

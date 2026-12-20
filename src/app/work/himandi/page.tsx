@@ -9,7 +9,7 @@ const social = {
 };
 
 export const metadata = {
-  title: "HIM&I perfume store",
+  title: "E-commerce Development Case Study: HIM&I",
   description: himandi.description,
   alternates: { canonical: himandi.links.writeup },
   openGraph: { ...social, url: himandi.links.writeup },
@@ -21,7 +21,7 @@ export default function HimandiCaseStudy() {
     <Portfolio>
       <article className={styles.story}>
         <Link className={styles.link} href="/#work">← Selected work</Link>
-        <h1>{himandi.name}</h1>
+        <h1>Building the HIM&amp;I online store</h1>
         <p className={styles.lead}>
           I designed, built and launched the online store for HIM&I,
           an Indian brand that sells 12 fragrances.
@@ -81,6 +81,10 @@ export default function HimandiCaseStudy() {
               checks included {himandiTests.backend} backend tests and {himandiTests.browser} browser tests. All passed.
             </p>
           </details>
+          <div className={styles.actions}>
+            <Link href="/services/ecommerce" className={styles.button}>Plan an online store</Link>
+            <Link href="/services/python-development" className={styles.link}>Python &amp; payment APIs</Link>
+          </div>
           <Link href="/#work" className={styles.link}>← Back to my work</Link>
         </div>
       </article>
