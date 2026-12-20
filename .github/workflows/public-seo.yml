@@ -1,0 +1,61 @@
+name: Public SEO monitor
+run-name: ${{ (github.event.schedule == '47 3 * * 1' || inputs.weekly == true) && 'Weekly SEO report' || 'Daily SEO check' }} · buildwithkeshav.com
+
+on:
+  schedule:
+    # 03:47 UTC = 09:17 India time. The Monday report includes that day's check.
+    - cron: '47 3 * * 1'
+    - cron: '47 3 * * 0,2-6'
+  workflow_dispatch:
+    inputs:
+      weekly:
+        description: Include the weekly summary
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: public-seo-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.repository == 'keshav4118/Portfolio' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      WEEKLY: ${{ github.event.schedule == '47 3 * * 1' || inputs.weekly == true }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Test monitor on fixtures
+        run: python3 -B -m unittest discover -s tools -p test_public_seo.py
+      - name: Read previous scheduled run outcomes
+        if: env.WEEKLY == 'true'
+        id: history
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api 'repos/keshav4118/Portfolio/actions/workflows/public-seo.yml/runs?event=schedule&status=completed&per_page=30' \
+            --jq '.workflow_runs[] | [.created_at[0:10], (.id | tostring), (.conclusion // "other")] | @tsv' \
+            > "$RUNNER_TEMP/public-seo-history"
+      - name: Check all pages and write the Actions summary
+        env:
+          HISTORY_STATUS: ${{ steps.history.outcome }}
+        run: |
+          if [[ "$WEEKLY" == true ]]; then
+            if [[ "$HISTORY_STATUS" != success ]]; then
+              echo "::error::Could not fetch prior scheduled runs. Current checks still running."
+              echo "History unavailable; do not infer missed runs." >> "$GITHUB_STEP_SUMMARY"
+              python3 -B tools/public_seo.py --weekly
+              exit 1
+            fi
+            SEO_HISTORY="$(cat "$RUNNER_TEMP/public-seo-history")" python3 -B tools/public_seo.py --weekly
+          else
+            python3 -B tools/public_seo.py
+          fi
