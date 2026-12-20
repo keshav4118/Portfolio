@@ -102,6 +102,8 @@ PORT=4000 ./start.sh    # pin a port
 
 # With a local server running and Playwright Chromium installed:
 node tools/portfolio-smoke.mjs http://localhost:4000
+node tools/seo-smoke.mjs http://localhost:4000
+node tools/p1-smoke.mjs http://localhost:4000
 ```
 
 The launcher installs dependencies on first run, reinstalls when
@@ -247,15 +249,35 @@ payload viewers. Everything stays in the DOM either way, so the choice never
 costs a crawler or a screen reader anything, and every collapsed thing is still
 one click away in recruiter mode.
 
-## Nothing important lives only in JavaScript
+## Engineering page and enquiries
 
-Animated numbers and the typewriter role are presentation, never the source of
-truth. `Counter` renders the real figure in the markup and marks the ticking
-layer `aria-hidden`; the hero renders the full role list the same way. A crawler,
-a reader-mode parser or a visitor with JS disabled sees `10M+`, `3×`, `−40%`,
-`6` and `Python Backend Engineer · Applied AI · Technical Lead` — not `0+` and a
-bare underscore. `./start.sh contrast` and a curl of the served HTML both check
-this.
+The headline, identity, project summaries, final metrics, direct email links
+and privacy disclosure are available without JavaScript. The optional section
+movement never hides content. The decorative scene checks for WebGL 2 first;
+its labels use the locally shipped Barlow font (see the accompanying OFL).
+
+With JavaScript, visitors can write a draft and copy it to paste into their
+own mail app. Only the public recipient goes into the links. If clipboard
+access is unavailable, visitors can select the text and copy it manually.
+There is no submission endpoint, draft persistence or analytics in this build.
+Before adding analytics separately, reconcile the privacy copy in both footers
+and test consent, outgoing requests and cookies with fictional input again.
+
+## Private search review
+
+Open [tools/search-review.html](tools/search-review.html) directly from disk.
+This is a blank, offline worksheet outside the website. It does not query
+Google or change the public monitoring workflow. Start with the indexed
+version in Search Console URL Inspection for each canonical sitemap page;
+record the actual check date, starting with DevSecOps. An indexing request is not an indexed result.
+
+Choose the latest **complete** reporting day. Enter clicks and impressions
+from Search Console for the displayed periods with consistent brand and
+non-brand filters. For service visits use comparable, independently measured
+sessions that reached a service page; leave blank if unavailable. Count each
+real project with an agreed next step once, never email clicks. Blank means unknown. Save a
+private PDF outside the repository if needed; do not commit client details,
+figures or exports. Closing the worksheet discards the entries.
 
 ## Mobile and touch
 
@@ -296,20 +318,10 @@ reveal animations have played (their initial `translateX` is not overflow).
 
 ## Printing / PDF export
 
-Scroll-triggered reveals never fire when a page is printed — the whole document
-renders at once, so anything still in its `initial` state prints at `opacity: 0`.
-That is what turned page 1 of the exported PDF into the 3D orb and nothing else.
-
 `@media print` in [`globals.css`](src/app/globals.css) forces every animated
 element to its final state, drops the screen-only chrome (the WebGL stage, its
 scrim, the chapter rail, the scroll bar, the depth control), and avoids breaking
 a card or a diagram across pages.
-
-It also swaps which layer of a two-layer element shows. Nothing animates in
-print, so a count-up would render `0`; `[data-print-anim]` is hidden and the
-`[data-print-real]` value that already exists for screen readers is un-hidden.
-Page 1 of the PDF now opens with the name, the identity line, the headline and
-all four metrics.
 
 ## Contrast, and how it is checked
 
@@ -345,9 +357,8 @@ dots and gradients.
 
 ## Accessibility
 
-- Every animation is gated behind `prefers-reduced-motion`; Lenis does not initialise at all.
-- The hero name is exposed to screen readers as plain text (`sr-only`) while the animated
-  per-letter version is `aria-hidden`.
+- Reduced motion disables smooth scrolling, number animation and section movement.
+- The hero uses a fixed name and identity line rather than a typewriter.
 - All interactive elements are real `<a>`/`<button>` elements with visible focus states.
 - The case-study and article modals trap Tab focus, close on Escape, and restore focus to
   the trigger on close.

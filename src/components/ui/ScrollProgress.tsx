@@ -2,7 +2,13 @@
 
 import { motion, useScroll, useSpring } from "framer-motion";
 
+import { useMotionPreference } from "./useMotionPreference";
+
 export default function ScrollProgress() {
+  return useMotionPreference() ? null : <ProgressBar />;
+}
+
+function ProgressBar() {
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, {
     stiffness: 110,

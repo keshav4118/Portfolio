@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useInView, useReducedMotion } from "framer-motion";
+import { useMotionPreference } from "./useMotionPreference";
 
 /**
  * One number, one element, no duplicate.
@@ -12,8 +12,7 @@ import { useInView, useReducedMotion } from "framer-motion";
  * the accessible name pinned to the final value while the visible text ticks,
  * so assistive tech is never read a number mid-count.
  *
- * JavaScript rewinds to zero only after hydration, and only for an element
- * that has not been seen yet — so nothing ever flashes backwards on screen.
+ * Only enhance offscreen figures. Never leave a zero waiting on an observer.
  */
 export default function Counter({
   to,
@@ -27,32 +26,34 @@ export default function Counter({
   duration?: number;
 }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true, amount: 0.6 });
-  const reduced = useReducedMotion();
+  const reduced = useMotionPreference();
   const [value, setValue] = useState(to);
-  const rewound = useRef(false);
-
-  // after hydration, drop to zero so there is something to count up from
-  useEffect(() => {
-    if (reduced || rewound.current || inView) return;
-    rewound.current = true;
-    setValue(0);
-  }, [reduced, inView]);
+  const played = useRef(false);
 
   useEffect(() => {
-    if (!inView || reduced || !rewound.current) return;
-
+    const el = ref.current;
+    if (reduced || played.current || !el || !("IntersectionObserver" in window) ||
+        el.getBoundingClientRect().top < window.innerHeight) return;
     let frame = 0;
-    const start = performance.now();
-    const tick = (now: number) => {
-      const p = Math.min((now - start) / duration, 1);
-      const eased = p === 1 ? 1 : 1 - Math.pow(2, -10 * p); // easeOutExpo
-      setValue(Math.round(eased * to));
-      if (p < 1) frame = requestAnimationFrame(tick);
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      played.current = true;
+      const start = performance.now();
+      const tick = (now: number) => {
+        const p = Math.min(Math.max(0, now - start) / duration, 1);
+        setValue(Math.round((p === 1 ? 1 : 1 - Math.pow(2, -10 * p)) * to));
+        if (p < 1) frame = requestAnimationFrame(tick);
+      };
+      frame = requestAnimationFrame(tick);
+    }, { threshold: 0.6 });
+    observer.observe(el);
+    return () => {
+      observer.disconnect();
+      cancelAnimationFrame(frame);
+      if (played.current) setValue(to);
     };
-    frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
-  }, [inView, reduced, to, duration]);
+  }, [reduced, to, duration]);
 
   const final = `${prefix}${to}${suffix}`;
 
@@ -60,7 +61,7 @@ export default function Counter({
     <span ref={ref} className="tabular-nums" aria-label={final} role="text">
       <span aria-hidden="true">
         {prefix}
-        {value}
+        {reduced ? to : value}
         {suffix}
       </span>
     </span>

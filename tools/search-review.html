@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search &amp; enquiries · Build With Keshav · Offline</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; color:#192c30; background:#f3f5f1; font:16px/1.5 system-ui,sans-serif }
+main { max-width:1040px; padding:36px 20px; margin:auto }
+header, .row { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px }
+.row label { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+h1,h2,p { margin:0 }
+h1 { font-size:clamp(28px,4vw,40px); letter-spacing:-.04em }
+h2 { font-size:22px; letter-spacing:-.02em }
+header p, .eyebrow { color:#156454; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.1em }
+p { color:#486064; max-width:82ch; margin:6px 0 14px }
+section { background:white; border:1px solid #d6dfdb; margin-top:22px; padding:24px; border-radius:18px }
+button,select,input { background:white; color:inherit; border:1px solid #9eb3ae; border-radius:8px; min-height:44px; padding:8px; font:inherit; min-width:0; max-width:100% }
+button { color:white; background:#10594d; font-weight:600; padding:10px 18px; cursor:pointer }
+button:disabled { opacity:.5; cursor:not-allowed }
+:focus-visible { outline:3px solid #0860c3; outline-offset:2px }
+:invalid { border-color:#b5282a }
+#error { color:#932418; font-weight:600 }
+table { border-collapse:collapse; width:100%; table-layout:fixed; font-variant-numeric:tabular-nums }
+th,td { text-align:left; padding:10px 6px; overflow-wrap:anywhere; border-bottom:1px solid #dee6e3 }
+thead th { font-size:14px; line-height:1.35; color:#425d5a }
+thead th:first-child { width:36% }
+tbody th { font-weight:500 }
+td input,td select { width:100% }
+#summary { background:#e6f5ec; color:#144b3a; border-radius:10px; padding:12px; font-weight:600 }
+small { display:block; color:#4a6464; font-size:13px; margin-top:5px }
+#performance tr.group > th { padding-top:18px; font-weight:700; color:#12604e }
+#performance td:last-child { font-weight:600 }
+#performance p { margin-top:14px }
+@media screen and (max-width:680px) {
+  main { padding:22px 12px }
+  section { padding:16px 12px }
+  h2 { font-size:20px }
+  table,tbody,thead { display:block }
+  tr { display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:12px 0; border-bottom:1px solid #dee6e3 }
+  th,td { padding:0; border:0 }
+  tbody th, #performance td:last-child, #performance thead th:last-child { grid-column:1/-1 }
+  thead th:first-child,#performance thead th:last-child,#inspection thead { display:none }
+  #performance td:last-child::before { content:"Change: "; color:#486064; font-weight:400 }
+  #performance thead { position:sticky; top:0; background:white; z-index:1 }
+  #inspection td { min-width:0 }
+  #inspection td::before { display:block; content:attr(data-title); font-size:13px; color:#486064 }
+}
+@media print {
+  body { font-size:12px; background:white }
+  main,section,td,th { padding:3px }
+  input,select { min-height:0; padding:2px; border:none; appearance:none }
+  button, .screen { display:none }
+  tr { break-inside:avoid }
+  #inspection { break-before:page }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <p>Build With Keshav · Private review</p>
+      <h1>Search &amp; enquiries</h1>
+    </div>
+    <button type="button" id="print">Print / save PDF</button>
+  </header>
+  <p class="screen">Offline worksheet. Enter totals only. Nothing is uploaded or saved by this tool. Save a private PDF before closing. Leave unknowns blank; use 0 only for a confirmed zero.</p>
+  <noscript>Enable JavaScript in your local browser to use the worksheet.</noscript>
+  <p id="error" role="alert"></p>
+  <section id="performance">
+    <div class="row">
+      <h2>Two 28-day periods</h2>
+      <label>Last complete day <input type="date" id="end" required></label>
+    </div>
+    <p>Use the same Search Console property, search type, brand filters and locations in both periods. Separate searches for Keshav Sharma or Build With Keshav from other queries. Filtered totals may omit anonymous searches. Rate changes are in percentage points (pp).</p>
+    <table aria-label="Search and business results">
+      <thead><tr><th>Metric</th><th>Previous<small id="previous"></small></th><th>Latest<small id="latest"></small></th><th>Change</th></tr></thead>
+      <tbody id="metrics"></tbody>
+    </table>
+    <p>Use a consistent traffic source for service page visits. Search clicks aren’t visits. Count a project enquiry once, only when there’s a real job and an agreed next step. These totals don’t prove where an enquiry came from.</p>
+  </section>
+  <section id="inspection">
+    <h2>Google indexing</h2>
+    <p>For each page on buildwithkeshav.com, record the indexed version result and inspection date in Google Search Console. A successful live test, crawl check or indexing request does not prove a page is indexed.</p>
+    <p id="summary" role="status"></p>
+    <table aria-label="Individual URL inspections">
+      <thead><tr><th>Page</th><th>Inspection result</th><th>Checked on</th></tr></thead>
+      <tbody id="pages"></tbody>
+    </table>
+  </section>
+</main>
+<script>
+"use strict";
+const paths = [
+  "/work/devsecops",
+  "/services/python-development", "/services/web-development", "/services/ecommerce",
+  "/services/business-software", "/services/qa-automation", "/", "/services",
+  "/engineering", "/faq", "/work/himandi", "/work/qa-automation",
+  "/work/ai-development", "/work/auditready-hrms"
+];
+const byId = id => document.getElementById(id);
+const day = 86400000;
+const today = new Date();
+const midnight = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
+const iso = time => new Date(time).toISOString().slice(0, 10);
+const end = byId("end");
+end.max = iso(midnight - day);
+end.min = "2020-02-25";
+end.value = end.max;
+function cell(row, tag, text) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  row.append(el);
+  return el;
+}
+const periods = ["Previous", "Latest"];
+function metric(label, group, calculated = false) {
+  const row = byId("metrics").insertRow();
+  cell(row, "th", label).scope = "row";
+  const values = periods.map(period => {
+    const td = row.insertCell();
+    if (calculated) return td;
+    const input = document.createElement("input");
+    input.type = "number";
+    input.min = "0";
+    input.step = "1";
+    input.max = String(Number.MAX_SAFE_INTEGER);
+    input.inputMode = "numeric";
+    input.placeholder = "Unknown";
+    input.setAttribute("aria-label", [period, group, label].join(" "));
+    td.append(input);
+    return input;
+  });
+  return {values, change:row.insertCell()};
+}
+function group(name) {
+  const row = byId("metrics").insertRow();
+  row.className = "group";
+  cell(row, "th", name).colSpan = 4;
+}
+const searches = ["Non-brand searches", "Brand searches"].map(name => {
+  group(name);
+  return {
+    impressions: metric("Impressions", name),
+    clicks: metric("Clicks", name),
+    ctr: metric("Click-through rate", name, true)
+  };
+});
+group("Business results · all channels");
+const visits = metric("Service page visits", "business");
+const enquiries = metric("Qualified enquiries", "business");
+const inspections = paths.map(path => {
+  const row = byId("pages").insertRow();
+  cell(row, "th", path).scope = "row";
+  const status = document.createElement("select");
+  status.add(new Option("Unknown", ""));
+  status.add(new Option("Indexed", "indexed"));
+  status.add(new Option("Not indexed", "excluded"));
+  const date = document.createElement("input");
+  date.type = "date";
+  date.max = iso(midnight);
+  for (const [label, control] of [["Inspection result", status], ["Checked on", date]]) {
+    control.setAttribute("aria-label", label + " " + path);
+    const td = row.insertCell();
+    td.dataset.title = label;
+    td.append(control);
+  }
+  return {status, date};
+});
+function diff([a, b], isRate = false) {
+  if (a === null || b === null || !end.validity.valid) return "Unknown";
+  const delta = isRate ? Number((b - a).toFixed(2)) : b - a;
+  return (delta > 0 ? "+" : "") + delta + (isRate ? " pp" : "");
+}
+function counts(row) {
+  const pair = row.values.map(input => input.value && input.validity.valid ? input.valueAsNumber : null);
+  row.change.textContent = diff(pair);
+  return pair;
+}
+function review() {
+  const errors = new Set();
+  if (!end.validity.valid) errors.add("Choose a complete past day.");
+  const format = new Intl.DateTimeFormat("en-GB", {day:"numeric", month:"short",year:"numeric", timeZone:"UTC"});
+  const last = end.valueAsNumber;
+  for (const [id, offset] of [["previous",28],["latest",0]]) {
+    byId(id).textContent = end.validity.valid
+      ? format.format(last - (offset + 27)*day) + " – " + format.format(last - offset*day) : "Unknown";
+  }
+  for (const {impressions, clicks, ctr} of searches) {
+    const views = counts(impressions);
+    clicks.values.forEach((input,i) => {
+      const bad = views[i] !== null && input.valueAsNumber > views[i];
+      input.setCustomValidity(bad ? "Clicks exceed impressions." : "");
+      if (bad) errors.add("Clicks cannot exceed impressions.");
+    });
+    const hits = counts(clicks);
+    const rates = views.map((n,i) => n && hits[i] !== null ? 100 * hits[i] / n : null);
+    ctr.values.forEach((td,i) => {
+      td.textContent = rates[i] === null ? "Unknown" : rates[i].toFixed(2) + "%";
+    });
+    ctr.change.textContent = diff(rates, true);
+  }
+  counts(visits);
+  counts(enquiries);
+  if ([...document.querySelectorAll("#metrics input:invalid")].some(input => !input.validity.customError)) errors.add("Use whole counts of zero or more.");
+  let indexed = 0, excluded = 0;
+  for (const {status, date} of inspections) {
+    date.required = Boolean(status.value);
+    if (!date.validity.valid) {
+      errors.add("Add a valid inspection date, no later than today.");
+      continue;
+    }
+    if (status.value === "indexed") indexed++;
+    if (status.value === "excluded") excluded++;
+  }
+  byId("summary").textContent = indexed + excluded === 0
+    ? paths.length + " unknown · No dated inspection results yet"
+    : indexed + " indexed · " + excluded + " not indexed · " + (paths.length - indexed - excluded) + " unknown";
+  byId("error").textContent = [...errors].join(" ");
+  byId("print").disabled = Boolean(errors.size);
+}
+document.addEventListener("input", review);
+byId("print").addEventListener("click", () => window.print());
+review();
+</script>
+</body>
+</html>

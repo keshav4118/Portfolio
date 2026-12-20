@@ -242,11 +242,7 @@ body {
 }
 
 /* ---------- print / PDF export ----------
- * Scroll-triggered reveals never fire when the page is printed: the whole
- * document renders at once, so anything still in its `initial` state prints at
- * opacity 0. That turned page 1 of the PDF into the 3D orb and nothing else.
- * Force every animated element to its final state, and drop the chrome that
- * only makes sense on screen.
+ * Freeze any active motion and omit screen-only controls.
  */
 @media print {
   *,
@@ -310,19 +306,5 @@ body {
     content: " (" attr(href) ")";
     font-size: 9px;
     opacity: 0.6;
-  }
-}
-
-/* The typewriter caret is decoration, so it lives in CSS rather than the DOM —
-   otherwise an underscore ends up in the page's extracted text. */
-.typing::after {
-  content: "_";
-  margin-left: 0.1em;
-  color: var(--color-glow-cyan, #22d3ee);
-  animation: blink 1s step-end infinite;
-}
-@media print {
-  .typing::after {
-    content: "";
   }
 }

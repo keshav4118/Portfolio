@@ -1,23 +1,12 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect, useState } from "react";
 import { CHAPTERS } from "./chapters";
 import { story } from "./storyState";
+import { useMotionPreference } from "../ui/useMotionPreference";
 
 const StoryCanvas = dynamic(() => import("./StoryCanvas"), { ssr: false });
-
-const MOTION_QUERY = "(prefers-reduced-motion: reduce)";
-
-function subscribeMotion(onChange: () => void) {
-  const mq = window.matchMedia(MOTION_QUERY);
-  mq.addEventListener("change", onChange);
-  return () => mq.removeEventListener("change", onChange);
-}
-const motionSnapshot = () => window.matchMedia(MOTION_QUERY).matches;
-
-/** Never fires — used only to flip a server snapshot of false to true on hydration. */
-const subscribeNever = () => () => {};
 
 /**
  * Owns the scroll → story bridge. Writes per-frame values into the shared
@@ -34,15 +23,26 @@ export default function StoryStage({
 }) {
   // SSR-safe, and settled before the canvas mounts so `frameloop` is correct on
   // the very first render rather than one tick late
-  const reduced = useSyncExternalStore(subscribeMotion, motionSnapshot, () => false);
-  const mounted = useSyncExternalStore(subscribeNever, () => true, () => false);
+  const reduced = useMotionPreference();
+  const [canRender, setCanRender] = useState(false);
+
+  // The decorative scene is optional. On browsers with GPU access disabled,
+  // attempting to mount the renderer can reject asynchronously.
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      const probe = document.createElement("canvas").getContext("webgl2");
+      if (!probe) return;
+      probe.getExtension("WEBGL_lose_context")?.loseContext();
+      setCanRender(true);
+    });
+    return () => cancelAnimationFrame(frame);
+  }, []);
 
   useEffect(() => {
     story.reduced = reduced;
   }, [reduced]);
 
   useEffect(() => {
-
     // pause the loop while the tab is hidden
     const onVisibility = () => {
       story.visible = !document.hidden;
@@ -125,7 +125,7 @@ export default function StoryStage({
         className="pointer-events-none fixed inset-0 z-0 transition-opacity duration-700 ease-out lg:left-[34%]"
         style={{ opacity: presence }}
       >
-        {mounted && <StoryCanvas reduced={reduced} />}
+        {canRender && <StoryCanvas reduced={reduced} />}
       </div>
 
       {/* legibility scrim — the stage lives behind this, never in front of copy */}

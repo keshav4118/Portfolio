@@ -11,6 +11,9 @@ import {
   type ReactNode,
 } from "react";
 
+import { MotionConfig } from "framer-motion";
+import { useMotionPreference } from "../ui/useMotionPreference";
+
 export type Depth = "brief" | "deep";
 
 /**
@@ -42,6 +45,7 @@ function depthFromUrl(): Depth {
 }
 
 export function DepthProvider({ children }: { children: ReactNode }) {
+  const reduced = useMotionPreference();
   const fromUrl = useSyncExternalStore(
     subscribeNever,
     depthFromUrl,
@@ -71,7 +75,11 @@ export function DepthProvider({ children }: { children: ReactNode }) {
     [depth, setDepth],
   );
 
-  return <DepthCtx.Provider value={value}>{children}</DepthCtx.Provider>;
+  return (
+    <DepthCtx.Provider value={value}>
+      <MotionConfig reducedMotion={reduced ? "always" : "never"}>{children}</MotionConfig>
+    </DepthCtx.Provider>
+  );
 }
 
 export const useDepth = () => useContext(DepthCtx);

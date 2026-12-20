@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { useDepth, type Depth } from "./DepthContext";
+import { useHydrated } from "../ui/useHydrated";
 
 const OPTIONS: { id: Depth; label: string; hint: string }[] = [
   { id: "brief", label: "Quick overview", hint: "60 seconds" },
@@ -16,6 +17,15 @@ const OPTIONS: { id: Depth; label: string; hint: string }[] = [
  */
 export default function DepthToggle({ className = "" }: { className?: string }) {
   const { depth, setDepth } = useDepth();
+  if (!useHydrated()) {
+    return (
+      <div data-print-hide className={className}>
+        <a href="#systems" className="inline-block py-3 text-glow-cyan underline underline-offset-4">
+          Browse projects
+        </a>
+      </div>
+    );
+  }
 
   return (
     <div data-print-hide className={className}>

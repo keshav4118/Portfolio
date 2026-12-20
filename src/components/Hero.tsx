@@ -1,74 +1,7 @@
-"use client";
-
-import { useEffect, useState } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
 import { profile, himandi } from "@/data/site";
 import DepthToggle from "./depth/DepthToggle";
 
-/**
- * The typewriter never supplies information. The heading is rendered with the
- * canonical identity line, and this only rewrites the visible characters after
- * hydration — so a crawler, a printed page or a JS-less visitor reads the whole
- * thing, and `aria-label` keeps it whole for assistive tech throughout.
- */
-function useTypewriter(
-  words: string[],
-  initial: string,
-  speed = 70,
-  pause = 1700,
-) {
-  const [index, setIndex] = useState(0);
-  // starts as the full identity so the served markup is the real line, then
-  // rewinds and begins cycling once JavaScript takes over
-  const [text, setText] = useState(initial);
-  const [deleting, setDeleting] = useState(false);
-
-  useEffect(() => {
-    const word = words[index % words.length];
-
-    // finished typing — hold, then start deleting
-    if (!deleting && text === word) {
-      const t = setTimeout(() => setDeleting(true), pause);
-      return () => clearTimeout(t);
-    }
-
-    // finished deleting — advance to the next word
-    if (deleting && text === "") {
-      const t = setTimeout(() => {
-        setDeleting(false);
-        setIndex((i) => (i + 1) % words.length);
-      }, 260);
-      return () => clearTimeout(t);
-    }
-
-    const t = setTimeout(
-      () =>
-        setText((prev) =>
-          deleting ? word.slice(0, prev.length - 1) : word.slice(0, prev.length + 1),
-        ),
-      deleting ? speed / 2.2 : speed,
-    );
-    return () => clearTimeout(t);
-  }, [text, deleting, index, words, speed, pause]);
-
-  return text;
-}
-
-const NAME_WORDS = ["KESHAV", "SHARMA"];
-
-/** Cumulative letter count before each word, so the stagger runs continuously
- *  across the whole name without any mutable render-time state. */
-const WORD_OFFSETS = NAME_WORDS.reduce<number[]>(
-  (acc, word, i) => [...acc, acc[i] + word.length],
-  [0],
-);
-
 export default function Hero() {
-  const typed = useTypewriter(profile.roles, profile.identity);
-  const { scrollYProgress } = useScroll();
-  const y = useTransform(scrollYProgress, [0, 0.25], [0, 130]);
-  const opacity = useTransform(scrollYProgress, [0, 0.18], [1, 0]);
-
   return (
     <section
       id="home"
@@ -82,96 +15,35 @@ export default function Hero() {
       {/* legibility vignette over the shared story stage */}
       <div className="pointer-events-none absolute inset-0 z-[1] bg-ink-950/55 lg:bg-transparent lg:bg-gradient-to-r lg:from-ink-950 lg:via-ink-950/75 lg:via-40% lg:to-transparent" />
 
-      <motion.div
-        style={{ y, opacity }}
-        className="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8"
-      >
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8">
         <div className="max-w-3xl">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
-            className="inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/4 px-3.5 py-1.5 backdrop-blur-sm"
-          >
+          <div className="inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/4 px-3.5 py-1.5 backdrop-blur-sm">
             <span className="relative flex h-1.5 w-1.5 text-emerald-400">
-              <span className="pulse-ring absolute inset-0" />
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
             </span>
             <span className="font-mono text-[12px] fine:text-[11px] tracking-wider text-white/65">
               {profile.availability}
             </span>
-          </motion.div>
+          </div>
 
-          <h1 className="mt-7 font-display text-[13vw] font-bold leading-[0.88] tracking-tight sm:text-7xl lg:text-[5.4rem]">
-            <span className="sr-only">{profile.name}</span>
-            <span aria-hidden className="block">
-              {NAME_WORDS.map((word, w) => (
-                <span
-                  key={word}
-                  className="mr-[0.22em] inline-block whitespace-nowrap"
-                >
-                  {word.split("").map((ch, c) => {
-                    const i = WORD_OFFSETS[w] + c;
-                    return (
-                      <motion.span
-                        key={i}
-                        initial={{ opacity: 0, y: 60, rotateX: -80 }}
-                        animate={{ opacity: 1, y: 0, rotateX: 0 }}
-                        transition={{
-                          duration: 0.85,
-                          delay: 0.4 + i * 0.045,
-                          ease: [0.22, 1, 0.36, 1],
-                        }}
-                        className={`inline-block origin-bottom ${
-                          w === 0 ? "text-white" : "text-gradient"
-                        }`}
-                        style={{ transformStyle: "preserve-3d" }}
-                      >
-                        {ch}
-                      </motion.span>
-                    );
-                  })}
-                </span>
-              ))}
-            </span>
+          <h1 className="mt-7 uppercase font-display text-[13vw] font-bold leading-[0.88] tracking-tight sm:text-7xl lg:text-[5.4rem]">
+            {profile.firstName}{" "}
+            <span className="text-gradient">{profile.lastName}</span>
           </h1>
 
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.7, delay: 1.15 }}
-            className="mt-6 flex min-h-[2.2rem] items-center gap-3"
-          >
+          <div className="mt-6 flex min-h-[2.2rem] items-center gap-3">
             <span className="hidden h-px w-8 bg-glow-cyan/60 sm:block" />
-            {/* One heading, one string. The markup renders the canonical
-                identity, JavaScript replaces the visible text with the typed
-                fragment after hydration, and the caret is a CSS pseudo-element
-                so no underscore ever lands in the document text. aria-label
-                keeps the accessible name whole while the visual text types. */}
-            <h2
-              aria-label={profile.identity}
-              className="typing font-mono text-base font-normal text-white/75 sm:text-lg"
-            >
-              <span aria-hidden="true">{typed}</span>
+            <h2 className="font-mono text-base font-normal text-white/75 sm:text-lg">
+              {profile.identity}
             </h2>
-          </motion.div>
+          </div>
 
-          <motion.p
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 1.3 }}
-            className="mt-6 max-w-xl text-[15px] leading-relaxed text-white/55 sm:text-base"
-          >
+          <p className="mt-6 max-w-xl text-[15px] leading-relaxed text-white/75 sm:text-base">
             I’m a freelance Python developer. I use Django for online stores and
             business tools, and FastAPI for APIs and test automation. {profile.summary}
-          </motion.p>
+          </p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 1.45 }}
-            className="mt-9 flex flex-wrap items-center gap-3"
-          >
+          <div className="mt-9 flex flex-wrap items-center gap-3">
             <a
               href={himandi.links.writeup}
               className="group relative overflow-hidden rounded-full bg-gradient-to-r from-glow-cyan to-glow-violet px-6 py-3 text-sm font-semibold text-ink-950 transition-transform hover:scale-[1.03]"
@@ -206,14 +78,9 @@ export default function Hero() {
               </svg>
               Résumé
             </a>
-          </motion.div>
+          </div>
 
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 1.6 }}
-            className="mt-12 flex flex-wrap gap-x-8 gap-y-4"
-          >
+          <div className="mt-12 flex flex-wrap gap-x-8 gap-y-4">
             {himandi.metrics.map((s) => (
               <div key={s.label}>
                 <div className="font-display text-2xl font-semibold text-gradient">
@@ -224,34 +91,13 @@ export default function Hero() {
                 </div>
               </div>
             ))}
-          </motion.div>
+          </div>
 
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 1.75 }}
-          >
+          <div>
             <DepthToggle className="mt-10" />
-          </motion.div>
+          </div>
         </div>
-      </motion.div>
-
-      {/* scroll cue */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 2 }}
-        style={{ opacity }}
-        className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2"
-      >
-        <div className="flex h-11 w-6 items-start justify-center rounded-full border border-white/15 p-1.5">
-          <motion.span
-            animate={{ y: [0, 12, 0], opacity: [1, 0.2, 1] }}
-            transition={{ duration: 1.9, repeat: Infinity, ease: "easeInOut" }}
-            className="h-1.5 w-1 rounded-full bg-glow-cyan"
-          />
-        </div>
-      </motion.div>
+      </div>
     </section>
   );
 }

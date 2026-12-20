@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
-import { motion } from "framer-motion";
+import { useRef, useState } from "react";
 import { profile } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
+import { useHydrated } from "./ui/useHydrated";
 import Reveal from "./ui/Reveal";
 
 const CHANNELS = [
@@ -47,43 +47,57 @@ const CHANNELS = [
   },
 ];
 
+// The only address in a destination URL is the public recipient. Even an
+// encoded draft in an href could appear in history or outbound-link tracking.
+const gmailHref = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(profile.email);
+
 export default function Contact() {
-  const [form, setForm] = useState({ name: "", email: "", message: "" });
-  const [copied, setCopied] = useState<"done" | "failed" | null>(null);
+  const ready = useHydrated();
+  const name = useRef<HTMLInputElement>(null);
+  const email = useRef<HTMLInputElement>(null);
+  const message = useRef<HTMLTextAreaElement>(null);
+  const [status, setStatus] = useState("");
+  const [manual, setManual] = useState("");
+  const [copying, setCopying] = useState(false);
+  const attempt = useRef(0);
 
-  /**
-   * `window.location.href = "mailto:…"` fails *silently* when the machine has
-   * no registered mail handler — no error, no navigation, nothing opens. That
-   * is the default on plenty of corporate laptops, so the button looked dead.
-   *
-   * These are plain links instead: the browser handles the protocol itself,
-   * and the Gmail compose URL is a guaranteed path that needs no mail client
-   * at all.
-   */
-  const subject = encodeURIComponent(
-    `Portfolio enquiry from ${form.name.trim() || "someone"}`,
-  );
-  const body = encodeURIComponent(
-    [form.message, "", "—", form.name, form.email].filter(Boolean).join("\n"),
-  );
-  const mailtoHref = `mailto:${profile.email}?subject=${subject}&body=${body}`;
-  const gmailHref =
-    `https://mail.google.com/mail/?view=cm&fs=1` +
-    `&to=${encodeURIComponent(profile.email)}&su=${subject}&body=${body}`;
+  function clearFeedback() {
+    attempt.current++;
+    setStatus("");
+    setManual("");
+  }
 
-  async function copyEmail() {
-    try {
-      await navigator.clipboard.writeText(profile.email);
-      setCopied("done");
-    } catch {
-      // clipboard can be blocked outright; say so instead of faking success
-      setCopied("failed");
+  async function copy(kind: "draft" | "address") {
+    clearFeedback();
+    const id = attempt.current;
+    const body = message.current?.value.trim() ?? "";
+    if (kind === "draft" && !body) {
+      message.current?.focus();
+      setStatus("Write a project description first.");
+      return;
     }
-    window.setTimeout(() => setCopied(null), 2400);
+    const signature = [name.current?.value.trim(), email.current?.value.trim()].filter(Boolean).join("\n");
+    const text = kind === "address" ? profile.email : [body, signature].filter(Boolean).join("\n\n");
+    setCopying(true);
+    try {
+      await navigator.clipboard.writeText(text);
+      if (id === attempt.current) setStatus(kind === "draft"
+        ? "Draft copied. Paste it into your email and review it before sending."
+        : "Email address copied.");
+    } catch {
+      if (id === attempt.current) {
+        setStatus("Clipboard unavailable. Select and copy the text below.");
+        setManual(text);
+      }
+    } finally {
+      setCopying(false);
+    }
   }
 
   const field =
-    "w-full rounded-xl border border-white/10 bg-white/4 px-4 py-3 text-sm text-white placeholder:text-white/55 outline-none transition focus:border-glow-cyan/50 focus:bg-white/6 focus:ring-2 focus:ring-glow-cyan/12";
+    "mt-1.5 block w-full rounded-xl border border-white/30 bg-white/4 px-4 py-3 text-base font-normal text-white placeholder:text-white/55 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-glow-cyan";
+  const secondary =
+    "rounded-xl border border-white/25 px-3 py-3 text-center text-sm font-medium text-white/90 hover:border-white/50 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-glow-cyan";
 
   return (
     <section id="contact" className="relative overflow-hidden pt-[clamp(3.5rem,9vh,7rem)] pb-[clamp(2rem,5vh,4rem)]">
@@ -97,7 +111,7 @@ export default function Contact() {
           description="Tell me about your freelance project, what you need built and when you’d like to launch."
         />
 
-        <div className="mt-16 grid gap-5 lg:grid-cols-[1fr_1.1fr]">
+        <div className="mt-10 grid grid-cols-1 items-start gap-5 lg:grid-cols-[1fr_1.1fr]">
           {/* channels */}
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
             {CHANNELS.map((c, i) => (
@@ -125,7 +139,7 @@ export default function Contact() {
                     <span className="block font-mono text-[11.5px] fine:text-[10px] uppercase tracking-[0.18em] text-white/58">
                       {c.label}
                     </span>
-                    <span className="block truncate text-[15px] text-white/85">
+                    <span className="block [overflow-wrap:anywhere] text-[15px] text-white/85">
                       {c.value}
                     </span>
                   </span>
@@ -144,87 +158,60 @@ export default function Contact() {
             ))}
           </div>
 
-          {/* form */}
+          {/* Draft stays in the browser. No submit handler or form action. */}
           <Reveal delay={0.12} direction="left">
-            <div className="glass relative overflow-hidden rounded-2xl p-7 sm:p-8">
+            <div className="glass-strong relative scroll-mt-24 overflow-hidden rounded-2xl p-5 sm:p-8">
               <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-glow-violet/50 to-transparent" />
 
               <h3 className="font-display text-xl font-semibold text-white">
-                Compose a message
+                Write a project enquiry
               </h3>
-              <p className="mt-1.5 text-[14px] fine:text-[13px] text-white/62">
-                This opens your own mail client with the message pre-filled — no form
-                submission, nothing stored here.
+              <p id="draft-help" className="mt-2 text-sm leading-relaxed text-white/75">
+                {ready
+                  ? "Copy your draft, then paste it into your email app or Gmail. Nothing is sent from this page."
+                  : "Open your email app or Gmail to write directly to me."}
               </p>
-
-              <div className="mt-6 space-y-4">
-                <div className="grid gap-4 sm:grid-cols-2">
-                  <input
-                    className={field}
-                    placeholder="Your name"
-                    value={form.name}
-                    onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  />
-                  <input
-                    type="email"
-                    className={field}
-                    placeholder="you@company.com"
-                    value={form.email}
-                    onChange={(e) => setForm({ ...form, email: e.target.value })}
-                  />
-                </div>
-                <textarea
-                  rows={5}
-                  className={`${field} resize-none`}
-                  placeholder="What are you building?"
-                  value={form.message}
-                  onChange={(e) => setForm({ ...form, message: e.target.value })}
-                />
-              </div>
-
-              <div className="mt-6 space-y-3">
-                <motion.a
-                  href={mailtoHref}
-                  whileTap={{ scale: 0.98 }}
-                  className="block w-full rounded-xl bg-gradient-to-r from-glow-cyan to-glow-violet px-6 py-3.5 text-center text-sm font-semibold text-ink-950 transition-transform hover:scale-[1.01]"
-                >
-                  Open email draft
-                </motion.a>
-
-                <div className="grid gap-3 sm:grid-cols-2">
-                  <a
-                    href={gmailHref}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="rounded-xl border border-white/12 px-4 py-3 text-center text-sm font-medium text-white/85 transition hover:border-white/28 hover:text-white"
-                  >
-                    Compose in Gmail
-                  </a>
-                  <button
-                    type="button"
-                    onClick={copyEmail}
-                    className="rounded-xl border border-white/12 px-4 py-3 text-sm font-medium text-white/85 transition hover:border-white/28 hover:text-white"
-                  >
-                    {copied === "done"
-                      ? "Address copied"
-                      : copied === "failed"
-                        ? "Copy failed — select it below"
-                        : "Copy email address"}
+              {ready && (
+                <div className="mt-5 space-y-4">
+                  <div className="grid gap-4 sm:grid-cols-2">
+                    <label className="block text-sm font-medium text-white/90" htmlFor="draft-name">
+                      Name <span className="font-normal text-white/65">(optional)</span>
+                      <input id="draft-name" ref={name} autoComplete="name" className={field} onInput={clearFeedback} />
+                    </label>
+                    <label className="block text-sm font-medium text-white/90" htmlFor="draft-email">
+                      Reply email <span className="font-normal text-white/65">(optional)</span>
+                      <input id="draft-email" ref={email} autoComplete="email" type="email" className={field} onInput={clearFeedback} />
+                    </label>
+                  </div>
+                  <label className="block text-sm font-medium text-white/90" htmlFor="draft-message">
+                    Project description
+                    <textarea id="draft-message" ref={message} rows={4} required
+                      aria-describedby="draft-help draft-warning" className={field}
+                      placeholder="What do you need, and when?" onInput={clearFeedback} />
+                  </label>
+                  <p id="draft-warning" className="text-sm text-white/70">Leave out passwords and customer details.</p>
+                  <button type="button" disabled={copying} onClick={() => copy("draft")}
+                    className="w-full rounded-xl bg-glow-cyan px-6 py-3.5 text-sm font-semibold text-ink-950 hover:bg-cyan-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-glow-cyan">
+                    Copy draft
                   </button>
                 </div>
+              )}
+              <p role="status" className="mt-3 text-sm text-glow-cyan empty:mt-0">{status}</p>
+              {manual && (
+                <textarea readOnly aria-label="Text to copy manually" className={field}
+                  rows={4} onFocus={event => event.target.select()} value={manual} />
+              )}
+              <div className="mt-4 grid grid-cols-2 gap-3">
+                <a className={secondary} href={`mailto:${profile.email}`}>Open email app</a>
+                <a className={secondary} href={gmailHref} target="_blank" rel="noopener noreferrer">Open Gmail ↗</a>
               </div>
-
-              <p className="mt-4 text-center text-[13px] fine:text-[12px] text-white/58">
-                No mail client?{" "}
-                <a
-                  href={`mailto:${profile.email}`}
-                  className="underline-offset-2 hover:underline"
-                  style={{ color: "var(--chapter-text)" }}
-                >
-                  {profile.email}
-                </a>{" "}
-                — select and copy it directly.
-              </p>
+              <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 text-sm">
+                <span className="select-all text-white/80 [overflow-wrap:anywhere]">{profile.email}</span>
+                {ready && (
+                  <button type="button" disabled={copying} className="min-h-11 text-glow-cyan underline underline-offset-4"
+                    onClick={() => copy("address")}>Copy email address</button>
+                )}
+              </div>
             </div>
           </Reveal>
         </div>

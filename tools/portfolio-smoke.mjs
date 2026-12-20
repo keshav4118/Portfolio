@@ -153,7 +153,7 @@ try {
     await page.getByRole("link", { name: "Read the case study", exact: true }).click();
     await page.waitForURL("**/work/himandi");
     await review("himandi");
-    await page.locator("summary").click();
+    await page.getByText("Technical notes and release tests", { exact: true }).click();
     assert.ok(await page.getByText(/718 backend tests and 63 browser tests/).isVisible());
     await page.getByRole("link", { name: /Back to my work/ }).click();
     await page.waitForURL("**/#work");

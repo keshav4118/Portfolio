@@ -5,7 +5,10 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { navLinks, profile } from "@/data/site";
 
+import { useHydrated } from "./ui/useHydrated";
+
 export default function Nav() {
+  const ready = useHydrated();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState("#home");
@@ -22,6 +25,7 @@ export default function Nav() {
       .map((l) => document.querySelector(l.href))
       .filter(Boolean) as Element[];
 
+    if (!("IntersectionObserver" in window)) return;
     const observer = new IntersectionObserver(
       (entries) => {
         const visible = entries
@@ -45,10 +49,7 @@ export default function Nav() {
 
   return (
     <>
-      <motion.header
-        initial={{ y: -70, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+      <header
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
           scrolled
             ? "glass-strong border-b border-white/8 py-3"
@@ -99,28 +100,32 @@ export default function Nav() {
               Résumé
             </a>
 
-            <button
-              onClick={() => setOpen((v) => !v)}
-              aria-label={open ? "Close menu" : "Open menu"}
-              aria-expanded={open}
-              className="flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-lg ring-1 ring-white/12 lg:hidden"
-            >
-              <motion.span
-                animate={open ? { rotate: 45, y: 6 } : { rotate: 0, y: 0 }}
-                className="block h-px w-5 bg-white"
-              />
-              <motion.span
-                animate={open ? { opacity: 0 } : { opacity: 1 }}
-                className="block h-px w-5 bg-white"
-              />
-              <motion.span
-                animate={open ? { rotate: -45, y: -6 } : { rotate: 0, y: 0 }}
-                className="block h-px w-5 bg-white"
-              />
-            </button>
+            {ready ? (
+              <button
+                onClick={() => setOpen((v) => !v)}
+                aria-label={open ? "Close menu" : "Open menu"}
+                aria-expanded={open}
+                className="flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-lg ring-1 ring-white/12 lg:hidden"
+              >
+                <motion.span
+                  animate={open ? { rotate: 45, y: 6 } : { rotate: 0, y: 0 }}
+                  className="block h-px w-5 bg-white"
+                />
+                <motion.span
+                  animate={open ? { opacity: 0 } : { opacity: 1 }}
+                  className="block h-px w-5 bg-white"
+                />
+                <motion.span
+                  animate={open ? { rotate: -45, y: -6 } : { rotate: 0, y: 0 }}
+                  className="block h-px w-5 bg-white"
+                />
+              </button>
+            ) : (
+              <a href="#contact" className="p-3 text-sm text-white lg:hidden">Contact</a>
+            )}
           </div>
         </nav>
-      </motion.header>
+      </header>
 
       <AnimatePresence>
         {open && (

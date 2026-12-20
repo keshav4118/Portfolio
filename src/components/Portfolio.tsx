@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { himandi, profile } from "@/data/site";
 import styles from "./portfolio.module.css";
+import PrivacyNote from "./PrivacyNote";
 
 export function Portfolio({ children }: { children: ReactNode }) {
   return (
@@ -39,6 +40,7 @@ export function Portfolio({ children }: { children: ReactNode }) {
             <Link href="/faq">Project FAQs</Link>
             <a href="#top">Back to top ↑</a>
           </div>
+          <PrivacyNote />
         </footer>
       </div>
     </div>

@@ -317,6 +317,7 @@ function TechLabels() {
       {words.map((w, i) => (
         <Billboard key={w.label} position={w.position}>
           <Text
+            font="/demos/apex-finish/fonts/BarlowCondensed-ExtraBoldItalic.ttf"
             ref={(node) => {
               if (node) labels.current[i] = node as unknown as TroikaText;
             }}

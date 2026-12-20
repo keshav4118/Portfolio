@@ -1,12 +1,14 @@
 "use client";
 
 import { useEffect } from "react";
+import { useMotionPreference } from "./useMotionPreference";
 import Lenis from "lenis";
 import { lenisRef } from "./lenisRef";
 
 export default function SmoothScroll() {
+  const reduced = useMotionPreference();
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (reduced) return;
 
     const lenis = new Lenis({
       duration: 1.15,
@@ -26,6 +28,7 @@ export default function SmoothScroll() {
 
     // keep hash links working through Lenis
     const onClick = (e: MouseEvent) => {
+      if (e.detail === 0) return; // Native focus and hash navigation for keyboard users.
       const anchor = (e.target as HTMLElement)?.closest?.('a[href^="#"]');
       if (!anchor) return;
       const href = anchor.getAttribute("href");
@@ -43,7 +46,7 @@ export default function SmoothScroll() {
       lenisRef.current = null;
       lenis.destroy();
     };
-  }, []);
+  }, [reduced]);
 
   return null;
 }

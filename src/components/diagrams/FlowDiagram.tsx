@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { useId } from "react";
 
 /* -------------------------------------------------------------------------- */
@@ -169,7 +168,7 @@ export default function FlowDiagram({ flow, title }: { flow: Flow; title: string
           const b = byId.get(e.to);
           if (!a || !b) return null;
           return (
-            <motion.path
+            <path
               key={`${e.from}-${e.to}-${i}`}
               d={route(a, b, e.back).d}
               fill="none"
@@ -177,10 +176,6 @@ export default function FlowDiagram({ flow, title }: { flow: Flow; title: string
               strokeWidth="1.25"
               strokeDasharray={e.dashed ? "4 4" : undefined}
               markerEnd={`url(#arrow-${uid})`}
-              initial={{ pathLength: 0, opacity: 0 }}
-              whileInView={{ pathLength: 1, opacity: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.15 + i * 0.05, ease: "easeOut" }}
             />
           );
         })}
@@ -218,16 +213,12 @@ export default function FlowDiagram({ flow, title }: { flow: Flow; title: string
         })}
 
         {/* nodes */}
-        {flow.nodes.map((n, i) => {
+        {flow.nodes.map((n) => {
           const k = KIND[n.kind];
           const nw = width(n);
           return (
-            <motion.g
+            <g
               key={n.id}
-              initial={{ opacity: 0, y: 8 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: i * 0.045 }}
             >
               <rect
                 x={x(n.col)}
@@ -273,7 +264,7 @@ export default function FlowDiagram({ flow, title }: { flow: Flow; title: string
                   {n.sub}
                 </text>
               )}
-            </motion.g>
+            </g>
           );
         })}
       </svg>

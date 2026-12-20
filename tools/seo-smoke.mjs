@@ -46,6 +46,7 @@ try {
     ids.set(path, new Set(await plain.locator("[id]").evaluateAll(nodes => nodes.map(n => n.id))));
     links.set(path, await plain.locator("a[href]").evaluateAll(nodes => nodes.map(a => a.href)));
     const content = await plain.locator("main").innerText();
+    assert.equal(await plain.locator("footer summary").filter({ hasText: "Privacy and enquiries" }).count(), 1, path);
     if (path === "/") {
       assert.match(content, /freelance web and Python developer/i);
       const schema = await plain.locator('script[type="application/ld+json"]').evaluateAll(
@@ -59,11 +60,11 @@ try {
       assert.equal(schema["@type"], "Service");
       assert.equal(schema.name, await plain.locator("h1").innerText());
       assert.equal(schema.url, canonical);
-      assert.equal(await plain.locator("details").count(), 2);
+      assert.equal(await plain.locator("main details").count(), 2);
     }
     if (path === "/faq") {
-      assert.equal(await plain.locator("details").count(), 17);
-      const answers = await plain.locator("details p").allTextContents();
+      assert.equal(await plain.locator("main details").count(), 17);
+      const answers = await plain.locator("main details p").allTextContents();
       assert.ok(answers.every(answer => answer.trim().length > 40));
       for (const example of ["Django", "Cashfree", "Excel", "HRMS", "remote freelance"]) {
         assert.ok(answers.some(answer => answer.includes(example)), example);
@@ -113,8 +114,8 @@ try {
     await page.locator('img[src="/qa-bugs.png"]').evaluate(img => img.decode());
     await page.getByRole("link", { name: "Project FAQs" }).click();
     await page.waitForURL("**/faq");
-    await page.locator("summary").first().click();
-    assert.ok(await page.locator("details[open] p").isVisible());
+    await page.locator("main summary").first().click();
+    assert.ok(await page.locator("main details[open] p").isVisible());
     await page.getByText("Ask about your project").click();
     await page.waitForURL("**/faq#contact");
     for (const path of routes.filter(p => p !== "/engineering")) {

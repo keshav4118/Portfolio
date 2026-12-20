@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { profile, navLinks } from "@/data/site";
+import PrivacyNote from "./PrivacyNote";
 
 export default function Footer() {
   return (
-    <footer className="relative border-t border-white/8 py-12">
+    <footer className="relative z-10 border-t border-white/8 py-12 text-white/80">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="flex flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
           <div>
@@ -39,6 +40,7 @@ export default function Footer() {
           </nav>
         </div>
 
+        <PrivacyNote />
         <div className="mt-10 flex flex-col gap-3 border-t border-white/6 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-mono text-[12px] fine:text-[11px] text-white/55">
             {/* The page is statically prerendered, so this year is baked at build

@@ -95,13 +95,9 @@ export default function Certifications() {
                   { v: "8", l: "courses" },
                   { v: "9", l: "certificates" },
                   { v: "2026", l: "completed" },
-                ].map((s, i) => (
-                  <motion.div
+                ].map((s) => (
+                  <div
                     key={s.l}
-                    initial={{ opacity: 0, x: 20 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: 0.2 + i * 0.08 }}
                     className="rounded-xl border border-white/8 bg-white/4 px-5 py-3 text-center lg:min-w-[130px]"
                   >
                     <div className="font-display text-2xl font-semibold text-gradient">
@@ -110,7 +106,7 @@ export default function Certifications() {
                     <div className="text-[11.5px] fine:text-[10px] uppercase tracking-wider text-white/58">
                       {s.l}
                     </div>
-                  </motion.div>
+                  </div>
                 ))}
               </div>
             </div>

@@ -13,8 +13,6 @@ export const profile = {
   subtitle: "Applied AI · Full-Stack Development",
   /** the full identity line, used in the hero and social card */
   identity: "Python Backend Engineer · Applied AI · Full-Stack Development",
-  /** cycled by the hero typewriter — the three parts of `identity` */
-  roles: ["Python Backend Engineer", "Applied AI", "Full-Stack Development"],
   /** one truth, used in the hero, the contact block, the footer and the OG card */
   location: `${city}, India`,
   openTo: "Available for freelance projects",
