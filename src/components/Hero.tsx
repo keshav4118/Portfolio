@@ -1,4 +1,5 @@
 import { profile, himandi } from "@/data/site";
+import { SceneToggle } from "./story/StoryProvider";
 import DepthToggle from "./depth/DepthToggle";
 
 export default function Hero() {
@@ -78,6 +79,7 @@ export default function Hero() {
               </svg>
               Résumé
             </a>
+            <SceneToggle />
           </div>
 
           <div className="mt-12 flex flex-wrap gap-x-8 gap-y-4">

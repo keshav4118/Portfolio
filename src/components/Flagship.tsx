@@ -14,8 +14,8 @@ import { useDepth } from "./depth/DepthContext";
 const project = projects.find((p) => p.tier === "flagship")!;
 
 const PROBLEM = [
-  "Multi-format files from dozens of institutions",
-  "Millions of transactions a day",
+  "Multi-format files from different institutions",
+  "Payments that don’t match a bank record",
   "Failures that must never double-count money",
   "Every decision provable to an auditor months later",
 ];
@@ -24,7 +24,7 @@ const CHANGE = [
   { k: "Chunking", v: "peak memory becomes a function of chunk size, not file size" },
   { k: "Idempotency", v: "a deterministic business key, so replay converges" },
   { k: "Schema validation", v: "an unexpected column fails at the edge, loudly" },
-  { k: "Index strategy", v: "BRIN plus selective B-tree for 50–60M-row audit reads" },
+  { k: "Index strategy", v: "BRIN plus selective B-tree for audit history searches" },
 ];
 
 export default function Flagship() {
@@ -42,7 +42,7 @@ export default function Flagship() {
           index="05"
           eyebrow="Previous employment · BancApp Automation"
           title="ReconSyde"
-          beat="Ten million transactions a day, every one of them traceable."
+          beat="How the team matched payments and traced exceptions."
         />
 
         {project.status && (

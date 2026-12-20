@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import { shareImage } from "./share";
 import { profile } from "./site";
 
 export function pageMetadata(path: string, title: string, description: string): Metadata {
-  const social = { title: `${title} · ${profile.name}`, description };
+  const image = shareImage(path);
+  const social = { title: `${title} · ${profile.name}`, description, ...(image && { images: [image] }) };
   return {
     title,
     description,

@@ -55,6 +55,17 @@ export default async function ServicePage({ params }: Props) {
             </div>
           </div>
         </section>
+        {s.slug === "python-development" && (
+          <section className={styles.about} id="checkout-check">
+            <h2>Could a retry create two orders?</h2>
+            <div>
+              <p>We can start with one checkout flow. In a test environment, I’d send the same payment confirmation twice for a sample order.</p>
+              <p><strong>What to check:</strong> there should be one paid order, and stock should drop only once.</p>
+              <p><strong>What you get:</strong> a repeatable test, a short note showing what happened and the smallest fix if something went wrong. No live charges, production changes or shop rebuild.</p>
+              <Link className={styles.link} href="/work/himandi">Related work: checkout and stock at HIM&amp;I →</Link>
+            </div>
+          </section>
+        )}
         <section id="questions" className={styles.about}>
           <h2>Common questions</h2>
           <div>

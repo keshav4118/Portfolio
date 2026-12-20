@@ -30,29 +30,11 @@ export const profile = {
     "I also build tools for testing software. Recently I’ve been exploring how AI can help with planning and writing code, and where a person still needs to check the result.",
 };
 
-/** The four that do the most work in the first fifteen seconds. */
-export const stats = [
-  { value: 10, suffix: "M+", label: "transactions / day", note: "reconciled, and auditable" },
-  { value: 3, suffix: "\u00d7", label: "ETL throughput", note: "on the same hardware" },
-  { value: 40, suffix: "%", prefix: "\u2212", label: "memory use", note: "chunked, streaming loads" },
-  { value: 6, suffix: "", label: "engineers led", note: "as technical lead" },
-];
-
-/** Kept smaller, underneath — real but not the headline. */
-export const supportingStats = [
-  `${experienceYears} years of professional backend development`,
-  "70% less manual reconciliation effort",
-  "80% less manual security-audit effort (reported)",
-  "50\u201360M-row audit tables inside a 7-second budget",
-];
-
-export const highlights = [
-  "Tripled ETL throughput while cutting memory use 40%",
-  "Reduced manual reconciliation effort by 70%",
-  "Prepared Audit Trail ops for 50–60M-row tables",
-  "Decomposed a Django monolith into 15+ domain apps",
-  "181 Django tests + Playwright & k6 release gates",
-  "IBM RAG and Agentic AI Professional Certificate",
+export const responsibilities = [
+  { label: "Imports", note: "Check statements before matching payments." },
+  { label: "Matching", note: "Flag differences for a person to review." },
+  { label: "Audit history", note: "Trace an entry back to its source." },
+  { label: "Releases", note: "Bring test and security reports together." },
 ];
 
 export type Skill = {
@@ -79,13 +61,13 @@ export const skillGroups: SkillGroup[] = [
     accent: "cyan",
     skills: [
       { core: true, name: "Python", icon: "python", use: "My primary language for reconciliation, data imports and automation." },
-      { core: true, name: "Django", icon: "django", use: "Split a REST monolith into 15+ domain apps: auth, audit, workflow, reporting." },
-      { name: "DRF", icon: "django", use: "Versioned REST contracts with RBAC across 50+ roles and throttled auth." },
+      { core: true, name: "Django", icon: "django", use: "Split a REST monolith into domain apps: auth, audit, workflow, reporting." },
+      { name: "DRF", icon: "django", use: "Versioned REST contracts with RBAC across different roles and throttled auth." },
       { core: true, name: "FastAPI", icon: "fastapi", use: "Async services for the QA platform with Pydantic request and response models." },
-      { core: true, name: "Celery", icon: "celery", use: "Queue orchestration for 10M+ daily reconciliations and summary rebuilds." },
+      { core: true, name: "Celery", icon: "celery", use: "Reconciliation jobs and summary rebuilds." },
       { name: "Pydantic", icon: "pydantic", use: "Schema contracts between the Excel parser and the execution engine." },
       { core: true, name: "SQLAlchemy", icon: "sqlalchemy", use: "Core-level bulk loads and staging-table merges outside the Django ORM." },
-      { name: "Pytest", icon: "pytest", use: "181 backend tests gating every Audit Trail release." },
+      { name: "Pytest", icon: "pytest", use: "Backend tests for the Audit Trail release checks." },
     ],
   },
   {
@@ -93,9 +75,9 @@ export const skillGroups: SkillGroup[] = [
     icon: "database",
     accent: "violet",
     skills: [
-      { core: true, name: "PostgreSQL", icon: "postgresql", use: "50–60M-row audit tables kept inside a 7-second cold-response budget." },
+      { core: true, name: "PostgreSQL", icon: "postgresql", use: "Date filtering and indexes for audit history in PostgreSQL." },
       { core: true, name: "Redis", icon: "redis", use: "Filter-combination cache with table-version gating and nightly warm jobs." },
-      { core: true, name: "Pandas", icon: "pandas", use: "Chunked ingestion of Excel/CSV/PDF — 3× throughput, 40% less memory." },
+      { core: true, name: "Pandas", icon: "pandas", use: "Reading statement files in chunks instead of loading them all at once." },
       { name: "NumPy", icon: "numpy", use: "Vectorised balance checks and numeric normalisation in the load path." },
       { name: "MySQL", icon: "mysql", use: "Backing store for the LetsFind business-listings API." },
       { name: "BRIN indexes", use: "pages_per_range=128, autosummarize — broad date windows without a B-tree's write cost." },
@@ -179,12 +161,12 @@ export const experience: Experience[] = [
     period: "Promoted in Jan 2023",
     points: [
       "Sustained delivery across a 6-engineer Python/Django team by owning solution design, technical planning, code review, release coordination and production issue resolution.",
-      "Reduced manual reconciliation effort by 70% while processing 10M+ transactions per day by orchestrating Celery/Redis workflows with auditable, failure-aware execution.",
-      "Tripled ETL throughput and reduced memory use by 40% through schema validation, encryption, chunked processing, idempotent merges and optimized Pandas/PostgreSQL data flows.",
-      "Prepared Audit Trail operations for 50–60M-row tables using process-level date windows, Redis cache warming/invalidation, summary metadata, segmented exports and B-tree, BRIN, functional and composite indexes.",
-      "Expanded release evidence to 181 Django tests plus Playwright UI/API and k6/Locust performance suites with consolidated HTML/Excel reporting.",
-      "Our team reported 80% less manual security-audit effort after I introduced Jenkins and Docker gates with Trivy, SonarQube, Semgrep, Gitleaks, Checkov and OWASP reporting.",
-      "Covered ~1.5 years of client data across 120 setup tables and 100+ transaction tables with a rollback-safe migration plan, dependency mapping and repeatable loads.",
+      "I used Celery and Redis to queue reconciliation jobs and record which batches needed attention.",
+      "I changed how imports read files, checked columns and merged rows so a failed batch could be retried.",
+      "I worked on date filters, indexes and cached summaries to help auditors find a payment.",
+      "I brought Django, Playwright and performance test results into release reports.",
+      "I added automated checks to Jenkins so reviewers could see which findings held up a release.",
+      "I mapped table dependencies and prepared repeatable migration steps with a rollback plan.",
     ],
     tags: ["Django", "Celery", "Redis", "PostgreSQL", "Jenkins", "Docker", "AWS"],
   },
@@ -194,7 +176,7 @@ export const experience: Experience[] = [
     location: "Gurgaon, India",
     period: "Apr 2022 — Dec 2022",
     points: [
-      "Decomposed a Django REST monolith into 15+ domain applications, separating authentication, audit trail, workflows, reporting and dashboards — improving maintainability and reducing deploy conflicts.",
+      "I separated login, audit history, workflows and reporting into Django applications.",
       "Streamlined deployments through Docker and Jenkins, shortening release cycles.",
       "Delivered Angular dashboards and MIS reporting utilities adopted across internal teams.",
     ],
@@ -337,12 +319,12 @@ export const projects: Project[] = [
     ownership: ["Solution design", "ETL optimisation", "Celery orchestration", "Audit-scale database strategy", "Release reliability"],
     tagline: "Financial Reconciliation & ETL Platform",
     description:
-      "Adapter-driven ingestion for multi-format files (Excel, CSV, PDF) with dtype enforcement, normalization and error handling, feeding secure loaders with staging tables, idempotent upserts, deduplication and balance validation. Celery/Redis orchestration keeps 10M+ transactions a day auditable and failure-aware.",
+      "Our team built ReconSyde to match bank statements, ledgers and settlement files. I worked on checking incoming files, retrying failed imports and making it easier to trace a payment.",
     stack: ["Django", "DRF", "Celery", "Redis", "Pandas", "SQLAlchemy", "PostgreSQL", "Docker", "AWS"],
     metrics: [
-      { value: "10M+", label: "txns / day" },
-      { value: "3×", label: "throughput" },
-      { value: "−40%", label: "memory" },
+      { value: "Files", label: "validated" },
+      { value: "Rows", label: "matched" },
+      { value: "Gaps", label: "flagged" },
     ],
     category: "Enterprise",
     accent: "cyan",
@@ -351,7 +333,7 @@ export const projects: Project[] = [
     demo: "reconsyde-json",
     caseStudy: {
       context:
-        "The reconciliation product at BancApp ingests bank statements, ledgers and settlement files from dozens of institutions, matches them, and has to prove every decision to an auditor months later.",
+        "The reconciliation product at BancApp ingests bank statements, ledgers and settlement files from different institutions, matches them, and has to prove every decision to an auditor months later.",
       problem:
         "Ingestion read whole files into memory before validating them, so a single large statement could exhaust the worker heap. Reprocessing a failed batch risked double-counting, and audit queries against the resulting tables grew slower every month.",
       approach: [
@@ -373,9 +355,9 @@ export const projects: Project[] = [
         },
       ],
       outcome: [
-        "Tripled ingestion throughput and cut peak memory use by 40%.",
-        "Reduced manual reconciliation effort by 70% at 10M+ transactions per day.",
-        "Failed batches became safely replayable — no manual cleanup step.",
+        "The importer reads files in chunks instead of keeping an entire statement in memory.",
+        "The team can inspect unmatched entries and compare totals with the source.",
+        "The same batch can be replayed using existing record keys.",
       ],
     },
   },
@@ -597,7 +579,6 @@ export const projects: Project[] = [
       "I connected the team’s security tools to Jenkins so developers could tell which build was checked, why it was held and what needed attention before publishing.",
     stack: ["Jenkins", "Docker", "Azure Container Registry", "SonarQube", "Semgrep", "Gitleaks", "Trivy", "Checkov", "OWASP"],
     metrics: [
-      { value: "−80%", label: "reported audit effort" },
       { value: "7", label: "scanners" },
       { value: "2", label: "report formats" },
     ],
@@ -624,7 +605,7 @@ export const projects: Project[] = [
         },
       ],
       outcome: [
-        "Our team reported an 80% reduction in manual security audit work.",
+        "Reviewers can see why a release stopped and check the next build against the same rules.",
         "The illustrations use fictional builds to explain the process without exposing internal reports.",
       ],
     },
@@ -778,20 +759,20 @@ export type Article = {
 export const articles: Article[] = [
   {
     slug: "brin-first-60m-row-audit-trails",
-    title: "BRIN-First: Keeping 60M-Row Audit Trails Inside a 7-Second Budget",
+    title: "How I approached slow audit searches in PostgreSQL",
     kicker: "PostgreSQL · indexing",
     readingTime: "6 min",
     date: "July 2026",
     tags: ["PostgreSQL", "BRIN", "Query planning", "Django"],
     accent: "cyan",
     summary:
-      "We built table partitioning for our heaviest audit tables, measured it, and then deleted it. Here is what actually held 50–60M rows inside a cold-response budget — and the two predicate bugs that were quietly disabling every index we had.",
+      "When an audit search was slow, I tried partitioning first. The useful changes turned out to be in the filters and indexes.",
     body: [
       {
         heading: "The shape of the problem",
         paragraphs: [
-          "The Audit Trail in our reconciliation product is the screen an auditor opens when they want to know what happened to a transaction. It reads dynamic per-adapter tables that grow with every processing run, and the heaviest of them were heading toward 50–60 million rows.",
-          "Filtered reads on those tables were the complaint. A single filter combination could take over two minutes cold. The obvious answer — partition the table by date — is also the most expensive answer, because partitioning a table with existing primary keys and unique constraints is a migration, not a tuning change.",
+          "Auditors use the history screen to trace a transaction. Each new import adds records that later searches have to work through.",
+          "Some combinations of filters were slow on a cold cache. Partitioning by date looked promising, but changing existing keys and constraints would also mean a migration.",
         ],
       },
       {
@@ -807,7 +788,7 @@ export const articles: Article[] = [
         paragraphs: [
           "The strategy that replaced it is deliberately boring. Existing primary-key and unique B-tree indexes stay. A B-tree on the transaction date carries keyset pagination. A BRIN index on the mapped date column — falling back to the upload date, then the reconciliation date — covers broad window scans. Selective B-tree or trigram indexes get added only where measured filter usage justifies them.",
           "BRIN is the interesting one. It stores a summary per block range rather than an entry per row, so it is tiny and cheap to maintain on an append-heavy table, and it is very good at exactly what an audit trail does: scan a broad, roughly chronological date window. It is useless for a random-access lookup, which is why the B-trees stay.",
-          "Creation is dry-run first. The command prints the DDL it would run and requires an explicit flag to execute, because CREATE INDEX on a 60M-row table is not something you want to discover in a deploy log.",
+          "Creation is dry-run first. The command prints the DDL it would run and requires an explicit flag to execute, because CREATE INDEX on a large table is not something you want to discover in a deploy log.",
         ],
         code: {
           lang: "sql",
@@ -818,7 +799,7 @@ export const articles: Article[] = [
         heading: "Two predicates that were disabling every index",
         paragraphs: [
           "None of the above matters if the query cannot use an index, and we had two places where it could not.",
-          "The first: text equality filters were wrapping the column in TRIM. A predicate like TRIM(\"BA_CONTRACT\") = %s cannot use a plain B-tree on that column, so the planner fell back to a sequential scan on a table with tens of millions of rows. The fix was to strip the user-supplied value before binding it and leave the column untouched.",
+          "The first: text equality filters were wrapping the column in TRIM. A predicate like TRIM(\"BA_CONTRACT\") = %s cannot use a plain B-tree on that column, so the planner fell back to a sequential scan on a large table. The fix was to strip the user-supplied value before binding it and leave the column untouched.",
           "The second: search filters used CAST(col AS TEXT) ILIKE. The cast blocks index access outright. Rewriting it as col::text ILIKE lets a pg_trgm GIN index participate.",
           "Neither was visible in code review. Both were obvious in EXPLAIN (ANALYZE, BUFFERS), which is now the price of admission for any change to a heavy query path.",
         ],
@@ -831,10 +812,10 @@ export const articles: Article[] = [
         ],
       },
       {
-        heading: "What it measured",
+        heading: "What to measure",
         paragraphs: [
-          "Replaying the reported filter, the filter-building path dropped from 138.0 seconds to 0.17 seconds cold. The full data request replayed at roughly 0.56 seconds cold and 0.04 seconds from a warm cache, before HTTP middleware overhead.",
-          "On the heaviest table, a cold read went from 10.15 seconds to 5.62 seconds, with the repeated cache hit at roughly 6 milliseconds.",
+          "To compare changes, replay the same filters with an empty cache and again with a warm cache.",
+          "Time the filter list and matching rows separately. Improving one does not tell you how long the other takes.",
           "The lesson I keep: the expensive structural change was not the one that paid. Fixing two predicates and adding an index type that suits the access pattern did more than partitioning would have, and left nothing new to operate.",
         ],
       },
@@ -905,12 +886,12 @@ export const articles: Article[] = [
     tags: ["Pandas", "Celery", "PostgreSQL", "ETL"],
     accent: "fuchsia",
     summary:
-      "Multi-format financial files, workers with a fixed memory budget, and a hard requirement that replaying a failed batch must not double-count anything. The design that tripled throughput while cutting memory 40%.",
+      "A file can be bigger than the memory available to a worker. How do you process it in parts and retry safely if something stops midway?",
     body: [
       {
         heading: "Two constraints that pull against each other",
         paragraphs: [
-          "Reconciliation ingests bank statements, ledgers and settlement files as Excel, CSV and PDF, from institutions that each have their own idea of what a date looks like. Volume is 10M+ transactions a day.",
+          "Reconciliation ingests bank statements, ledgers and settlement files as Excel, CSV and PDF, from institutions that each have their own idea of what a date looks like.",
           "The first constraint is memory: workers have a fixed budget and file sizes are not bounded by anything we control. The second is correctness: a batch that fails halfway must be safely replayable, because the alternative is an operator manually deleting rows from a financial table.",
           "Reading a whole file to validate it comprehensively is the natural way to satisfy the second. It is also the fastest way to violate the first.",
         ],
@@ -925,7 +906,7 @@ export const articles: Article[] = [
       {
         heading: "Chunking makes memory a function of the chunk",
         paragraphs: [
-          "Files are processed in bounded chunks. Dtype enforcement, normalisation, filtering and error collection all happen per chunk, so peak memory is a function of chunk size rather than file size. A 400MB statement and a 4MB one have the same memory profile.",
+          "Files are processed in bounded chunks. Dtype enforcement, normalisation, filtering and error collection all happen per chunk, so peak memory is a function of chunk size rather than file size. That limits how much of a large statement needs to be in memory at once.",
           "This is also what made parallelism safe. Chunks are independent units of work, so Celery can distribute them across workers without any worker needing the whole file.",
         ],
       },
@@ -951,8 +932,8 @@ export const articles: Article[] = [
       {
         heading: "Results",
         paragraphs: [
-          "Throughput tripled and peak memory dropped by 40%. Manual reconciliation effort fell by 70% across the workflows this feeds.",
-          "The number I care about more is the one that is hard to measure: failed batches stopped requiring a human to clean up after them. Replay became the recovery procedure, which means recovery is something the on-call engineer can do at 3am without a runbook argument.",
+          "Each worker reads a bounded chunk and checks it before merging rows. The merge key lets a retry update a record instead of creating a duplicate.",
+          "The important recovery check is to replay the sample batch and compare row counts and balances with the first successful run.",
         ],
       },
     ],

@@ -45,7 +45,7 @@ closes with a mini-CTA that hands off to the next.
 | # | Chapter | Section | What the visitor should feel |
 |---|---------|---------|------------------------------|
 | 00 | The hook | Hero | "This isn't a generic Python developer." |
-| 01 | The proof | Impact | "These numbers are substantial." |
+| 01 | The proof | Impact | "What was his contribution to the team?" |
 | 02 | The climb | Experience | "The same company kept promoting him." |
 | 03 | The flagship | ReconSyde | "He has actually operated serious systems." |
 | 04 | The expansion | QA Platform, Dev Pipeline | "Systems that test systems. Then systems that build them." |
@@ -186,8 +186,8 @@ src/
 └── data/site.ts              # ← all content
 ```
 
-Both 3D scenes are `dynamic(..., { ssr: false })`, so nothing WebGL runs during
-prerendering and the page still ships as static HTML.
+The engineering page ships as static HTML. Its optional 3D scene is dynamically
+loaded only when a visitor selects “Show 3D background”.
 
 ### 3D notes
 
@@ -262,6 +262,21 @@ access is unavailable, visitors can select the text and copy it manually.
 There is no submission endpoint, draft persistence or analytics in this build.
 Before adding analytics separately, reconcile the privacy copy in both footers
 and test consent, outgoing requests and cookies with fictional input again.
+
+## Sharing and evidence
+
+The home, engineering and HIM&I pages have file-based social images. Other
+pages use short per-page captions in `src/data/share.ts`. The static share
+routes generate 1200 × 630 PNGs; the SEO test checks the actual images and
+descriptions for all sitemap URLs. Keep each first task clearly separate from
+past client work. Do not add employer performance claims without a source,
+measurement period, definition and publication permission.
+
+With a local production server, run `node tools/engineering-lab.mjs http://127.0.0.1:4197`
+for a cold desktop load and an emulated 390px phone (4× CPU slowdown, 150ms
+latency, 1.6Mbps download). It samples initial scripts, fonts, long tasks,
+frame gaps and a depth-toggle interaction. These lab samples are not field
+Core Web Vitals. BrandIcon uses explicit imports so only needed icons ship.
 
 ## Private search review
 
@@ -357,7 +372,7 @@ dots and gradients.
 
 ## Accessibility
 
-- Reduced motion disables smooth scrolling, number animation and section movement.
+- Reduced motion disables smooth scrolling and section movement.
 - The hero uses a fixed name and identity line rather than a typewriter.
 - All interactive elements are real `<a>`/`<button>` elements with visible focus states.
 - The case-study and article modals trap Tab focus, close on Escape, and restore focus to
@@ -366,10 +381,7 @@ dots and gradients.
 - Every diagram carries an `aria-label` describing what it shows.
 - A skip link is the first tab stop.
 - Heading levels are sequential — one `h1`, one `h2` per chapter, `h3` below.
-- Under `prefers-reduced-motion` the scene renders a single static frame
-  (`frameloop="demand"`), the camera holds its opening position, the particle morph and
-  all scroll-scrub are skipped, and Lenis never initialises — every chapter renders in its
-  final readable state.
+- Under `prefers-reduced-motion` the background and its control are omitted.
 - The 3D stage is `aria-hidden` and `pointer-events: none`; nothing in the story is
   conveyed by the canvas alone. Each chapter states its beat in text.
 - The render loop pauses when the tab is hidden.

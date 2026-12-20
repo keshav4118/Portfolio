@@ -29,6 +29,7 @@ try {
   assert.deepEqual(new Set(guideLinks.map(url => url.pathname)), new Set(routes));
   assert.match(guideText, /Prototype/);
   const titles = new Set(), descriptions = new Set(), ids = new Map(), links = new Map();
+  const cards = new Set();
   for (const path of routes) {
     const response = await plain.goto(path);
     assert.equal(response.status(), 200, path);
@@ -38,6 +39,26 @@ try {
     const canonical = await plain.locator("link[rel=canonical]").getAttribute("href");
     assert.equal(new URL(canonical).href, new URL(path, production).href);
     assert.equal(new URL(await plain.locator('meta[property="og:url"]').getAttribute("content")).href, new URL(canonical).href);
+    const og = name => plain.locator('meta[property="og:image' + name + '"]').getAttribute("content");
+    const twitter = name => plain.locator('meta[name="twitter:image' + name + '"]').getAttribute("content");
+    const image = new URL(await og(""));
+    assert.equal(image.origin, production);
+    assert.equal(await twitter(""), image.href);
+    const alt = await og(":alt");
+    assert.ok(alt && alt.includes("Keshav Sharma"), path);
+    assert.equal(await twitter(":alt"), alt);
+    assert.equal(await og(":width"), "1200");
+    assert.equal(await og(":height"), "630");
+    assert.ok(!cards.has(image.pathname), path);
+    cards.add(image.pathname);
+    const preview = await plain.request.get(image.pathname + image.search, {maxRedirects:0});
+    assert.equal(preview.status(), 200, path);
+    assert.match(preview.headers()["content-type"], /^image\/png/);
+    const bytes = await preview.body();
+    assert.ok(bytes.length < 5_000_000 && bytes.length > 1000);
+    assert.equal(bytes.subarray(1,4).toString(), "PNG");
+    assert.equal(bytes.readUInt32BE(16), 1200);
+    assert.equal(bytes.readUInt32BE(20), 630);
     const title = await plain.title();
     const description = await plain.locator("meta[name=description]").getAttribute("content");
     assert.ok(title && description && !titles.has(title) && !descriptions.has(description), path);
@@ -62,6 +83,15 @@ try {
       assert.equal(schema.url, canonical);
       assert.equal(await plain.locator("main details").count(), 2);
     }
+    if (path === "/services/python-development") {
+      const check = plain.locator("#checkout-check");
+      assert.match(await check.innerText(), /one paid order/);
+      assert.match(await check.innerText(), /No live charges/);
+      assert.equal(await check.locator("a").getAttribute("href"), "/work/himandi");
+      assert.match(alt, /Django/);
+    }
+    if (path === "/work/qa-automation") assert.match(alt, /Excel/);
+    assert.doesNotMatch(content, /10M\+|10 million transactions|70%|80% reduction|tripled throughput/i);
     if (path === "/faq") {
       assert.equal(await plain.locator("main details").count(), 17);
       const answers = await plain.locator("main details p").allTextContents();

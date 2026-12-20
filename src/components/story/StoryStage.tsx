@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { CHAPTERS } from "./chapters";
 import { story } from "./storyState";
 import { useMotionPreference } from "../ui/useMotionPreference";
@@ -17,27 +17,15 @@ const StoryCanvas = dynamic(() => import("./StoryCanvas"), { ssr: false });
 export default function StoryStage({
   onChapterChange,
   presence,
+  enabled,
 }: {
   onChapterChange?: (index: number) => void;
   presence: number;
+  enabled: boolean;
 }) {
   // SSR-safe, and settled before the canvas mounts so `frameloop` is correct on
   // the very first render rather than one tick late
   const reduced = useMotionPreference();
-  const [canRender, setCanRender] = useState(false);
-
-  // The decorative scene is optional. On browsers with GPU access disabled,
-  // attempting to mount the renderer can reject asynchronously.
-  useEffect(() => {
-    const frame = requestAnimationFrame(() => {
-      const probe = document.createElement("canvas").getContext("webgl2");
-      if (!probe) return;
-      probe.getExtension("WEBGL_lose_context")?.loseContext();
-      setCanRender(true);
-    });
-    return () => cancelAnimationFrame(frame);
-  }, []);
-
   useEffect(() => {
     story.reduced = reduced;
   }, [reduced]);
@@ -125,7 +113,7 @@ export default function StoryStage({
         className="pointer-events-none fixed inset-0 z-0 transition-opacity duration-700 ease-out lg:left-[34%]"
         style={{ opacity: presence }}
       >
-        {canRender && <StoryCanvas reduced={reduced} />}
+        {enabled && !reduced && <StoryCanvas reduced={reduced} />}
       </div>
 
       {/* legibility scrim — the stage lives behind this, never in front of copy */}

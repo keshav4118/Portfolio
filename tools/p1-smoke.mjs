@@ -153,8 +153,19 @@ async function contact(viewport) {
   assert.equal(await page.evaluate(() => document.documentElement.classList.contains("lenis")), false);
   await page.emulateMedia({reducedMotion:"no-preference"});
   await page.waitForSelector("html.lenis");
+  const toggle = page.getByRole("button", {name:/3D background/});
+  await toggle.waitFor();
+  assert.equal(await page.locator("canvas").count(), 0);
+  if (viewport.width > 1000) {
+    await toggle.click();
+    await page.locator("canvas").first().waitFor({timeout:30000});
+    assert.equal(await toggle.getAttribute("aria-pressed"),"true");
+    await toggle.click();
+    await page.locator("canvas").first().waitFor({state:"detached"});
+  }
   await page.emulateMedia({reducedMotion:"reduce"});
   await page.waitForSelector("html.lenis", {state:"detached"});
+  assert.equal(await toggle.count(), 0);
   await readable(page);
   assert.equal(await page.evaluate(() => JSON.stringify([localStorage,sessionStorage]).includes("Avery")), false);
   await page.close();

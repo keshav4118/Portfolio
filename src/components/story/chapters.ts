@@ -124,7 +124,7 @@ export const CHAPTERS: Chapter[] = [
     section: "flagship",
     index: "05",
     label: "Previous employment · Case study",
-    beat: "Ten million transactions a day, every one of them traceable.",
+    beat: "How the team matched payments and traced exceptions.",
     accent: "#22d3ee",
     accentRgb: "34 211 238",
     accentText: "#67e8f9",

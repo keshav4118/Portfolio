@@ -1,13 +1,30 @@
 "use client";
 
-import * as icons from "simple-icons";
+import {
+  siPython, siDjango, siFastapi, siCelery, siPydantic,
+  siSqlalchemy, siPytest, siPostgresql, siRedis, siPandas,
+  siNumpy, siMysql, siLanggraph, siLangchain, siOllama,
+  siHuggingface, siDocker, siJenkins, siGithubactions, siLinux,
+  siSonarqubeserver, siTrivy, siOwasp, siReact, siNextdotjs,
+  siTypescript, siAngular, siTailwindcss, siCypress, siK6,
+} from "simple-icons";
 import type { SimpleIcon } from "simple-icons";
+
+// A namespace lookup ships the entire icon catalogue to every visitor.
+const icons: Partial<Record<string, SimpleIcon>> = {
+  siPython, siDjango, siFastapi, siCelery, siPydantic,
+  siSqlalchemy, siPytest, siPostgresql, siRedis, siPandas,
+  siNumpy, siMysql, siLanggraph, siLangchain, siOllama,
+  siHuggingface, siDocker, siJenkins, siGithubactions, siLinux,
+  siSonarqubeserver, siTrivy, siOwasp, siReact, siNextdotjs,
+  siTypescript, siAngular, siTailwindcss, siCypress, siK6,
+};
 
 /** simple-icons exports each icon as `si<PascalSlug>`. */
 function lookup(slug?: string): SimpleIcon | undefined {
   if (!slug) return undefined;
   const key = `si${slug.charAt(0).toUpperCase()}${slug.slice(1)}`;
-  return (icons as unknown as Record<string, SimpleIcon>)[key];
+  return icons[key];
 }
 
 /**

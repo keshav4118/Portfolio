@@ -1,9 +1,8 @@
 "use client";
 
-import { bancapp, stats, supportingStats } from "@/data/site";
+import { bancapp, responsibilities } from "@/data/site";
 import SectionHeading from "./ui/SectionHeading";
 import Reveal from "./ui/Reveal";
-import Counter from "./ui/Counter";
 import ChapterOutro from "./ui/ChapterOutro";
 
 export default function Impact() {
@@ -22,36 +21,15 @@ export default function Impact() {
         />
 
         <div className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/8 bg-white/6 lg:grid-cols-4">
-          {stats.map((s, i) => (
+          {responsibilities.map((s, i) => (
             <Reveal key={s.label} delay={i * 0.07}>
               <div className="h-full bg-ink-950/85 px-5 py-8 transition-colors hover:bg-ink-900 sm:px-7 sm:py-10">
-                <div className="font-display text-4xl font-semibold text-gradient sm:text-5xl">
-                  <Counter
-                    to={s.value}
-                    suffix={s.suffix}
-                    prefix={"prefix" in s && s.prefix ? s.prefix : ""}
-                  />
-                </div>
-                <div className="mt-3 text-[14px] fine:text-[13px] font-medium text-white/85">{s.label}</div>
+                <h3 className="font-display text-xl font-semibold text-gradient sm:text-2xl">{s.label}</h3>
                 <div className="mt-1 text-[13px] fine:text-[12px] leading-snug text-white/55">{s.note}</div>
               </div>
             </Reveal>
           ))}
         </div>
-
-        <Reveal delay={0.2}>
-          <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[14px] fine:text-[13px] text-white/58">
-            {supportingStats.map((line) => (
-              <li key={line} className="flex items-center gap-2">
-                <span
-                  className="h-1 w-1 shrink-0 rounded-full"
-                  style={{ background: "var(--chapter-text)" }}
-                />
-                {line}
-              </li>
-            ))}
-          </ul>
-        </Reveal>
 
         <Reveal delay={0.26}>
           <p className="mt-12 max-w-2xl text-[17px] leading-relaxed text-white/70">

@@ -38,22 +38,23 @@ export default function Engineering() {
       <DepthProvider>
         <SmoothScroll />
         <ScrollProgress />
-        <StoryProvider />
-        <Nav />
-        <main className="relative z-10">
-          <Hero />
-          <MoreSystems />
-          <Expansion />
-          <Impact />
-          <Experience />
-          <Testimonials />
-          <Flagship />
-          <Articles />
-          <Skills />
-          <Certifications />
-          <Contact />
-        </main>
-        <Footer />
+        <StoryProvider>
+          <Nav />
+          <main className="relative z-10">
+            <Hero />
+            <MoreSystems />
+            <Expansion />
+            <Impact />
+            <Experience />
+            <Testimonials />
+            <Flagship />
+            <Articles />
+            <Skills />
+            <Certifications />
+            <Contact />
+          </main>
+          <Footer />
+        </StoryProvider>
       </DepthProvider>
     </div>
   );

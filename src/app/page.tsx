@@ -149,9 +149,9 @@ export default function Home() {
             <p className={styles.label}>Financial software</p>
             <h3>ReconSyde</h3>
             <p>
-              In my previous role at BancApp, I helped build software that matched more than 10 million
-              transactions a day against bank records. Our team cut manual
-              reconciliation work by 70%.
+              At BancApp, I helped build ReconSyde with the engineering team.
+              It matches payments against bank records and flags differences
+              so someone can investigate them.
             </p>
             <div className={styles.actions}>
               <Link className={styles.link} href="/engineering#flagship" prefetch={false}>
