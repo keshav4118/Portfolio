@@ -38,6 +38,9 @@ export function Portfolio({ children }: { children: ReactNode }) {
             <a href={profile.github}>GitHub</a>
             <a href={profile.resume}>Résumé</a>
             <Link href="/faq">Project FAQs</Link>
+            <Link href="/examples">Try the demos</Link>
+            <Link href="/guides">Business guides</Link>
+            <Link href="/agencies">For agencies</Link>
             <a href="#top">Back to top ↑</a>
           </div>
           <PrivacyNote />

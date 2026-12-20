@@ -37,9 +37,9 @@ class PublicSeoTest(unittest.TestCase):
 
     def test_clean_report(self):
         summary, issues = seo.report(self.data)
-        self.assertEqual(len(set(seo.PATHS)), 14)
+        self.assertEqual(len(set(seo.PATHS)), 23)
         self.assertEqual(issues, [])
-        self.assertIn("14/14", summary)
+        self.assertIn("23/23", summary)
         self.assertNotIn("Previous seven", summary)
 
     def test_noindex_header_or_html(self):

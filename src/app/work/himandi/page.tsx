@@ -67,6 +67,9 @@ export default function HimandiCaseStudy() {
             A live refund was still untested at that release.
           </p>
 
+          <h2>What to try in your own shop</h2>
+          <p>Pick a product with one unit left. If someone sets it aside for a replacement, can the next customer still buy it online? That’s a small test of whether your store and your team agree on what’s for sale.</p>
+          <Link className={styles.link} href="/guides/inventory">How to check stock with a simple sheet →</Link>
           <details>
             <summary>Technical notes and release tests</summary>
             <p>

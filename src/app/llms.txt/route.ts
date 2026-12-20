@@ -1,5 +1,6 @@
 import { profile, projects, siteUrl } from "@/data/site";
 import { services } from "@/data/services";
+import { guides } from "@/data/guides";
 
 export const dynamic = "force-static";
 
@@ -17,7 +18,13 @@ export function GET() {
     `- [Contact](${siteUrl}/#contact): Public email and phone details for project enquiries.`,
     "",
     "## Services",
+    `- [Interactive examples](${siteUrl}/examples): Fictional demos, not client results.`,
+    `- [Agency collaboration](${siteUrl}/agencies): Development support and scoped trials.`,
     ...services.map(s => `- [${s.name}](${siteUrl}/services/${s.slug}): ${s.description}`),
+    "",
+    "## Business guides",
+    `- [All guides](${siteUrl}/guides)`,
+    ...guides.map(g => `- [${g.title}](${siteUrl}/guides/${g.slug})`),
     "",
     "## Work examples",
     ...projects.flatMap(p => p.links?.writeup

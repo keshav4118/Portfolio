@@ -1,7 +1,12 @@
 import { profile } from "./site";
+import { guides } from "./guides";
 
 // Hand-edited short headlines fit the image. Keys mirror the canonical paths.
 export const cards = [
+  { path: "/examples", topic: "Interactive examples", headline: "Try it yourself", detail: "Seven small business demos" },
+  { path: "/agencies", topic: "For agencies", headline: "An extra developer", detail: "Python, integrations and release checks" },
+  { path: "/guides", topic: "Business guides", headline: "Before you buy", detail: "Six software decisions for small teams" },
+  ...guides.map(g => ({ path: "/guides/" + g.slug, topic: "Business guide", headline: g.short, detail: g.title })),
   { path: "/services", topic: "Services", headline: "Websites & software", detail: "What I can build for your team" },
   { path: "/faq", topic: "Project FAQs", headline: "Before we start", detail: "Estimates, timing and handover" },
   { path: "/services/python-development", topic: "Python development", headline: "Django & FastAPI", detail: "Connect payments, orders and stock" },

@@ -44,6 +44,14 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }} />
       <Introduction />
+      <section className={styles.previewStrip}>
+        <div>
+          <p className={styles.label}>Interactive examples</p>
+          <h2>What would your customers do first?</h2>
+          <p>Try booking a haircut, picking a gym class or getting a car detailing estimate. These are examples, not client websites.</p>
+        </div>
+        <Link href="/examples" className={styles.button}>Try the examples →</Link>
+      </section>
       <section id="work" aria-labelledby="work-title">
         <div className={styles.index}>
           <h2 id="work-title" className={styles.rule}>Independent projects</h2>
@@ -121,6 +129,18 @@ export default function Home() {
         <h2>How I can help</h2>
         <ServiceList />
         <Link className={styles.link} href="/faq">Questions about costs, timelines and handover →</Link>
+      </section>
+      <section className={styles.about}>
+        <h2>Not sure where to start?</h2>
+        <div>
+          <p>Tell me about one job that takes too long or one question customers keep asking. We can look at how you handle it today before deciding what to build.</p>
+          <p>For a small paid first step, we’ll agree on the price and what you’ll be able to try. That could be one mobile page or a check on a payment flow. You decide whether to go further.</p>
+          <div className={styles.actions}>
+            <a className={styles.button} href="#contact">Talk through one task</a>
+            <Link className={styles.link} href="/guides">Read my business guides →</Link>
+            <Link className={styles.link} href="/agencies">Need a developer for your agency?</Link>
+          </div>
+        </div>
       </section>
       <section id="previous-employment" aria-labelledby="employment-title">
         <div className={styles.index}>

@@ -179,7 +179,7 @@ async function worksheet(viewport, paths) {
   });
   await page.goto(new URL("search-review.html", import.meta.url).href);
   assert.deepEqual((await page.locator("#pages th").allTextContents()).sort(), [...paths].sort());
-  assert.match(await page.locator("#summary").innerText(), /14 unknown/);
+  assert.match(await page.locator("#summary").innerText(), /23 unknown/);
   const end = page.locator("#end");
   await end.fill("2026-03-01");
   assert.equal(await page.locator("#previous").innerText(), "5 Jan 2026 – 1 Feb 2026");
@@ -207,12 +207,12 @@ async function worksheet(viewport, paths) {
   const date = count("Checked on /services/python-development");
   await status.selectOption("indexed");
   assert.ok(await page.locator("#print").isDisabled());
-  assert.match(await page.locator("#summary").innerText(), /14 unknown/);
+  assert.match(await page.locator("#summary").innerText(), /23 unknown/);
   await date.fill("2026-03-02");
   assert.ok(await page.locator("#print").isEnabled());
-  assert.equal(await page.locator("#summary").innerText(), "1 indexed · 0 not indexed · 13 unknown");
+  assert.equal(await page.locator("#summary").innerText(), "1 indexed · 0 not indexed · 22 unknown");
   await status.selectOption("excluded");
-  assert.equal(await page.locator("#summary").innerText(), "0 indexed · 1 not indexed · 13 unknown");
+  assert.equal(await page.locator("#summary").innerText(), "0 indexed · 1 not indexed · 22 unknown");
   await count("Latest business Qualified enquiries").fill("-1");
   assert.ok(await page.locator("#print").isDisabled());
   await count("Latest business Qualified enquiries").fill("1");
@@ -246,7 +246,7 @@ async function run() {
   const api = await browser.newContext({baseURL});
   const sitemap = await (await api.request.get("/sitemap.xml")).text();
   const paths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]).pathname);
-  assert.equal(paths.length,14);
+  assert.equal(paths.length,23);
   assert.equal((await api.request.get("/tools/search-review.html")).status(),404);
   await api.close();
   for (const size of sizes) {

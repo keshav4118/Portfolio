@@ -1,5 +1,13 @@
 # Keshav Sharma — Portfolio
 
+- `/examples`: seven explicitly fictional examples. Five local previews use only
+  component state. The two standalone demos retain noindex and are not in the sitemap.
+- `/agencies`: scoped development support for agencies. `/guides` collects the
+  six practical articles in `src/data/guides.ts`. The public checks, sitemap,
+  offline worksheet and share images cover 23 canonical pages.
+- Run `node tools/business-smoke.mjs http://127.0.0.1:4197` against a local
+  production build for phone and desktop interactions. Do not use live enquiries.
+
 - `/`: a short introduction, selected work and direct contact links.
   The projects section compares [Rajat Rathore’s Netlify portfolio](https://rajat-rathore-portfolio.netlify.app/)
   and this portfolio. Desktop and phone choices show static captures (1440×860

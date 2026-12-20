@@ -31,6 +31,12 @@ export async function generateMetadata({ params }: Props) {
 export default async function WorkPage({ params }: Props) {
   const { project, diagram, caseStudy } = studyFor((await params).slug);
   const testing = diagram === "qa-platform" || diagram === "devsecops";
+  const lesson = {
+    "qa-platform": "Choose a test you run before every release. If it fails, can the person who wrote the spreadsheet identify the exact step without asking a developer?",
+    agents: "Give two people the same feature brief. If they disagree on what a booking means, settle that question before giving it to an AI coding tool.",
+    hrms: "Pick a sample pay run. Ask a colleague to trace one deduction back to its calculation and identify who signed off. That’s a useful first check before changing payroll software.",
+    devsecops: "Pick the last build you shipped. Can you find its checks and explain what would have stopped that exact build from going live?",
+  }[String(diagram)];
   const service = testing ? "qa-automation" : diagram === "hrms" ? "business-software" : "python-development";
   return (
     <Portfolio>
@@ -55,6 +61,7 @@ export default async function WorkPage({ params }: Props) {
           ))}
           <h2>{diagram === "agents" ? "What the prototype showed" : "What changed"}</h2>
           {caseStudy.outcome.map((item) => <p key={item}>{item}</p>)}
+          {lesson && <><h2>A check for your team</h2><p>{lesson}</p></>}
           <p><strong>Built with:</strong> {project.stack.join(", ")}.</p>
           <div className={styles.actions}>
             <Link className={styles.button} href={`/services/${service}`}>

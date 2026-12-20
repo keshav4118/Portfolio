@@ -8,6 +8,8 @@ const production = "https://buildwithkeshav.com";
 const services = ["web-development", "python-development", "business-software", "ecommerce", "qa-automation"];
 const stories = ["qa-automation", "auditready-hrms", "devsecops", "ai-development"];
 const routes = ["/", "/engineering", "/work/himandi", "/services", "/faq",
+  "/examples", "/agencies", "/guides", "/guides/inventory", "/guides/duplicate-payments",
+  "/guides/when-to-use-a-crm", "/guides/excel-automation", "/guides/online-booking", "/guides/ai-or-automation",
   ...services.map(s => "/services/" + s), ...stories.map(s => "/work/" + s)];
 const browser = await chromium.launch();
 
@@ -91,6 +93,7 @@ try {
       assert.match(alt, /Django/);
     }
     if (path === "/work/qa-automation") assert.match(alt, /Excel/);
+    if (path === "/examples") assert.equal(await plain.locator("main select:disabled").count(), 10);
     assert.doesNotMatch(content, /10M\+|10 million transactions|70%|80% reduction|tripled throughput/i);
     if (path === "/faq") {
       assert.equal(await plain.locator("main details").count(), 17);
@@ -115,10 +118,10 @@ try {
     }
   }
   assert.equal(reachable.size, routes.length, "orphan sitemap page");
-  for (const path of ["/services/nonexistent", "/work/nonexistent"]) {
+  for (const path of ["/services/nonexistent", "/work/nonexistent", "/guides/nonexistent"]) {
     assert.equal((await plain.request.get(path)).status(), 404, path);
   }
-  for (const path of ["/demos/apex-finish", "/demos/dar-and-dune"]) {
+  for (const path of ["/demos/apex-finish", "/demos/apex-finish/estimate", "/demos/dar-and-dune"]) {
     assert.match((await plain.request.get(path)).headers()["x-robots-tag"], /noindex/);
   }
   console.log(routes.length + " sitemap pages: links, metadata, project evidence and services readable without JavaScript");

@@ -216,6 +216,34 @@
 .email:hover { text-decoration: underline; }
 .contacts { margin-top: 3rem; font-size: .925rem; flex-wrap: wrap; gap: .25rem 1.5rem; }
 .contacts span { color: #606358; margin-right: auto; }
+.previewStrip, .previewRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.22fr);
+  align-items: center;
+  border-top: 1px solid var(--line);
+  gap: clamp(1.4rem, 6vw, 5rem);
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+}
+.previewStrip { grid-template-columns: minmax(0, 1fr) auto; }
+.previewStrip h2, .previewRow h2 { margin-block: .6rem 1rem; max-width: 23ch; }
+.previewStrip p, .previewRow p { max-width: 57ch; }
+.previewRow img { aspect-ratio: 5/3; object-fit: cover; border-radius: 12px; width: 100%; }
+.jump { display: flex; flex-wrap: wrap; gap: .6rem; margin-block: 2rem; }
+.jump a { display: inline-flex; align-items: center; padding: .5rem .85rem; min-height: 44px; border: 1px solid #aca99f; border-radius: 6px; }
+.jump a:hover { background: #eeeae2; }
+.ticket { padding: clamp(1.15rem, 3vw, 2.25rem); border-radius: 14px; background: #eeeae2; }
+.fields { display: grid; gap: 1rem; grid-template-columns: 1.3fr 1fr; margin-block: 1rem 1.5rem; }
+.fields label { min-width: 0; }
+.fields select { width: 100%; display: block; margin-top: .25rem; color: var(--ink); border: 1px solid #8e887c; background: #fff; border-radius: 5px; min-height: 48px; padding: .4rem; }
+.ticket output { display: block; padding-top: 1.25rem; border-top: 1px dashed #a29c90; }
+.ticket output strong { display: block; margin-block: .25rem .65rem; font: 400 clamp(1.75rem, 3vw, 2.5rem)/1.15 var(--serif); letter-spacing: -.03em; color: var(--accent); }
+@media (max-width: 980px) {
+  .fields { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .previewRow, .previewStrip { grid-template-columns: minmax(0, 1fr); }
+  .previewStrip .button { justify-self: start; }
+}
 
 .story { padding-block: 2rem 4rem; }
 .story h1 { margin: 2.25rem 0 1rem; }

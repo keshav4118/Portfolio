@@ -28,7 +28,10 @@ export const services = [
     example: "For Rajat Rathore’s portfolio, I put the campaigns he worked on at the centre of the site. A 3D character guides visitors through the work. For a service business, a few good photos and a clear description of each job might do more.",
     image: "/rajat-desktop.jpg",
     alt: "Rajat Rathore’s marketing portfolio on desktop",
-    proof: [{ label: "Compare the desktop and phone views", href: "/#portfolios" }],
+    proof: [
+      { label: "Compare the desktop and phone views", href: "/#portfolios" },
+      { label: "Try seven business examples", href: "/examples" },
+    ],
     firstStep: "Send a link to your current site if you have one, one example of your work and the question customers ask you most often.",
     questions: [
       ["Can we start with a single page?", "Yes. If you offer one main service, a short explanation, a few examples and a way to call or email may be enough."],

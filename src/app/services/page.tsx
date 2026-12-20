@@ -24,6 +24,8 @@ export default function ServicesPage() {
         <div className={styles.actions}>
           <a className={styles.button} href="#contact">Describe your project</a>
           <Link className={styles.link} href="/faq">Costs, timing and handover</Link>
+          <Link className={styles.link} href="/examples">Try a business example</Link>
+          <Link className={styles.link} href="/agencies">Agency collaboration</Link>
         </div>
       </section>
     </Portfolio>
