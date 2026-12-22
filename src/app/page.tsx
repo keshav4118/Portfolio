@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ProjectPreview } from "@/components/projects/ProjectScreens";
+import Contact from "@/components/Contact";
 import Introduction from "@/components/Introduction";
 import { ServiceList } from "@/components/Services";
 import { Portfolio, StoreLink, StorePhoto } from "@/components/Portfolio";
@@ -12,7 +13,7 @@ const jsonLd = {
   "@type": "Person",
   "@id": siteUrl + "/#keshav",
   name: profile.name,
-  jobTitle: profile.title,
+  jobTitle: "Freelance Full-Stack Developer",
   email: `mailto:${profile.email}`,
   telephone: profile.phone,
   url: siteUrl,
@@ -40,21 +41,14 @@ const website = {
 
 export default function Home() {
   return (
-    <Portfolio>
+    <Portfolio detailedContact>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }} />
       <Introduction />
-      <section className={styles.previewStrip}>
-        <div>
-          <p className={styles.label}>Interactive examples</p>
-          <h2>What would your customers do first?</h2>
-          <p>Try booking a haircut, picking a gym class or getting a car detailing estimate. These are examples, not client websites.</p>
-        </div>
-        <Link href="/examples" className={styles.button}>Try the examples →</Link>
-      </section>
       <section id="work" aria-labelledby="work-title">
         <div className={styles.index}>
           <h2 id="work-title" className={styles.rule}>Independent projects</h2>
+          <a href="#previous-employment" className={styles.link}>Finance work ↓</a>
           <a href="#software" className={styles.link}>Software &amp; automation <span aria-hidden="true">↓</span></a>
         </div>
         <article className={styles.feature}>
@@ -184,6 +178,17 @@ export default function Home() {
           </article>
         </div>
       </section>
+      <section className={styles.previewStrip}>
+        <div>
+          <p className={styles.label}>Interactive demos</p>
+          <h2>What would your customers do first?</h2>
+          <p>Browse website ideas by industry or try a sample booking, order or estimate. These are fictional examples, separate from my work above.</p>
+        </div>
+        <div>
+          <Link href="/examples/websites" prefetch={false} className={styles.button}>Browse by industry →</Link>
+          <div><Link href="/examples" className={styles.link}>Try the examples →</Link></div>
+        </div>
+      </section>
       <section className={styles.about} id="about">
         <h2>About me</h2>
         <div>
@@ -204,6 +209,9 @@ export default function Home() {
             Engineering projects and experience <span aria-hidden="true">→</span>
           </Link>
         </div>
+      </section>
+      <section className="noise my-10 overflow-hidden rounded-2xl bg-ink-950 ring-1 ring-white/10">
+        <Contact />
       </section>
     </Portfolio>
   );

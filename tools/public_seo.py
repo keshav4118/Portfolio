@@ -25,7 +25,7 @@ PATHS = (
     "/", "/services", "/engineering", "/faq", "/work/himandi",
     "/work/qa-automation", "/work/ai-development", "/work/auditready-hrms",
     "/work/devsecops",
-    "/examples", "/agencies", "/guides", "/guides/inventory", "/guides/duplicate-payments",
+    "/examples", "/examples/websites", "/agencies", "/guides", "/guides/inventory", "/guides/duplicate-payments",
     "/guides/when-to-use-a-crm", "/guides/excel-automation", "/guides/online-booking", "/guides/ai-or-automation",
 )
 LIMIT = 4_000_000

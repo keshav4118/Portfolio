@@ -3,6 +3,7 @@ import { guides } from "./guides";
 
 // Hand-edited short headlines fit the image. Keys mirror the canonical paths.
 export const cards = [
+  { path: "/examples/websites", topic: "Website examples", headline: "Browse by industry", detail: "Project work and seven interactive demos" },
   { path: "/examples", topic: "Interactive examples", headline: "Try it yourself", detail: "Seven small business demos" },
   { path: "/agencies", topic: "For agencies", headline: "An extra developer", detail: "Python, integrations and release checks" },
   { path: "/guides", topic: "Business guides", headline: "Before you buy", detail: "Six software decisions for small teams" },

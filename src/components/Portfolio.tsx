@@ -5,7 +5,7 @@ import { himandi, profile } from "@/data/site";
 import styles from "./portfolio.module.css";
 import PrivacyNote from "./PrivacyNote";
 
-export function Portfolio({ children }: { children: ReactNode }) {
+export function Portfolio({ children, detailedContact = false }: { children: ReactNode; detailedContact?: boolean }) {
   return (
     <div className={styles.paper}>
       <div className={styles.wrap}>
@@ -19,30 +19,43 @@ export function Portfolio({ children }: { children: ReactNode }) {
             {profile.name}
           </Link>
           <nav aria-label="Main">
-            <Link href="/services">Services</Link>
             <Link href="/#work">Projects</Link>
+            <Link href="/services">Services</Link>
+            <Link href="/examples/websites" prefetch={false}>Examples</Link>
             <Link href="/#about">About</Link>
             <Link href="/engineering" prefetch={false}>Engineering</Link>
             <a className={styles.button} href="#contact">Get in touch <span aria-hidden="true">↓</span></a>
           </nav>
         </header>
         <main id="content">{children}</main>
-        <footer id="contact" className={styles.footer}>
-          <h2>What are you working on?</h2>
-          <p>Tell me what you need, who it’s for and when you’d like to start.</p>
-          <a className={styles.email} href={`mailto:${profile.email}`}>{profile.email} ↗</a>
-          <div className={styles.contacts}>
-            <span>{profile.location}</span>
-            <a href={`tel:${profile.phoneHref}`}>{profile.phone}</a>
-            <a href={profile.linkedin}>LinkedIn</a>
-            <a href={profile.github}>GitHub</a>
-            <a href={profile.resume}>Résumé</a>
-            <Link href="/faq">Project FAQs</Link>
-            <Link href="/examples">Try the demos</Link>
-            <Link href="/guides">Business guides</Link>
-            <Link href="/agencies">For agencies</Link>
-            <a href="#top">Back to top ↑</a>
-          </div>
+        <footer id={detailedContact ? "site-footer" : "contact"} className={styles.footer}>
+          {detailedContact ? (
+            <div className={styles.contacts}>
+              <Link href="/faq">Project FAQs</Link>
+              <Link href="/examples">Try the demos</Link>
+              <Link href="/guides">Business guides</Link>
+              <Link href="/agencies">For agencies</Link>
+              <a href="#top">Back to top ↑</a>
+            </div>
+          ) : (
+            <>
+              <h2>What are you working on?</h2>
+              <p>Tell me what you need, who it’s for and when you’d like to start.</p>
+              <a className={styles.email} href={`mailto:${profile.email}`}>{profile.email} ↗</a>
+              <div className={styles.contacts}>
+                <span>{profile.location}</span>
+                <a href={`tel:${profile.phoneHref}`}>{profile.phone}</a>
+                <a href={profile.linkedin}>LinkedIn</a>
+                <a href={profile.github}>GitHub</a>
+                <a href={profile.resume}>Résumé</a>
+                <Link href="/faq">Project FAQs</Link>
+                <Link href="/examples">Try the demos</Link>
+                <Link href="/guides">Business guides</Link>
+                <Link href="/agencies">For agencies</Link>
+                <a href="#top">Back to top ↑</a>
+              </div>
+            </>
+          )}
           <PrivacyNote />
         </footer>
       </div>

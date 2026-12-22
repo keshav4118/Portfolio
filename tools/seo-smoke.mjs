@@ -8,7 +8,7 @@ const production = "https://buildwithkeshav.com";
 const services = ["web-development", "python-development", "business-software", "ecommerce", "qa-automation"];
 const stories = ["qa-automation", "auditready-hrms", "devsecops", "ai-development"];
 const routes = ["/", "/engineering", "/work/himandi", "/services", "/faq",
-  "/examples", "/agencies", "/guides", "/guides/inventory", "/guides/duplicate-payments",
+  "/examples", "/examples/websites", "/agencies", "/guides", "/guides/inventory", "/guides/duplicate-payments",
   "/guides/when-to-use-a-crm", "/guides/excel-automation", "/guides/online-booking", "/guides/ai-or-automation",
   ...services.map(s => "/services/" + s), ...stories.map(s => "/work/" + s)];
 const browser = await chromium.launch();
@@ -71,7 +71,8 @@ try {
     const content = await plain.locator("main").innerText();
     assert.equal(await plain.locator("footer summary").filter({ hasText: "Privacy and enquiries" }).count(), 1, path);
     if (path === "/") {
-      assert.match(content, /freelance web and Python developer/i);
+      assert.match(content, /freelance full-stack developer/i);
+      assert.match(content, /front end.*Python back end.*deployment/is);
       const schema = await plain.locator('script[type="application/ld+json"]').evaluateAll(
         nodes => nodes.map(node => JSON.parse(node.textContent)));
       assert.equal(schema.find(s => s["@type"] === "WebSite").creator["@id"],

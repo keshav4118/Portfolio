@@ -336,5 +336,6 @@
 }
 @media (max-width: 480px) {
   .header nav { flex-wrap: wrap; gap: 0 .6rem; }
+  @media (max-width:360px) { .header nav { gap:0; font-size:.75rem; } }
   .header nav .button { position: absolute; right: 5.5%; top: .6rem; }
 }

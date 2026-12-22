@@ -42,13 +42,14 @@ export default function Introduction() {
       </h1>
       <div>
         <p>
-          I’m a freelance web and Python developer in {profile.location}.
-          I build websites, online shops and tools that help small teams
-          manage orders, check payments and spend less time in spreadsheets.
+          I’m a freelance full-stack developer in {profile.location}.
+          I build websites, online shops and tools that help small teams manage orders
+          and check payments. I handle the front end your customers see, the Python
+          back end that runs it and deployment when you’re ready to go live.
         </p>
         <div className={styles.actions}>
-          <Link className={styles.button} href="/services">Explore services</Link>
-          <a className={styles.link} href="#work">See my work ↓</a>
+          <a className={styles.button} href="#work">See my work ↓</a>
+          <Link className={styles.link} href="/services">Explore services</Link>
         </div>
       </div>
     </div>

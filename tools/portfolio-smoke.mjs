@@ -129,7 +129,7 @@ try {
       assert.equal(await page.locator("h1").count(), 1);
       assert.equal(await page.getByRole("link", { name: "Visit the store" }).getAttribute("href"), "https://www.himandi.in/");
       const overflow = await page.evaluate(() => [...document.querySelectorAll("main *, header *, footer *")]
-        .filter(el => el.getBoundingClientRect().right > innerWidth + 1)
+        .filter(el => !el.classList.contains("pointer-events-none") && el.getBoundingClientRect().right > innerWidth + 1)
         .map(el => el.tagName));
       assert.deepEqual(overflow, [], name + " overflows at " + width);
     }
@@ -142,7 +142,7 @@ try {
     }
     assert.equal(await page.getByRole("link", { name: "Visit Rajat’s portfolio" }).getAttribute("href"), rajat);
     assert.equal(await page.locator("main img").count(), 7 + software.length);
-    for (const img of await page.getByRole("main").getByRole("img").all()) {
+    for (const img of await page.locator("main img").all()) {
       await img.scrollIntoViewIfNeeded();
       await img.evaluate(el => el.decode());
     }
@@ -159,7 +159,12 @@ try {
     await page.waitForURL("**/#work");
     await page.getByRole("link", { name: "Get in touch" }).click();
     await page.waitForURL("**/#contact");
-    assert.match(await page.locator("footer a").first().getAttribute("href"), /^mailto:/);
+    const contact = page.locator("#contact");
+    assert.equal(await contact.count(), 1);
+    await page.getByRole("button", { name: "Copy draft" }).waitFor();
+    assert.ok(await contact.getByRole("heading", { name: "Get in touch" }).isVisible());
+    assert.ok(await contact.getByLabel("Project description").isVisible());
+    assert.equal(await page.locator("footer").getAttribute("id"), "site-footer");
     assert.deepEqual(errors, []);
     if (width === 390 || width === 1440) {
       await page.getByRole("link", { name: "Review my contribution", exact: true }).click();

@@ -22,6 +22,10 @@ export default function Examples() {
       <p className={styles.label}>Seven fictional businesses</p>
       <h1>What would you like to try?</h1>
       <p className={styles.lead}>Change a few details to see how each example works. Nothing gets booked, sent or charged.</p>
+      <div className={styles.actions}>
+        <Link href="/examples/websites" className={styles.link}>Browse projects and demos by industry →</Link>
+        <Link href="/#work" className={styles.link}>See my projects →</Link>
+      </div>
       <nav className={styles.jump} aria-label="Business examples">
         {examples.map(([id, name]) => <a href={"#" + id} key={id}>{name}</a>)}
         <a href="#automotive">Car detailing</a><a href="#property">Real estate</a>

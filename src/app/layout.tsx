@@ -21,9 +21,9 @@ const jetbrains = JetBrains_Mono({
   display: "swap",
 });
 
-const title = `Freelance Web & Software Developer · ${profile.name}`;
+const title = `Freelance Full-Stack Developer · ${profile.name}`;
 const description =
-  `I’m Keshav, a freelance developer in ${profile.city}. I build websites, online shops and Python software for small teams. See my work and tell me about your project.`;
+  `I’m Keshav, a freelance full-stack developer in ${profile.city}. I build and deploy websites, online shops and Python software for small teams.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

@@ -9,7 +9,7 @@ export function GET() {
   const lines = [
     "# Build With Keshav | " + profile.name,
     "",
-    `> Freelance web and Python developer based in ${profile.location}, available for remote projects. I build websites, online stores and software for small teams.`,
+    `> Freelance full-stack developer based in ${profile.location}, available for remote projects. I build websites, online stores and software for small teams, including the front end, Python back end and deployment.`,
     "",
     "## Working together",
     `- [Portfolio](${siteUrl}/): Selected projects and previous employment.`,
@@ -19,6 +19,7 @@ export function GET() {
     "",
     "## Services",
     `- [Interactive examples](${siteUrl}/examples): Fictional demos, not client results.`,
+    `- [Browse by industry](${siteUrl}/examples/websites): Project work and seven interactive demos using sample data.`,
     `- [Agency collaboration](${siteUrl}/agencies): Development support and scoped trials.`,
     ...services.map(s => `- [${s.name}](${siteUrl}/services/${s.slug}): ${s.description}`),
     "",
