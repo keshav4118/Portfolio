@@ -136,6 +136,12 @@
     const photo = new Image(); photo.src = A + 'blueprint-house-photo.jpg';
     const LIFE = 1.2, HOLD = 0.55; let trail = [], last = null, seed = 0;
     const mc = document.createElement('canvas'); mc.width = DW * 2; mc.height = DH * 2; const m = mc.getContext('2d');
+    // Composite the trail in three passes, not a separate blur per point.
+    const layer = document.createElement('canvas');
+    layer.width = mc.width; layer.height = mc.height;
+    const ink = layer.getContext('2d');
+    ink.scale(2, 2);
+    let painted = false;
     function step(dt, inp) {
       for (const p of trail) p.age += dt;
       trail = trail.filter(p => p.age < LIFE);
@@ -151,15 +157,35 @@
       }
       c.globalAlpha = f * f * (3 - 2 * f); c.fill();
     }
+    function pass(target, fading, blur, grow) {
+      let left = DW, right = 0, top = DH, bottom = 0;
+      for (const p of trail) {
+        if ((p.age >= HOLD) !== fading) continue;
+        left = Math.min(left, p.x); right = Math.max(right, p.x);
+        top = Math.min(top, p.y); bottom = Math.max(bottom, p.y);
+      }
+      if (right < left || bottom < top) return;
+      // Maximum radius including wobble, outline and filter padding.
+      const x = Math.max(0, Math.floor(left) - 112), y = Math.max(0, Math.floor(top) - 112);
+      const w = Math.min(DW, Math.ceil(right) + 112) - x, h = Math.min(DH, Math.ceil(bottom) + 112) - y;
+      ink.clearRect(x, y, w, h);
+      ink.fillStyle = grow ? 'rgba(236,242,255,0.8)' : '#fff';
+      for (const p of trail) if ((p.age >= HOLD) === fading) blob(ink, p, grow);
+      target.filter = 'blur(' + blur + 'px)';
+      target.drawImage(layer, 2*x, 2*y, 2*w, 2*h, x, y, w, h);
+      target.filter = 'none';
+    }
     function render() {
-      for (const c of [g, m]) { c.setTransform(2, 0, 0, 2, 0, 0); c.globalCompositeOperation = 'source-over'; c.globalAlpha = 1; c.clearRect(0, 0, DW, DH); }
-      if (!trail.length) return;
-      // photo layer masked by the blobs (older, fading blobs softer), drawn over a thin pale rim
-      m.fillStyle = '#fff'; m.filter = 'blur(3px)'; for (const p of trail) if (p.age >= HOLD) blob(m, p, 0);
-      m.filter = 'blur(1px)'; for (const p of trail) if (p.age < HOLD) blob(m, p, 0);
-      m.filter = 'none'; m.globalAlpha = 1; m.globalCompositeOperation = 'source-in'; if (photo.complete) m.drawImage(photo, 0, 0, DW, DH);
-      g.fillStyle = 'rgba(236,242,255,0.8)'; g.filter = 'blur(1.4px)'; for (const p of trail) if (p.age < HOLD) blob(g, p, 2.6);
-      g.filter = 'none'; g.globalAlpha = 1; g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(mc, 0, 0);
+      if (!trail.length && !painted) return;
+      painted = trail.length > 0;
+      for (const c of [g, m]) { c.setTransform(2, 0, 0, 2, 0, 0); c.globalCompositeOperation = 'source-over'; c.clearRect(0, 0, DW, DH); }
+      if (!painted) return;
+      pass(m, true, 3, 0);
+      pass(m, false, 1, 0);
+      m.globalCompositeOperation = 'source-in';
+      if (photo.naturalWidth) m.drawImage(photo, 0, 0, DW, DH);
+      pass(g, false, 1.4, 2.6);
+      g.drawImage(mc, 0, 0, DW, DH);
     }
     const keys = [[-0.5, 90, 262], [-0.25, 152, 272], [0, 220, 282], [0.23, 296, 316], [0.43, 368, 312], [0.63, 444, 294], [0.83, 508, 294], [1.03, 548, 330],
       [1.23, 570, 380], [1.43, 550, 416], [1.63, 488, 444], [1.83, 424, 460], [2.03, 350, 444], [2.23, 280, 420], [2.43, 234, 380], [2.63, 200, 334], [2.83, 208, 294],

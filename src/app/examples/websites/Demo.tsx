@@ -43,7 +43,9 @@ export default function Demo({ id, name, back }: { id: string; name: string; bac
       </button>
       <p>Sample data only. Text fields are locked. No real orders, bookings, payments or messages.</p>
     </div>
-    {!ready && <p role="status">{failed ? "Demo unavailable. Return to the gallery." : "Opening demo…"}</p>}
+    {!ready && <p role="status">{failed
+      ? <>Taking longer than expected. <button type="button" onClick={() => window.location.reload()}>Retry demo</button></>
+      : "Opening demo…"}</p>}
     <iframe ref={frame} title={name + " interactive sample"} sandbox="allow-scripts"
       referrerPolicy="no-referrer" allow="camera 'none'; microphone 'none'; geolocation 'none'; clipboard-write 'none'; clipboard-read 'none'" />
   </main>;
