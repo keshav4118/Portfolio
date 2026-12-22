@@ -1,12 +1,15 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Portfolio } from "@/components/Portfolio";
 import styles from "@/components/portfolio.module.css";
 import { pageMetadata } from "@/data/metadata";
+import concepts from "@/data/website-concepts.json";
 import css from "./gallery.module.css";
+import Demo from "./Demo";
 
 const path = "/examples/websites";
 export const metadata = pageMetadata(path, "Website examples by industry",
-  "Browse Keshav Sharma’s project work by industry and try seven interactive demos with sample data.");
+  "Browse fictional website concepts, try simulated customer journeys or see Keshav Sharma’s project work.");
 
 const key = (name: string) => name.toLowerCase().replace(/[^a-z]+/g, "-");
 const work = [
@@ -27,21 +30,27 @@ const demos = [
 ];
 
 export default async function Gallery({ searchParams }: {
-  searchParams: Promise<{ industry?: string | string[] }>;
+  searchParams: Promise<{ industry?: string | string[]; preview?: string | string[]; demo?: string }>;
 }) {
-  const { industry } = await searchParams;
-  const industries = [...new Set([...work, ...demos].map(([name]) => name))].sort();
+  const { industry, preview, demo } = await searchParams;
+  const catalog = concepts;
+  const industries = [...new Set([...work, ...demos].map(([name])=>name).concat(catalog.map(item=>item.industry)))].sort();
   const selected = industries.find(name => key(name) === industry);
   const matches = (name: string) => !selected || name === selected;
   const projects = work.filter(([name]) => matches(name));
   const interactive = demos.filter(([name]) => matches(name));
+  const results = catalog.filter(item => matches(item.industry));
+  const filter = selected ? "industry=" + key(selected) : "";
+  const active = results.find(item => item.id === (demo ?? preview));
+  if (active) return <Demo key={active.id} id={active.id} name={active.name}
+    back={path + (filter ? "?" + filter : "") + "#concept-" + active.id} />;
 
   return <Portfolio>
     <div className={css.gallery}>
       <p className={styles.label}>Projects &amp; examples</p>
       <h1>{selected || "Browse by industry"}</h1>
-      {!selected ? <p>Start with <Link href="/#work">my projects</Link> or <a href="#interactive">try a demo</a>.</p>
-        : selected === "Finance" ?
+      {!selected ? <p>Start with <Link href="/#work">my projects</Link> or <a href="#interactive">try a demo</a>. {catalog.length > 0 && <a href="#concepts">Browse {catalog.length} interactive websites</a>}</p>
+        : selected === "Finance" && !results.length && !interactive.length ?
           <p>These are my contributions at BancApp, not freelance commissions.</p> : null}
       <form action={path} className={css.filter}>
         <label htmlFor="industry">Industry</label>
@@ -75,6 +84,26 @@ export default async function Gallery({ searchParams }: {
         </div>
       </section>}
 
+      {!!results.length && <section id="concepts">
+        <h2>Interactive websites <span>({results.length})</span></h2>
+        <p>Open any photo to explore the website. These are fictional examples, not client projects. Nothing is booked, sent or charged.</p>
+        <div className={css.grid}>
+          {results.map(({ name, id, industry, description }) => {
+            const image = "/example-covers/" + id + ".jpg";
+            return <article key={id}>
+              <a id={"concept-" + id} href={path + "?" + (filter ? filter + "&" : "") + "demo=" + id}
+                aria-label={name + " · " + industry + " · Open interactive website"}>
+                <Image unoptimized src={image} width={1440} height={900} alt="" />
+                <span className={styles.label}>{industry} · Fictional website</span>
+                <h3>{name} →</h3>
+              </a>
+              <p>{description}</p>
+              <a className={css.explore} aria-label={"Explore demo: " + name}
+                href={path + "?" + (filter ? filter + "&" : "") + "demo=" + id}>Explore website →</a>
+            </article>;
+          })}
+        </div>
+      </section>}
       <div className={styles.actions}>
         <Link href="/#contact" className={styles.button}>Discuss your project →</Link>
         <Link href="/examples" className={styles.link}>All interactive demos</Link>

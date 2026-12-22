@@ -23,7 +23,7 @@ export default function Examples() {
       <h1>What would you like to try?</h1>
       <p className={styles.lead}>Change a few details to see how each example works. Nothing gets booked, sent or charged.</p>
       <div className={styles.actions}>
-        <Link href="/examples/websites" className={styles.link}>Browse projects and demos by industry →</Link>
+        <Link href="/examples/websites#concepts" className={styles.link}>Explore all 54 fictional websites →</Link>
         <Link href="/#work" className={styles.link}>See my projects →</Link>
       </div>
       <nav className={styles.jump} aria-label="Business examples">

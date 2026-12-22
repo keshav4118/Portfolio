@@ -182,7 +182,7 @@ export default function Home() {
         <div>
           <p className={styles.label}>Interactive demos</p>
           <h2>What would your customers do first?</h2>
-          <p>Browse website ideas by industry or try a sample booking, order or estimate. These are fictional examples, separate from my work above.</p>
+          <p>Explore 54 fictional websites by industry, or try seven short demos of tasks like booking an appointment, placing an order or getting an estimate.</p>
         </div>
         <div>
           <Link href="/examples/websites" prefetch={false} className={styles.button}>Browse by industry →</Link>

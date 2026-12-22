@@ -1,0 +1,59 @@
+
+*{box-sizing:border-box}body,h1,h2,p{margin:0}body{font:16px/1.45 Arial,sans-serif;color:#171717}button,a,select{font:inherit;color:inherit;cursor:pointer;text-decoration:none;background:none;border:0;padding:0}button:focus-visible,a:focus-visible{outline:3px solid #f38029}header,footer,.rail{display:flex;align-items:center;justify-content:space-between;padding:22px 4vw;gap:16px;position:relative;z-index:3}header strong{letter-spacing:-1.5px;font-size:24px}.pill{display:inline-block;background:#121212;color:white;padding:13px 23px;border-radius:50px;font-size:14px}.pill:hover{background:#564534}small,.label{font:12px/1.5 monospace;text-transform:uppercase;letter-spacing:.07em}section{padding:7vw 5vw}h2{font:normal clamp(36px,6vw,110px)/1 Georgia;letter-spacing:-.06em;margin-bottom:25px}html{scroll-behavior:smooth}footer{border-top:1px solid #8886;font-size:14px}dialog{border:0;border-radius:20px;width:min(92%,460px);padding:30px}dialog::backdrop{background:#0007}dialog button{float:right;font-size:24px}output{display:block;margin:18px 0}
+@media(max-width:680px){header,footer{font-size:12px;flex-wrap:wrap;gap:10px}header strong{font-size:19px}.pill{padding:11px 15px;font-size:12px}section{padding:50px 6vw}small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+body{background:#f3ebe0;color:#251a14}main{min-height:100svh;position:relative;overflow:hidden}h1{font:normal 6.5vw/.94 Georgia;letter-spacing:-.07em}h1 i{color:#a33922}
+.intro{position:absolute;top:29%;left:5%;width:43%;z-index:1}
+.intro p{max-width:410px;margin:26px 0}
+.machine{position:absolute;right:0;top:50%;transform:translateY(-39%);width:59%;aspect-ratio:1.5}
+.machine img{width:100%;mix-blend-mode:multiply;pointer-events:none}
+#sheet{position:absolute;left:37%;bottom:77%;width:42%;height:36%;background:#fffdf7;box-shadow:0 4px 14px #63412420;transform:rotate(7deg);padding:5%;font:1.1vw/1.4 Courier,monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow:hidden;z-index:1}
+.machine img{mask-image:radial-gradient(ellipse 69% 61%,black 64%,transparent 96%)}
+#sheet:after{content:'▌';color:#d04023}
+#editor{background:#dfd3c3;display:grid;grid-template-columns:1fr 1.3fr;gap:4vw;min-height:85vh}
+textarea{width:100%;height:53vh;resize:vertical;padding:6%;border:none;background:#fffdf8;font:17px/1.75 Courier,monospace}
+#formats button{padding:10px;border-bottom:2px solid transparent}
+#formats [aria-pressed=true]{border-color:#ca4025}
+#formats{margin:24px 0}
+#count{float:right}#download{margin-left:15px}
+@media(max-width:700px){main{min-height:max(760px,100svh)}.intro{top:13%;width:90%}h1{font-size:13vw}.intro p{margin:16px 0}.machine{width:min(90%,450px);top:auto;bottom:4%;right:5%;transform:none}#sheet{font-size:2vw}#editor{grid-template-columns:1fr}}
+
+header nav,footer nav{display:flex;gap:clamp(14px,3vw,46px);align-items:center}
+nav a:hover,footer a:hover{color:#ad361b}
+header a[aria-current]{border-bottom:1px solid #ae4327}
+#sheet{height:37%;padding:4%;resize:none;border:0;overflow:auto;scrollbar-width:none;cursor:text;outline-color:#a33922;line-height:1.45;color:#251a14}
+#sheet::placeholder{color:#a33922}
+.intro .sub{display:inline-block;margin:12px 0 12px 18px;font-size:14px;border-bottom:1px solid}
+#ritual{background:#2b1f17;color:#f4e7d5;display:grid;grid-template-columns:1fr 1.25fr;gap:7vw;align-items:start}
+#ritual h2,.journal h1{font:normal clamp(45px,6vw,104px)/.95 Georgia;letter-spacing:-.065em;margin:24px 0}
+#ritual p,.journal p{max-width:39ch;margin:18px 0}
+#ritual article{border-top:1px solid #fff5;padding:20px 0}
+#ritual h3{font:normal 32px Georgia;margin:0}
+#ritual a{color:#f7a485}
+.journal{min-height:calc(100svh - 78px)}
+#editor{grid-template-columns:.86fr 1.4fr;min-height:calc(100svh - 78px);padding-block:6vh;gap:5vw}
+#editor textarea{height:65svh;min-height:320px;box-shadow:0 10px 24px #50331b11;outline-color:#be4422}
+#editor .foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+#editor .foot a{font-size:13px}
+#formats button{padding:10px 8px}
+#formats [aria-pressed=true]{color:#912b18}
+#save{background:#aa3519}
+#editor output{font-size:14px;min-height:21px}
+#prompt{font:italic 19px/1.3 Georgia}
+#another{font:13px monospace;border-bottom:1px solid}
+#promptbox{padding:15px 0;margin:25px 0;border-block:1px solid #82634755}
+@media(max-width:700px){
+ #ritual,#editor{grid-template-columns:1fr}
+ .intro{top:11%}
+ .intro p{max-width:35ch}
+ .machine{width:min(96%,420px);right:50%;transform:translateX(50%);bottom:3%}
+ main{min-height:max(780px,100svh)}
+ #editor textarea{height:50svh}
+ #editor{padding-block:30px}
+ #editor output{margin:10px 0}
+}
+@media(max-width:380px){.intro .sub{margin-left:8px}}
+@media(min-width:701px){main{min-height:max(610px,100svh)}}
+@media(min-width:701px) and (max-width:1100px){.intro p{max-width:35vw}.machine{width:55%}.intro{top:22%}}
+

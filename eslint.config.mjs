@@ -7,6 +7,9 @@ const eslintConfig = defineConfig([
   ...nextTs,
   // Override default ignores of eslint-config-next.
   globalIgnores([
+    "public/samples/**/three.js",
+    "public/samples/*/**",
+    "public/samples/*/*.js",
     // Default ignores of eslint-config-next:
     ".next/**",
     "out/**",
