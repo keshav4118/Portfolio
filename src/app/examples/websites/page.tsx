@@ -33,9 +33,21 @@ export default async function Gallery({ searchParams }: {
   searchParams: Promise<{ industry?: string | string[]; preview?: string | string[]; demo?: string }>;
 }) {
   const { industry, preview, demo } = await searchParams;
-  const catalog = concepts;
+  const catalog = concepts.map((item, index) => ({
+    ...item, number: String(index + 1).padStart(2, "0"),
+  }));
   const industries = [...new Set([...work, ...demos].map(([name])=>name).concat(catalog.map(item=>item.industry)))].sort();
   const selected = industries.find(name => key(name) === industry);
+  const counts = (name: string) => {
+    const websites = catalog.filter(item => item.industry === name).length;
+    const examples = demos.filter(([industry]) => industry === name).length;
+    const projects = work.filter(([industry]) => industry === name).length;
+    return [
+      websites && `${websites} website${websites === 1 ? "" : "s"}`,
+      examples && `${examples} demo${examples === 1 ? "" : "s"}`,
+      projects && `${projects} project${projects === 1 ? "" : "s"}`,
+    ].filter(Boolean).join(" · ");
+  };
   const matches = (name: string) => !selected || name === selected;
   const projects = work.filter(([name]) => matches(name));
   const interactive = demos.filter(([name]) => matches(name));
@@ -48,15 +60,15 @@ export default async function Gallery({ searchParams }: {
   return <Portfolio>
     <div className={css.gallery}>
       <p className={styles.label}>Projects &amp; examples</p>
-      <h1>{selected || "Browse by industry"}</h1>
-      {!selected ? <p>Start with <Link href="/#work">my projects</Link> or <a href="#interactive">try a demo</a>. {catalog.length > 0 && <a href="#concepts">Browse {catalog.length} interactive websites</a>}</p>
+      <h1>{selected || `${catalog.length} Websites + ${demos.length} Interactive Demos`}</h1>
+      {!selected ? <p>Start with <Link href="/#work">my projects</Link>, <a href="#concepts">browse the websites</a> or <a href="#interactive">try a demo</a>.</p>
         : selected === "Finance" && !results.length && !interactive.length ?
           <p>These are my contributions at BancApp, not freelance commissions.</p> : null}
       <form action={path} className={css.filter}>
         <label htmlFor="industry">Industry</label>
         <select id="industry" name="industry" key={selected || "all"} defaultValue={selected ? key(selected) : ""}>
           <option value="">All industries</option>
-          {industries.map(name => <option key={name} value={key(name)}>{name}</option>)}
+          {industries.map(name => <option key={name} value={key(name)}>{name} — {counts(name)}</option>)}
         </select>
         <button type="submit" className={styles.button}>Show results</button>
         {selected ? <Link href={path}>View all</Link> :
@@ -88,13 +100,13 @@ export default async function Gallery({ searchParams }: {
         <h2>Interactive websites <span>({results.length})</span></h2>
         <p>Open any photo to explore the website. These are fictional examples, not client projects. Nothing is booked, sent or charged.</p>
         <div className={css.grid}>
-          {results.map(({ name, id, industry, description }) => {
+          {results.map(({ name, id, industry, description, number }) => {
             const image = "/example-covers/" + id + ".jpg";
             return <article key={id}>
               <a id={"concept-" + id} href={path + "?" + (filter ? filter + "&" : "") + "demo=" + id}
-                aria-label={name + " · " + industry + " · Open interactive website"}>
+                aria-label={number + " · " + name + " · " + industry + " · Open interactive website"}>
                 <Image unoptimized src={image} width={1440} height={900} alt="" />
-                <span className={styles.label}>{industry} · Fictional website</span>
+                <span className={styles.label}><b className={css.number}>{number}</b> {industry} · Fictional website</span>
                 <h3>{name} →</h3>
               </a>
               <p>{description}</p>
